@@ -1,0 +1,9 @@
+// VerilogA for Siddhant_ACMOS, sc_switch, veriloga
+
+`include "constants.vams"
+`include "disciplines.vams"
+
+module sc_switch;
+
+
+endmodule

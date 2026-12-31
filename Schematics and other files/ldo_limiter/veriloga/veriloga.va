@@ -1,0 +1,91 @@
+// ldo_limiter.va - trip, clamp and load-tracking logic of the LDO current limiter
+//
+// Works with a real sense PMOS (MS) that shares gate and source with the pass PMOS (PM0):
+//   pass 10 um x 40 = 400 um, sense 1 um x 1  ->  sense current = pass current / 400
+//
+// What the block does:
+//   1. Holds the sense PMOS drain (sns) at the output voltage, so the sense device sees the same
+//      VDS as the pass device, and measures its current.  Estimated load current ie = k * Isense.
+//   2. Trip level:  fixed mode    -> ifix (30 mA)
+//                   adaptive mode -> slope * Iavg + ihead, kept between itmin and itmax
+//      Iavg follows ie with time constant tau (10 us) and is frozen during a fault.
+//   3. When ie rises above the trip level: fault.  The current limit drops to kclamp * trip.
+//   4. The limit is enforced by pulling the pass gate up (current from vin into gate).
+//   5. Fault clears when the output climbs back above krec * vnom (97 % of 0.8 V); the limit
+//      then ramps back up to the trip level over trel.
+//
+// Monitor outputs (voltages, for plotting): iest = ie in mA (1 V = 1 mA),
+//   itrip = trip level in mA, flt = fault state (0 = normal, 1 = fault).
+
+`include "constants.vams"
+`include "disciplines.vams"
+
+module ldo_limiter(vin, gate, out, sns, iest, itrip, flt);
+  inout vin, gate, out, sns;
+  output iest, itrip, flt;
+  electrical vin, gate, out, sns, iest, itrip, flt;
+  electrical avg;
+
+  parameter real mode   = 1;        // 0 = fixed trip level, 1 = adaptive trip level
+  parameter real k      = 400;      // pass / sense size ratio
+  parameter real ifix   = 30e-3;    // fixed trip level (A)
+  parameter real slope  = 1.2;      // adaptive: trip = slope * Iavg + ihead
+  parameter real ihead  = 10e-3;    // (A)
+  parameter real itmin  = 10e-3;    // lowest adaptive trip level (A)
+  parameter real itmax  = 30e-3;    // highest adaptive trip level (A)
+  parameter real kclamp = 0.7;      // clamp current = kclamp * trip level
+  parameter real tau    = 10e-6;    // tracking time constant of Iavg (s)
+  parameter real vnom   = 0.8;      // nominal output voltage (V)
+  parameter real krec   = 0.97;     // fault clears when output > krec * vnom
+  parameter real gain   = 2;        // gate pull-up current per amp of excess current
+  parameter real imax   = 2e-3;     // largest gate pull-up current (A)
+  parameter real iw     = 10e-6;    // smoothing width of the pull-up turn-on (A)
+  parameter real trel   = 20e-6;    // limit ramps back to the trip level over this time (s)
+
+  real isen, ie, itr, ilim, tr, en, x, soft, iinj;
+  integer tripped;
+
+  analog begin
+    @(initial_step) tripped = 0;
+
+    // 1. sense: zero-volt source from sns to out, its current is the sense current
+    V(sns, out) <+ 0.0;
+    isen = I(sns, out);
+    ie = k * isen;
+
+    // fault state, smoothed: rises in 100 ns at a trip, falls over trel at recovery
+    tr = transition(tripped ? 1.0 : 0.0, 0, 100e-9, trel);
+
+    // 2. average load current on node avg (1 V = 1 mA), frozen while in fault
+    en = 1.0 - tr;
+    I(avg) <+ 1e-3 * en * (V(avg) - 1e3 * ie) + 1e-12 * V(avg) + ddt(1e-3 * tau * V(avg));
+
+    if (mode > 0.5)
+      itr = min(max(slope * 1e-3 * V(avg) + ihead, itmin), itmax);
+    else
+      itr = ifix;
+
+    // 3. trip and recovery events
+    @(cross(ie - itr, +1))
+      if (tripped == 0) tripped = 1;
+    @(cross(V(out) - krec * vnom, +1))
+      tripped = 0;
+
+    // current limit: trip level normally, clamp level in fault
+    ilim = itr * (1.0 - (1.0 - kclamp) * tr);
+
+    // 4. gate pull-up, turns on smoothly once ie goes above the limit
+    x = gain * (ie - ilim) / iw;
+    if (x > 40.0)
+      soft = iw * x;
+    else
+      soft = iw * ln(1.0 + exp(x));
+    iinj = imax * tanh(soft / imax);
+    I(vin, gate) <+ iinj;
+
+    // monitors
+    V(iest)  <+ 1e3 * ie;
+    V(itrip) <+ 1e3 * itr;
+    V(flt)   <+ tr;
+  end
+endmodule

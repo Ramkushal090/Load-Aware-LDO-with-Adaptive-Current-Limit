@@ -1,0 +1,93 @@
+;; ea_test.ocn - stand-alone test of the transistor-level error amplifier (cell "error_amp")
+;;
+;; Testbench cell "ea_tb" (variables VDDV, VSHIFT, CLOAD):
+;;   the amplifier's output is fed back to its REF input (INN) through 1 GOhm, with 1 F from INN to ground.
+;;   At DC this closes the loop and sets the operating point; for AC the loop is open, so the AC
+;;   gain from INP to OUT is the open-loop gain. VSHIFT (in series in the feedback) moves the output
+;;   level: OUT = 0.4 V + VSHIFT, with both inputs still at 0.4 V.
+;;
+;; Cases: supply 1.0 / 1.1 / 1.21 V x output level 0.3 / 0.5 / 0.7 V.
+;; For each: AC open-loop gain and phase (1 Hz .. 10 GHz), supply current, and the operating
+;; region and voltages of every transistor. All at tt, 27 C.
+;;
+;; Run from the CIW:  load("/home/redhatacademy26/Documents/Siddhant_ACMOS/ea_test.ocn")
+
+;;---------------- edit these if your names differ ----------------
+libName   = "Siddhant_ACMOS"
+cellName  = "ea_tb"
+eaInst    = "XEA"            ; instance name of error_amp in the testbench
+supplySrc = "VSUP"           ; supply source instance name
+devices   = list("MB" "M1" "M2" "M3" "M4" "M5" "M6" "M7")
+modelPath = "/mnt/cadence_tools/gpdk045_v_6_0/gpdk045/../models/spectre/gpdk045.scs"
+outDir    = "/home/redhatacademy26/Documents/Siddhant_ACMOS/ea_results"
+;;------------------------------------------------------------------
+
+opParams = list("region" "id" "vgs" "vds" "vdsat" "gm" "gds")
+createDir(outDir)
+
+;; save the supply current and the operating point of every transistor inside the amplifier
+saveFile = strcat(outDir "/saves_ea.scs")
+port = outfile(saveFile "w")
+fprintf(port "save %s:p\n" supplySrc)
+foreach(d devices
+  fprintf(port "save")
+  foreach(p opParams fprintf(port " %s.%s:%s" eaInst d p))
+  fprintf(port "\n")
+)
+close(port)
+
+simulator('spectre)
+design(libName cellName "schematic")
+resultsDir(strcat(outDir "/sim_ea"))
+modelFile(list(modelPath "tt"))
+definitionFile(saveFile)
+temp(27)
+save('v "/OUT" "/INP" "/INN" "/VDD")
+
+desVar("VDDV" "1.1")
+desVar("VSHIFT" "0.1")
+desVar("CLOAD" "20f")
+
+procedure(eaWrite(name wave)
+  if(wave then
+    ocnPrint(?output strcat(outDir "/" name ".txt") ?numberNotation 'scientific ?precision 6 wave)
+  else
+    printf("eaWrite: no data for %s\n" name)
+  )
+)
+
+opPort = outfile(strcat(outDir "/ea_op.txt") "w")
+fprintf(opPort "case, device, param, value\n")
+sumPort = outfile(strcat(outDir "/ea_summary.txt") "w")
+fprintf(sumPort "case, VDD, VSHIFT, VOUT, VINN, IDD\n")
+
+foreach(vdd list("1.0" "1.1" "1.21")
+  foreach(vsh list("-0.1" "0.1" "0.3")
+    let((caseName vo vn idd w)
+      caseName = sprintf(nil "VDD%s_OUT%s" vdd vsh)
+      desVar("VDDV" vdd)
+      desVar("VSHIFT" vsh)
+      analysis('dc ?saveOppoint t)
+      analysis('ac ?start "1" ?stop "10G" ?dec "20")
+      run()
+      vo = car(errset(v("/OUT" ?result "dcOp")))
+      vn = car(errset(v("/INN" ?result "dcOp")))
+      idd = car(errset(getData(strcat(supplySrc ":p") ?result "dcOp")))
+      fprintf(sumPort "%s, %s, %s, %L, %L, %L\n" caseName vdd vsh vo vn idd)
+      printf("ea %s: VOUT=%L  VINN=%L  IDD=%L\n" caseName vo vn idd)
+      foreach(d devices
+        foreach(p opParams
+          w = car(errset(getData(strcat(eaInst "." d ":" p) ?result "dcOp")))
+          fprintf(opPort "%s, %s, %s, %L\n" caseName d p w)
+        )
+      )
+      eaWrite(strcat("ac_" caseName "_gain_dB") dB20(v("/OUT" ?result "ac")))
+      eaWrite(strcat("ac_" caseName "_phase_deg") phaseDeg(v("/OUT" ?result "ac")))
+      delete('analysis 'ac)
+      delete('analysis 'dc)
+    )
+  )
+)
+close(opPort)
+close(sumPort)
+printf("ea_test.ocn: done, results in %s\n" outDir)

@@ -1,0 +1,29 @@
+// sc_switch.va - test fixture: shorts the LDO output to ground between ton and toff
+//
+// Resistance is roff (1 GOhm) outside the short and ron during it, with 100 ns edges.
+// For a DC sweep set ton = 0 and toff > 0: the switch is then simply a resistor of value ron.
+
+`include "constants.vams"
+`include "disciplines.vams"
+
+module sc_switch(p, n);
+  inout p, n;
+  electrical p, n;
+
+  parameter real ton   = 100e-6;    // short applied (s)
+  parameter real toff  = 300e-6;    // short removed (s)
+  parameter real ron   = 0.1;       // resistance during the short (Ohm)
+  parameter real roff  = 1e9;       // resistance otherwise (Ohm)
+  parameter real tedge = 100e-9;    // switching time (s)
+
+  real s, f, g;
+
+  analog begin
+    @(initial_step) s = (ton <= 0.0 && toff > 0.0) ? 1.0 : 0.0;
+    @(timer(ton))  s = 1.0;
+    @(timer(toff)) s = 0.0;
+    f = transition(s, 0, tedge);
+    g = exp((1.0 - f) * ln(1.0 / roff) + f * ln(1.0 / ron));
+    I(p, n) <+ g * V(p, n);
+  end
+endmodule

@@ -1,0 +1,117 @@
+;; ldo_lim.ocn - LDO with the current limiter: short-circuit test, fixed vs adaptive trip level
+;;
+;; Cell "ldo_lim": copy of ldo_real plus
+;;   MS    sense PMOS (pmos1v, 1u / 45n, m = 1): source and bulk VIN, gate GATE, drain SNS
+;;   XLIM  ldo_limiter (Verilog-A): vin VIN, gate GATE, out VOUT, sns SNS, iest IEST, itrip ITRIP, flt FLT
+;;         parameter mode = MODE
+;;   XSC   sc_switch (Verilog-A): p VOUT, n gnd!   parameters ton = TON, toff = TOFF, ron = RSC
+;; Variables: VIN, ILOAD, ISTEP, RZ, CZ (as in ldo_real) and MODE, TON, TOFF, RSC.
+;;
+;; Runs (tt, 27 C):
+;;   1. Short circuit at 100 us, removed at 300 us: fixed (MODE 0) and adaptive (MODE 1) trip,
+;;      at loads 100 uA, 5 mA and 20 mA
+;;   2. Normal load step 100 uA -> 8.1 mA -> 100 uA, no short: the limiter must not trip
+;;   3. DC: output resistance swept 1 kOhm -> 0.1 Ohm, fixed mode: where the current is limited
+;;
+;; The transient uses method gear2only (the default trapezoidal method rang on GATE at the trip
+;; instant and took ~900k tiny steps). Waves are written on a 0.1 us grid.
+;; Wait for "ldo_lim.ocn: all done" before copying the results folder.
+;;
+;; Run from the CIW:  load("/home/redhatacademy26/Documents/Siddhant_ACMOS/ldo_lim.ocn")
+
+;;---------------- edit these if your names differ ----------------
+libName   = "Siddhant_ACMOS"
+cellName  = "ldo_lim"
+passInst  = "PM0"
+swInst    = "XSC"
+modelPath = "/mnt/cadence_tools/gpdk045_v_6_0/gpdk045/../models/spectre/gpdk045.scs"
+outDir    = "/home/redhatacademy26/Documents/Siddhant_ACMOS/ldo_lim_results"
+;;------------------------------------------------------------------
+
+createDir(outDir)
+saveFile = strcat(outDir "/saves_lim.scs")
+port = outfile(saveFile "w")
+fprintf(port "save %s:d %s:p\n" passInst swInst)
+close(port)
+
+simulator('spectre)
+design(libName cellName "schematic")
+resultsDir(strcat(outDir "/sim_lim"))
+modelFile(list(modelPath "tt"))
+definitionFile(saveFile)
+temp(27)
+save('v "/VOUT" "/GATE" "/EAO" "/IEST" "/ITRIP" "/FLT")
+
+desVar("VIN" "1.1")
+desVar("ILOAD" "100u")
+desVar("ISTEP" "0")
+desVar("RZ" "47k")
+desVar("CZ" "3.3p")
+desVar("MODE" "0")
+desVar("TON" "100u")
+desVar("TOFF" "300u")
+desVar("RSC" "0.1")
+
+;; tstep: for transient waves, resample on a fixed time grid (keeps the files small)
+procedure(limWrite(name wave @optional tstop tstep)
+  if(wave then
+    if(tstep then
+      ocnPrint(?output strcat(outDir "/" name ".txt") ?numberNotation 'scientific ?precision 6
+               ?from 0 ?to tstop ?step tstep wave)
+    else
+      ocnPrint(?output strcat(outDir "/" name ".txt") ?numberNotation 'scientific ?precision 6 wave)
+    )
+  else
+    printf("limWrite: no data for %s\n" name)
+  )
+)
+
+procedure(limTran(caseName tstop)
+  run()
+  limWrite(strcat(caseName "_VOUT")  v("/VOUT" ?result "tran") tstop 0.1e-6)
+  limWrite(strcat(caseName "_GATE")  v("/GATE" ?result "tran") tstop 0.1e-6)
+  limWrite(strcat(caseName "_IPASS") getData(strcat(passInst ":d") ?result "tran") tstop 0.1e-6)
+  limWrite(strcat(caseName "_IEST")  v("/IEST" ?result "tran") tstop 0.1e-6)
+  limWrite(strcat(caseName "_ITRIP") v("/ITRIP" ?result "tran") tstop 0.1e-6)
+  limWrite(strcat(caseName "_FLT")   v("/FLT" ?result "tran") tstop 0.1e-6)
+  printf("ldo_lim.ocn: %s done\n" caseName)
+)
+
+;; ---- Run 1: short circuit, fixed and adaptive, three loads
+analysis('tran ?stop "1.5m" ?maxstep "100n" ?errpreset "moderate" ?method "gear2only")
+foreach(md list(list("0" "fix") list("1" "adp"))
+  desVar("MODE" car(md))
+  foreach(ld list("100u" "5m" "20m")
+    desVar("ILOAD" ld)
+    limTran(strcat("sc_" cadr(md) "_L" ld) 1.5e-3)
+  )
+)
+delete('analysis 'tran)
+
+;; ---- Run 2: normal load step, no short (must not trip)
+desVar("ILOAD" "100u")
+desVar("ISTEP" "8m")
+desVar("TON" "1")
+desVar("TOFF" "2")
+analysis('tran ?stop "600u" ?maxstep "100n" ?errpreset "moderate" ?method "gear2only")
+foreach(md list(list("0" "fix") list("1" "adp"))
+  desVar("MODE" car(md))
+  limTran(strcat("step_" cadr(md)) 600e-6)
+)
+delete('analysis 'tran)
+desVar("ISTEP" "0")
+
+;; ---- Run 3: DC current limit, fixed mode, output resistance swept
+desVar("MODE" "0")
+desVar("TON" "0")
+desVar("TOFF" "1")
+analysis('dc ?param "RSC" ?start 0.1 ?stop 1000 ?dec 20)
+run()
+limWrite("dc_lim_VOUT"  v("/VOUT" ?result "dc"))
+limWrite("dc_lim_IPASS" getData(strcat(passInst ":d") ?result "dc"))
+limWrite("dc_lim_IEST"  v("/IEST" ?result "dc"))
+delete('analysis 'dc)
+desVar("TON" "100u")
+desVar("TOFF" "300u")
+
+printf("ldo_lim.ocn: all done, results in %s\n" outDir)

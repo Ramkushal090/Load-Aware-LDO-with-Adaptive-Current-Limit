@@ -1,0 +1,91 @@
+;; pass_pmos.ocn - check the LDO pass PMOS (gpdk045 pmos1v) at its real operating point
+;;
+;; Question: what width carries 20 mA with only 150 mV across it, and how low must the gate go?
+;;
+;; Runs (all at tt, 27 C):
+;;   1. Gate sweep 0 -> 1.0 V, source 1.0 V, drain 0.85 V (150 mV drop), for 7 widths (100 um .. 1.2 mm)
+;;   2. Drop sweep 0 -> 0.4 V across the device, gate at 0.1 V and 0.4 V, for 3 widths
+;;
+;; Schematic needed: cell "pass_pmos" (variables VIN, VG, VDROP, NM):
+;;   PM0 : pmos1v, Total Width = 10u, Fingers = 1, Length = 45n, Multiplier = NM
+;;         source and bulk -> VS+ ;  gate -> VG+ ;  drain -> VD+
+;;   VS  : vdc, DC voltage = VIN          (minus side to gnd)
+;;   VG  : vdc, DC voltage = VG           (minus side to gnd)
+;;   VD  : vdc, DC voltage = VIN-VDROP    (minus side to gnd)
+;;   Total width = 10 um x NM, so NM = 20 means 200 um.
+;;
+;; Run from the CIW:  load("/home/redhatacademy26/pass_pmos.ocn")
+
+;;---------------- edit these if your names differ ----------------
+libName   = "Siddhant_ACMOS"
+cellName  = "pass_pmos"
+instName  = "PM0"            ; pass transistor instance name
+drainSrc  = "VD"             ; drain voltage source instance name
+modelPath = "/mnt/cadence_tools/gpdk045_v_6_0/gpdk045/../models/spectre/gpdk045.scs"
+outDir    = "/home/redhatacademy26/pass_results"
+;;------------------------------------------------------------------
+
+params = list("gm" "gds" "vth" "cgg" "region")
+
+createDir(outDir)
+
+;; Save the drain current (through the drain source) and a few device values at every sweep point
+saveFile = strcat(outDir "/saves_pass.scs")
+port = outfile(saveFile "w")
+fprintf(port "save %s:p" drainSrc)
+foreach(p params fprintf(port " %s:%s" instName p))
+fprintf(port "\n")
+close(port)
+
+simulator('spectre)
+design(libName cellName "schematic")
+resultsDir(strcat(outDir "/sim_pass"))
+modelFile(list(modelPath "tt"))
+definitionFile(saveFile)
+temp(27)
+
+;; Write the drain current and device values of the last run to <outDir>/pass_<runName>_<name>.txt
+procedure(passDump(runName)
+  let((w)
+    w = getData(strcat(drainSrc ":p") ?result "dc")
+    if(w then
+      ocnPrint(?output strcat(outDir "/pass_" runName "_id.txt") ?numberNotation 'scientific ?precision 6 w)
+    else
+      printf("passDump: no drain current in run %s\n" runName)
+    )
+    foreach(p params
+      w = getData(strcat(instName ":" p) ?result "dc")
+      if(w then
+        ocnPrint(?output strcat(outDir "/pass_" runName "_" p ".txt") ?numberNotation 'scientific ?precision 6 w)
+      else
+        printf("passDump: no data for %s:%s in run %s\n" instName p runName)
+      )
+    )
+  )
+)
+
+desVar("VIN" "1.0")
+desVar("VDROP" "0.15")
+desVar("VG" "0.4")
+
+;; Run 1: gate sweeps at a 150 mV drop, 7 widths (NM x 10 um)
+foreach(nm list("10" "20" "40" "60" "80" "100" "120")
+  desVar("NM" nm)
+  desVar("VDROP" "0.15")
+  analysis('dc ?param "VG" ?start 0 ?stop 1.0 ?step 0.005)
+  run()
+  passDump(strcat("vg_NM" nm))
+)
+
+;; Run 2: drop sweeps (current vs voltage across the device) at two gate voltages, 3 widths
+foreach(nm list("20" "40" "100")
+  foreach(vg list("0.1" "0.4")
+    desVar("NM" nm)
+    desVar("VG" vg)
+    analysis('dc ?param "VDROP" ?start 0 ?stop 0.4 ?step 0.005)
+    run()
+    passDump(strcat("drop_NM" nm "_VG" vg))
+  )
+)
+
+printf("pass_pmos.ocn: done, results in %s\n" outDir)

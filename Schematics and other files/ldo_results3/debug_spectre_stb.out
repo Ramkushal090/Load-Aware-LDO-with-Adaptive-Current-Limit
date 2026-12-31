@@ -1,0 +1,219 @@
+
+Spectre (R) Circuit Simulator
+Version 23.1.0.275.isr2 64bit -- 13 Oct 2023
+Copyright (C) 1989-2023 Cadence Design Systems, Inc. All rights reserved worldwide. Cadence and Spectre are registered trademarks of Cadence Design Systems, Inc. All others are the property of their respective holders.
+
+Includes RSA BSAFE(R) Cryptographic or Security Protocol Software from RSA Security, Inc.
+
+User: redhatacademy26   Host: redhatacademy26   HostID: 10AC4379   PID: 45991
+Memory  available: 61.4078 GB  physical: 67.0123 GB
+Linux   : Red Hat Enterprise Linux release 8.10 (Ootpa)
+CPU Type: 12th Gen Intel(R) Core(TM) i9-12900K
+        Socket: Processors [Frequency] (Hyperthreaded Processor)
+        0:       0 [3200.0] (  1 ),  1 [3200.0] (),  2 [3200.0] (  3 )
+                 3 [3200.0] (),  4 [3200.0] (  5 ),  5 [3200.0] (),  6 [3200.0] (  7 )
+                 7 [3200.0] (),  8 [3200.0] (  9 ),  9 [3200.0] (), 10 [3200.0] ( 11 )
+                11 [3200.0] (), 12 [3200.0] ( 13 ), 13 [3200.0] (), 14 [4151.2] ( 15 )
+                15 [3200.0] (), 16 [3200.0] (), 17 [3200.0] (), 18 [3200.0] (), 19 [3200.0] ()
+                20 [3200.0] (), 21 [3200.0] (), 22 [3200.0] (), 23 [3200.0] ()
+        
+System load averages (1min, 5min, 15min) : 1.0 %, 0.9 %, 1.0 %
+Hyperthreading is enabled
+HPC is enabled
+
+
+Simulating `input.scs' on redhatacademy26 at 1:26:35 PM, Wed Nov 25, 2026 (process id: 45991).
+Current working directory: /home/redhatacademy26/simulation/ldo_behav/spectre/schematic/netlist
+Command line:
+    /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/bin/spectre -64  \
+        input.scs +escchars +log  \
+        ../../../../../ldo_results3/sim_ldo/psf/spectre.out +inter=mpsc  \
+        +mpssession=spectre2_36492_34 -format psfxl -raw  \
+        ../../../../../ldo_results3/sim_ldo/psf  \
+        +mpshost=redhatacademy26 +aps +mt +lqtimeout 900 -maxw 5 -maxn  \
+        5 -env ade +adespetkn=adespe
+spectre pid = 45991
+
+Licensing Information:
+[13:26:35.349089] Configured Lic search path (22.01-s002): 5280@172.16.201.225
+
+Licensing Information:
+[13:26:35.395779] Periodic Lic check successful
+
+Loading /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/cmi/lib/64bit/5.0/libinfineon_sh.so ...
+Loading /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/cmi/lib/64bit/5.0/libphilips_I_sh.so ...
+Loading /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/cmi/lib/64bit/5.0/libphilips_sh.so ...
+Loading /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/cmi/lib/64bit/5.0/libsparam_sh.so ...
+Loading /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/cmi/lib/64bit/5.0/libstmodels_sh.so ...
+Reading file:  /home/redhatacademy26/simulation/ldo_behav/spectre/schematic/netlist/input.scs
+Reading file:  /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/spectre/etc/configs/spectre.cfg
+Reading file:  /home/redhatacademy26/simulation/ldo_behav/spectre/schematic/netlist/ade_e.scs
+Reading file:  /home/redhatacademy26/ldo_results3/stb_analysis.scs
+Reading file:  /mnt/cadence_tools/gpdk045_v_6_0/models/spectre/gpdk045.scs
+Reading file:  /mnt/cadence_tools/gpdk045_v_6_0/models/spectre/gpdk045_mos.scs
+Reading file:  /mnt/cadence_tools/gpdk045_v_6_0/models/spectre/gpdk045_diode.scs
+Reading file:  /mnt/cadence_tools/gpdk045_v_6_0/models/spectre/gpdk045_bipolar.scs
+Reading file:  /mnt/cadence_tools/gpdk045_v_6_0/models/spectre/gpdk045_mimcap.scs
+Reading file:  /mnt/cadence_tools/gpdk045_v_6_0/models/spectre/gpdk045_moscap.scs
+Reading file:  /mnt/cadence_tools/gpdk045_v_6_0/models/spectre/gpdk045_resistor.scs
+Reading file:  /mnt/cadence_tools/gpdk045_v_6_0/models/spectre/gpdk045_inductor.scs
+Reading file:  /mnt/cadence_tools/gpdk045_v_6_0/models/spectre/gpdk045_soa.scs
+Time for NDB Parsing: CPU = 230.522 ms, elapsed = 296.938 ms.
+Time accumulated: CPU = 274.873 ms, elapsed = 296.939 ms.
+Peak resident memory used = 164 Mbytes.
+
+Reading link:  /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/spectre/etc/ahdl/discipline.h
+Reading file:  /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/spectre/etc/ahdl/disciplines.vams
+Reading link:  /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/spectre/etc/ahdl/constants.h
+Reading file:  /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/spectre/etc/ahdl/constants.vams
+Existing shared object for module bsource_2b273e is up to date.
+Installed compiled interface for bsource_2b273e.
+Time for Elaboration: CPU = 10.17 ms, elapsed = 13.6569 ms.
+Time accumulated: CPU = 285.09 ms, elapsed = 310.642 ms.
+Peak resident memory used = 176 Mbytes.
+
+
+Notice from spectre during hierarchy flattening.
+    The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
+
+ Start ADE Session ID: VR5o99LZd7ygeegH
+
+Time for EDB Visiting: CPU = 372 us, elapsed = 370.979 us.
+Time accumulated: CPU = 285.505 ms, elapsed = 311.056 ms.
+Peak resident memory used = 178 Mbytes.
+
+
+Notice from spectre during initial setup.
+    Multithreading is disabled due to the size of the design being too small.
+
+
+Global user options:
+         psfversion = 1.4.0
+            vabstol = 1e-06
+            iabstol = 1e-12
+               temp = 27
+               gmin = 1e-12
+             rforce = 1
+           maxnotes = 5
+           maxwarns = 5
+             digits = 5
+               cols = 80
+             pivrel = 0.001
+           sensfile = ../../../../../ldo_results3/sim_ldo/psf/sens.output
+     checklimitdest = psf
+               save = allpub
+             reltol = 0.001
+               tnom = 27
+             scalem = 1
+              scale = 1
+
+Scoped user options:
+
+Circuit inventory:
+              nodes 11
+              bsim4 1     
+     bsource_2b273e 1     
+          capacitor 2     
+             iprobe 1     
+            isource 2     
+           resistor 5     
+               vcvs 2     
+            vsource 2     
+
+Analysis and control statement inventory:
+                 dc 1     
+               info 7     
+                stb 1     
+
+Output statements:
+             .probe 0     
+           .measure 0     
+               save 1     
+
+Design checks inventory:
+          paramtest 1     
+
+
+Notice from spectre during initial setup.
+    Protected devices exist and are not included in the circuit inventory.
+    APS enabled.
+
+Time for parsing: CPU = 1.38 ms, elapsed = 2.76208 ms.
+Time accumulated: CPU = 286.916 ms, elapsed = 313.85 ms.
+Peak resident memory used = 181 Mbytes.
+
+~~~~~~~~~~~~~~~~~~~~~~
+Pre-Simulation Summary
+~~~~~~~~~~~~~~~~~~~~~~
+   -   (APS) Multi-threading. The recommended number of threads is 1, consider adding +mt=1 on command line.
+~~~~~~~~~~~~~~~~~~~~~~
+Entering remote command mode using MPSC service (spectre, ipi, v0.0, spectre2_36492_34, redhatacademy26).
+
+************************************************
+Stability Analysis `stb': freq = (1 Hz -> 1 GHz)
+************************************************
+Trying `homotopy = gmin'.
+
+Notice from spectre during DC analysis, during STB analysis `stb'.
+    Bad pivoting is found during DC analysis. Option dc_pivot_check=yes is recommended for possible improvement of convergence.
+
+DC simulation time: CPU = 1.796 ms, elapsed = 1.80101 ms.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/stb.stb ...
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/stb.margin.stb ...
+......9......8......7......6......5......4......3......2......1......0
+Gain margin = 107.974 dB at frequency = 281.351 MHz.
+Phase margin = 89.9969 Deg at frequency = 19.8153 kHz.
+Accumulated DC solution time =            1.81985 ms.
+Intrinsic stb analysis time =              2.93016 ms.
+Total time required for stb analysis `stb': CPU = 3.183 ms, elapsed = 4.78196 ms, util. = 66.6%.
+Time accumulated: CPU = 293.123 ms, elapsed = 911.379 ms.
+Peak resident memory used = 183 Mbytes.
+
+
+******************
+DC Analysis `dcOp'
+******************
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/dcOp.dc ...
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+    rabsshort = 1 mOhm
+
+Maximum value achieved for any signal of each quantity: 
+V: V(VIN) = 1.1 V
+I: I(VSUP:p) = 105 uA
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 482 us, elapsed = 1.23501 ms.
+Total time required for dc analysis `dcOp': CPU = 493 us, elapsed = 1.24502 ms, util. = 39.6%.
+Time accumulated: CPU = 293.702 ms, elapsed = 912.71 ms.
+Peak resident memory used = 183 Mbytes.
+
+dcOpInfo: writing operating point information to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/dcOpInfo.info ...
+modelParameter: writing model parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/modelParameter.info ...
+element: writing instance parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/element.info ...
+outputParameter: writing output parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/outputParameter.info ...
+designParamVals: writing netlist parameters to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/designParamVals.info ...
+primitives: writing primitives to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/primitives.info.primitives ...
+subckts: writing subcircuits to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/subckts.info.subckts ...

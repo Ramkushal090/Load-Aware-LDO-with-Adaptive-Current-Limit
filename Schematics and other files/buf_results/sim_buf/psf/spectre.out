@@ -1,0 +1,692 @@
+
+Spectre (R) Circuit Simulator
+Version 23.1.0.275.isr2 64bit -- 13 Oct 2023
+Copyright (C) 1989-2023 Cadence Design Systems, Inc. All rights reserved worldwide. Cadence and Spectre are registered trademarks of Cadence Design Systems, Inc. All others are the property of their respective holders.
+
+Includes RSA BSAFE(R) Cryptographic or Security Protocol Software from RSA Security, Inc.
+
+User: redhatacademy26   Host: redhatacademy26   HostID: 10AC4379   PID: 162534
+Memory  available: 58.1997 GB  physical: 67.0123 GB
+Linux   : Red Hat Enterprise Linux release 8.10 (Ootpa)
+CPU Type: 12th Gen Intel(R) Core(TM) i9-12900K
+        Socket: Processors [Frequency] (Hyperthreaded Processor)
+        0:       0 [4900.0] (  1 ),  1 [3200.0] (),  2 [3200.0] (  3 )
+                 3 [3200.0] (),  4 [3200.0] (  5 ),  5 [3200.0] (),  6 [3200.0] (  7 )
+                 7 [3200.0] (),  8 [3200.0] (  9 ),  9 [3200.0] (), 10 [3200.0] ( 11 )
+                11 [3200.0] (), 12 [4900.0] ( 13 ), 13 [3200.0] (), 14 [3200.0] ( 15 )
+                15 [3200.0] (), 16 [3200.0] (), 17 [3200.0] (), 18 [3200.0] (), 19 [3200.0] ()
+                20 [3200.0] (), 21 [3200.0] (), 22 [3200.0] (), 23 [3200.0] ()
+        
+System load averages (1min, 5min, 15min) : 8.2 %, 7.1 %, 6.9 %
+Hyperthreading is enabled
+HPC is enabled
+
+
+Simulating `input.scs' on redhatacademy26 at 2:29:59 AM, Fri Dec 4, 2026 (process id: 162534).
+Current working directory: /home/redhatacademy26/simulation/buf_tb/spectre/schematic/netlist
+Command line:
+    /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/bin/spectre -64  \
+        input.scs +escchars +log  \
+        ../../../../../Documents/Siddhant_ACMOS/buf_results/sim_buf/psf/spectre.out  \
+        +inter=mpsc +mpssession=spectre4_71722_33 -format psfxl -raw  \
+        ../../../../../Documents/Siddhant_ACMOS/buf_results/sim_buf/psf  \
+        +mpshost=redhatacademy26 +aps +mt +lqtimeout 900 -maxw 5 -maxn  \
+        5 -env ade +adespetkn=adespe
+spectre pid = 162534
+
+Licensing Information:
+[02:29:59.349145] Configured Lic search path (22.01-s002): 5280@172.16.201.225
+
+Licensing Information:
+[02:29:59.257114] Periodic Lic check successful
+
+Loading /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/cmi/lib/64bit/5.0/libinfineon_sh.so ...
+Loading /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/cmi/lib/64bit/5.0/libphilips_I_sh.so ...
+Loading /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/cmi/lib/64bit/5.0/libphilips_sh.so ...
+Loading /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/cmi/lib/64bit/5.0/libsparam_sh.so ...
+Loading /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/cmi/lib/64bit/5.0/libstmodels_sh.so ...
+Reading file:  /home/redhatacademy26/simulation/buf_tb/spectre/schematic/netlist/input.scs
+Reading file:  /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/spectre/etc/configs/spectre.cfg
+Reading file:  /home/redhatacademy26/simulation/buf_tb/spectre/schematic/netlist/ade_e.scs
+Reading file:  /home/redhatacademy26/Documents/Siddhant_ACMOS/buf_results/saves_buf.scs
+Reading file:  /mnt/cadence_tools/gpdk045_v_6_0/models/spectre/gpdk045.scs
+Reading file:  /mnt/cadence_tools/gpdk045_v_6_0/models/spectre/gpdk045_mos.scs
+Reading file:  /mnt/cadence_tools/gpdk045_v_6_0/models/spectre/gpdk045_diode.scs
+Reading file:  /mnt/cadence_tools/gpdk045_v_6_0/models/spectre/gpdk045_bipolar.scs
+Reading file:  /mnt/cadence_tools/gpdk045_v_6_0/models/spectre/gpdk045_mimcap.scs
+Reading file:  /mnt/cadence_tools/gpdk045_v_6_0/models/spectre/gpdk045_moscap.scs
+Reading file:  /mnt/cadence_tools/gpdk045_v_6_0/models/spectre/gpdk045_resistor.scs
+Reading file:  /mnt/cadence_tools/gpdk045_v_6_0/models/spectre/gpdk045_inductor.scs
+Reading file:  /mnt/cadence_tools/gpdk045_v_6_0/models/spectre/gpdk045_soa.scs
+Time for NDB Parsing: CPU = 227.104 ms, elapsed = 268.96 ms.
+Time accumulated: CPU = 271.985 ms, elapsed = 268.962 ms.
+Peak resident memory used = 165 Mbytes.
+
+Reading link:  /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/spectre/etc/ahdl/discipline.h
+Reading file:  /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/spectre/etc/ahdl/disciplines.vams
+Reading link:  /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/spectre/etc/ahdl/constants.h
+Reading file:  /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/spectre/etc/ahdl/constants.vams
+Existing shared object for module bsource_2b273e is up to date.
+Installed compiled interface for bsource_2b273e.
+Time for Elaboration: CPU = 10.571 ms, elapsed = 10.5531 ms.
+Time accumulated: CPU = 282.603 ms, elapsed = 279.562 ms.
+Peak resident memory used = 177 Mbytes.
+
+
+Notice from spectre during hierarchy flattening.
+    The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
+
+ Start ADE Session ID: AsJDRRgDOG8BtrWF
+
+Time for EDB Visiting: CPU = 378 us, elapsed = 379.086 us.
+Time accumulated: CPU = 283.03 ms, elapsed = 279.989 ms.
+Peak resident memory used = 178 Mbytes.
+
+
+Notice from spectre during initial setup.
+    Multithreading is disabled due to the size of the design being too small.
+
+
+Global user options:
+         psfversion = 1.4.0
+            vabstol = 1e-06
+            iabstol = 1e-12
+               temp = 27
+               gmin = 1e-12
+             rforce = 1
+           maxnotes = 5
+           maxwarns = 5
+             digits = 5
+               cols = 80
+             pivrel = 0.001
+           sensfile = ../../../../../Documents/Siddhant_ACMOS/buf_results/sim_buf/psf/sens.output
+     checklimitdest = psf
+               save = allpub
+             reltol = 0.001
+               tnom = 27
+             scalem = 1
+              scale = 1
+
+Scoped user options:
+
+Circuit inventory:
+              nodes 7
+              bsim4 3     
+     bsource_2b273e 3     
+            vsource 3     
+
+Analysis and control statement inventory:
+                 dc 1     
+               info 6     
+
+Output statements:
+             .probe 0     
+           .measure 0     
+               save 2     
+
+Design checks inventory:
+          paramtest 1     
+
+
+Notice from spectre during initial setup.
+    Protected devices exist and are not included in the circuit inventory.
+    APS enabled.
+
+Time for parsing: CPU = 1.376 ms, elapsed = 3.32403 ms.
+Time accumulated: CPU = 284.438 ms, elapsed = 283.345 ms.
+Peak resident memory used = 181 Mbytes.
+
+~~~~~~~~~~~~~~~~~~~~~~
+Pre-Simulation Summary
+~~~~~~~~~~~~~~~~~~~~~~
+   -   (APS) Multi-threading. The recommended number of threads is 1, consider adding +mt=1 on command line.
+~~~~~~~~~~~~~~~~~~~~~~
+Entering remote command mode using MPSC service (spectre, ipi, v0.0, spectre4_71722_33, redhatacademy26).
+
+*******************************
+DC Analysis `dc': VC = (0 -> 1)
+*******************************
+
+Opening the PSF file ../../../../../Documents/Siddhant_ACMOS/buf_results/sim_buf/psf/dc.dc ...
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+    rabsshort = 1 mOhm
+Trying `homotopy = gmin'.
+    dc: VC = 26e-03       (2.6 %), step = 2e-03        (200 m%)
+    dc: VC = 28e-03       (2.8 %), step = 2e-03        (200 m%)
+    dc: VC = 30e-03         (3 %), step = 2e-03        (200 m%)
+    dc: VC = 32e-03       (3.2 %), step = 2e-03        (200 m%)
+    dc: VC = 34e-03       (3.4 %), step = 2e-03        (200 m%)
+    dc: VC = 36e-03       (3.6 %), step = 2e-03        (200 m%)
+    dc: VC = 38e-03       (3.8 %), step = 2e-03        (200 m%)
+    dc: VC = 40e-03         (4 %), step = 2e-03        (200 m%)
+    dc: VC = 42e-03       (4.2 %), step = 2e-03        (200 m%)
+    dc: VC = 44e-03       (4.4 %), step = 2e-03        (200 m%)
+    dc: VC = 46e-03       (4.6 %), step = 2e-03        (200 m%)
+    dc: VC = 48e-03       (4.8 %), step = 2e-03        (200 m%)
+    dc: VC = 50e-03         (5 %), step = 2e-03        (200 m%)
+    dc: VC = 52e-03       (5.2 %), step = 2e-03        (200 m%)
+    dc: VC = 54e-03       (5.4 %), step = 2e-03        (200 m%)
+    dc: VC = 56e-03       (5.6 %), step = 2e-03        (200 m%)
+    dc: VC = 58e-03       (5.8 %), step = 2e-03        (200 m%)
+    dc: VC = 60e-03         (6 %), step = 2e-03        (200 m%)
+    dc: VC = 62e-03       (6.2 %), step = 2e-03        (200 m%)
+    dc: VC = 64e-03       (6.4 %), step = 2e-03        (200 m%)
+    dc: VC = 66e-03       (6.6 %), step = 2e-03        (200 m%)
+    dc: VC = 68e-03       (6.8 %), step = 2e-03        (200 m%)
+    dc: VC = 70e-03         (7 %), step = 2e-03        (200 m%)
+    dc: VC = 72e-03       (7.2 %), step = 2e-03        (200 m%)
+    dc: VC = 74e-03       (7.4 %), step = 2e-03        (200 m%)
+    dc: VC = 76e-03       (7.6 %), step = 2e-03        (200 m%)
+    dc: VC = 78e-03       (7.8 %), step = 2e-03        (200 m%)
+    dc: VC = 80e-03         (8 %), step = 2e-03        (200 m%)
+    dc: VC = 82e-03       (8.2 %), step = 2e-03        (200 m%)
+    dc: VC = 84e-03       (8.4 %), step = 2e-03        (200 m%)
+    dc: VC = 86e-03       (8.6 %), step = 2e-03        (200 m%)
+    dc: VC = 88e-03       (8.8 %), step = 2e-03        (200 m%)
+    dc: VC = 90e-03         (9 %), step = 2e-03        (200 m%)
+    dc: VC = 92e-03       (9.2 %), step = 2e-03        (200 m%)
+    dc: VC = 94e-03       (9.4 %), step = 2e-03        (200 m%)
+    dc: VC = 96e-03       (9.6 %), step = 2e-03        (200 m%)
+    dc: VC = 98e-03       (9.8 %), step = 2e-03        (200 m%)
+    dc: VC = 100e-03       (10 %), step = 2e-03        (200 m%)
+    dc: VC = 102e-03     (10.2 %), step = 2e-03        (200 m%)
+    dc: VC = 104e-03     (10.4 %), step = 2e-03        (200 m%)
+    dc: VC = 106e-03     (10.6 %), step = 2e-03        (200 m%)
+    dc: VC = 108e-03     (10.8 %), step = 2e-03        (200 m%)
+    dc: VC = 110e-03       (11 %), step = 2e-03        (200 m%)
+    dc: VC = 112e-03     (11.2 %), step = 2e-03        (200 m%)
+    dc: VC = 114e-03     (11.4 %), step = 2e-03        (200 m%)
+    dc: VC = 116e-03     (11.6 %), step = 2e-03        (200 m%)
+    dc: VC = 118e-03     (11.8 %), step = 2e-03        (200 m%)
+    dc: VC = 120e-03       (12 %), step = 2e-03        (200 m%)
+    dc: VC = 122e-03     (12.2 %), step = 2e-03        (200 m%)
+    dc: VC = 124e-03     (12.4 %), step = 2e-03        (200 m%)
+    dc: VC = 126e-03     (12.6 %), step = 2e-03        (200 m%)
+    dc: VC = 128e-03     (12.8 %), step = 2e-03        (200 m%)
+    dc: VC = 130e-03       (13 %), step = 2e-03        (200 m%)
+    dc: VC = 132e-03     (13.2 %), step = 2e-03        (200 m%)
+    dc: VC = 134e-03     (13.4 %), step = 2e-03        (200 m%)
+    dc: VC = 136e-03     (13.6 %), step = 2e-03        (200 m%)
+    dc: VC = 138e-03     (13.8 %), step = 2e-03        (200 m%)
+    dc: VC = 140e-03       (14 %), step = 2e-03        (200 m%)
+    dc: VC = 142e-03     (14.2 %), step = 2e-03        (200 m%)
+    dc: VC = 144e-03     (14.4 %), step = 2e-03        (200 m%)
+    dc: VC = 146e-03     (14.6 %), step = 2e-03        (200 m%)
+    dc: VC = 148e-03     (14.8 %), step = 2e-03        (200 m%)
+    dc: VC = 150e-03       (15 %), step = 2e-03        (200 m%)
+    dc: VC = 152e-03     (15.2 %), step = 2e-03        (200 m%)
+    dc: VC = 154e-03     (15.4 %), step = 2e-03        (200 m%)
+    dc: VC = 156e-03     (15.6 %), step = 2e-03        (200 m%)
+    dc: VC = 158e-03     (15.8 %), step = 2e-03        (200 m%)
+    dc: VC = 160e-03       (16 %), step = 2e-03        (200 m%)
+    dc: VC = 162e-03     (16.2 %), step = 2e-03        (200 m%)
+    dc: VC = 164e-03     (16.4 %), step = 2e-03        (200 m%)
+    dc: VC = 166e-03     (16.6 %), step = 2e-03        (200 m%)
+    dc: VC = 168e-03     (16.8 %), step = 2e-03        (200 m%)
+    dc: VC = 170e-03       (17 %), step = 2e-03        (200 m%)
+    dc: VC = 172e-03     (17.2 %), step = 2e-03        (200 m%)
+    dc: VC = 174e-03     (17.4 %), step = 2e-03        (200 m%)
+    dc: VC = 176e-03     (17.6 %), step = 2e-03        (200 m%)
+    dc: VC = 178e-03     (17.8 %), step = 2e-03        (200 m%)
+    dc: VC = 180e-03       (18 %), step = 2e-03        (200 m%)
+    dc: VC = 182e-03     (18.2 %), step = 2e-03        (200 m%)
+    dc: VC = 184e-03     (18.4 %), step = 2e-03        (200 m%)
+    dc: VC = 186e-03     (18.6 %), step = 2e-03        (200 m%)
+    dc: VC = 188e-03     (18.8 %), step = 2e-03        (200 m%)
+    dc: VC = 190e-03       (19 %), step = 2e-03        (200 m%)
+    dc: VC = 192e-03     (19.2 %), step = 2e-03        (200 m%)
+    dc: VC = 194e-03     (19.4 %), step = 2e-03        (200 m%)
+    dc: VC = 196e-03     (19.6 %), step = 2e-03        (200 m%)
+    dc: VC = 198e-03     (19.8 %), step = 2e-03        (200 m%)
+    dc: VC = 200e-03       (20 %), step = 2e-03        (200 m%)
+    dc: VC = 202e-03     (20.2 %), step = 2e-03        (200 m%)
+    dc: VC = 204e-03     (20.4 %), step = 2e-03        (200 m%)
+    dc: VC = 206e-03     (20.6 %), step = 2e-03        (200 m%)
+    dc: VC = 208e-03     (20.8 %), step = 2e-03        (200 m%)
+    dc: VC = 210e-03       (21 %), step = 2e-03        (200 m%)
+    dc: VC = 212e-03     (21.2 %), step = 2e-03        (200 m%)
+    dc: VC = 214e-03     (21.4 %), step = 2e-03        (200 m%)
+    dc: VC = 216e-03     (21.6 %), step = 2e-03        (200 m%)
+    dc: VC = 218e-03     (21.8 %), step = 2e-03        (200 m%)
+    dc: VC = 220e-03       (22 %), step = 2e-03        (200 m%)
+    dc: VC = 222e-03     (22.2 %), step = 2e-03        (200 m%)
+    dc: VC = 224e-03     (22.4 %), step = 2e-03        (200 m%)
+    dc: VC = 226e-03     (22.6 %), step = 2e-03        (200 m%)
+    dc: VC = 228e-03     (22.8 %), step = 2e-03        (200 m%)
+    dc: VC = 230e-03       (23 %), step = 2e-03        (200 m%)
+    dc: VC = 232e-03     (23.2 %), step = 2e-03        (200 m%)
+    dc: VC = 234e-03     (23.4 %), step = 2e-03        (200 m%)
+    dc: VC = 236e-03     (23.6 %), step = 2e-03        (200 m%)
+    dc: VC = 238e-03     (23.8 %), step = 2e-03        (200 m%)
+    dc: VC = 240e-03       (24 %), step = 2e-03        (200 m%)
+    dc: VC = 242e-03     (24.2 %), step = 2e-03        (200 m%)
+    dc: VC = 244e-03     (24.4 %), step = 2e-03        (200 m%)
+    dc: VC = 246e-03     (24.6 %), step = 2e-03        (200 m%)
+    dc: VC = 248e-03     (24.8 %), step = 2e-03        (200 m%)
+    dc: VC = 250e-03       (25 %), step = 2e-03        (200 m%)
+    dc: VC = 252e-03     (25.2 %), step = 2e-03        (200 m%)
+    dc: VC = 254e-03     (25.4 %), step = 2e-03        (200 m%)
+    dc: VC = 256e-03     (25.6 %), step = 2e-03        (200 m%)
+    dc: VC = 258e-03     (25.8 %), step = 2e-03        (200 m%)
+    dc: VC = 260e-03       (26 %), step = 2e-03        (200 m%)
+    dc: VC = 262e-03     (26.2 %), step = 2e-03        (200 m%)
+    dc: VC = 264e-03     (26.4 %), step = 2e-03        (200 m%)
+    dc: VC = 266e-03     (26.6 %), step = 2e-03        (200 m%)
+    dc: VC = 268e-03     (26.8 %), step = 2e-03        (200 m%)
+    dc: VC = 270e-03       (27 %), step = 2e-03        (200 m%)
+    dc: VC = 272e-03     (27.2 %), step = 2e-03        (200 m%)
+    dc: VC = 274e-03     (27.4 %), step = 2e-03        (200 m%)
+    dc: VC = 276e-03     (27.6 %), step = 2e-03        (200 m%)
+    dc: VC = 278e-03     (27.8 %), step = 2e-03        (200 m%)
+    dc: VC = 280e-03       (28 %), step = 2e-03        (200 m%)
+    dc: VC = 282e-03     (28.2 %), step = 2e-03        (200 m%)
+    dc: VC = 284e-03     (28.4 %), step = 2e-03        (200 m%)
+    dc: VC = 286e-03     (28.6 %), step = 2e-03        (200 m%)
+    dc: VC = 288e-03     (28.8 %), step = 2e-03        (200 m%)
+    dc: VC = 290e-03       (29 %), step = 2e-03        (200 m%)
+    dc: VC = 292e-03     (29.2 %), step = 2e-03        (200 m%)
+    dc: VC = 294e-03     (29.4 %), step = 2e-03        (200 m%)
+    dc: VC = 296e-03     (29.6 %), step = 2e-03        (200 m%)
+    dc: VC = 298e-03     (29.8 %), step = 2e-03        (200 m%)
+    dc: VC = 300e-03       (30 %), step = 2e-03        (200 m%)
+    dc: VC = 302e-03     (30.2 %), step = 2e-03        (200 m%)
+    dc: VC = 304e-03     (30.4 %), step = 2e-03        (200 m%)
+    dc: VC = 306e-03     (30.6 %), step = 2e-03        (200 m%)
+    dc: VC = 308e-03     (30.8 %), step = 2e-03        (200 m%)
+    dc: VC = 310e-03       (31 %), step = 2e-03        (200 m%)
+    dc: VC = 312e-03     (31.2 %), step = 2e-03        (200 m%)
+    dc: VC = 314e-03     (31.4 %), step = 2e-03        (200 m%)
+    dc: VC = 316e-03     (31.6 %), step = 2e-03        (200 m%)
+    dc: VC = 318e-03     (31.8 %), step = 2e-03        (200 m%)
+    dc: VC = 320e-03       (32 %), step = 2e-03        (200 m%)
+    dc: VC = 322e-03     (32.2 %), step = 2e-03        (200 m%)
+    dc: VC = 324e-03     (32.4 %), step = 2e-03        (200 m%)
+    dc: VC = 326e-03     (32.6 %), step = 2e-03        (200 m%)
+    dc: VC = 328e-03     (32.8 %), step = 2e-03        (200 m%)
+    dc: VC = 330e-03       (33 %), step = 2e-03        (200 m%)
+    dc: VC = 332e-03     (33.2 %), step = 2e-03        (200 m%)
+    dc: VC = 334e-03     (33.4 %), step = 2e-03        (200 m%)
+    dc: VC = 336e-03     (33.6 %), step = 2e-03        (200 m%)
+    dc: VC = 338e-03     (33.8 %), step = 2e-03        (200 m%)
+    dc: VC = 340e-03       (34 %), step = 2e-03        (200 m%)
+    dc: VC = 342e-03     (34.2 %), step = 2e-03        (200 m%)
+    dc: VC = 344e-03     (34.4 %), step = 2e-03        (200 m%)
+    dc: VC = 346e-03     (34.6 %), step = 2e-03        (200 m%)
+    dc: VC = 348e-03     (34.8 %), step = 2e-03        (200 m%)
+    dc: VC = 350e-03       (35 %), step = 2e-03        (200 m%)
+    dc: VC = 352e-03     (35.2 %), step = 2e-03        (200 m%)
+    dc: VC = 354e-03     (35.4 %), step = 2e-03        (200 m%)
+    dc: VC = 356e-03     (35.6 %), step = 2e-03        (200 m%)
+    dc: VC = 358e-03     (35.8 %), step = 2e-03        (200 m%)
+    dc: VC = 360e-03       (36 %), step = 2e-03        (200 m%)
+    dc: VC = 362e-03     (36.2 %), step = 2e-03        (200 m%)
+    dc: VC = 364e-03     (36.4 %), step = 2e-03        (200 m%)
+    dc: VC = 366e-03     (36.6 %), step = 2e-03        (200 m%)
+    dc: VC = 368e-03     (36.8 %), step = 2e-03        (200 m%)
+    dc: VC = 370e-03       (37 %), step = 2e-03        (200 m%)
+    dc: VC = 372e-03     (37.2 %), step = 2e-03        (200 m%)
+    dc: VC = 374e-03     (37.4 %), step = 2e-03        (200 m%)
+    dc: VC = 376e-03     (37.6 %), step = 2e-03        (200 m%)
+    dc: VC = 378e-03     (37.8 %), step = 2e-03        (200 m%)
+    dc: VC = 380e-03       (38 %), step = 2e-03        (200 m%)
+    dc: VC = 382e-03     (38.2 %), step = 2e-03        (200 m%)
+    dc: VC = 384e-03     (38.4 %), step = 2e-03        (200 m%)
+    dc: VC = 386e-03     (38.6 %), step = 2e-03        (200 m%)
+    dc: VC = 388e-03     (38.8 %), step = 2e-03        (200 m%)
+    dc: VC = 390e-03       (39 %), step = 2e-03        (200 m%)
+    dc: VC = 392e-03     (39.2 %), step = 2e-03        (200 m%)
+    dc: VC = 394e-03     (39.4 %), step = 2e-03        (200 m%)
+    dc: VC = 396e-03     (39.6 %), step = 2e-03        (200 m%)
+    dc: VC = 398e-03     (39.8 %), step = 2e-03        (200 m%)
+    dc: VC = 400e-03       (40 %), step = 2e-03        (200 m%)
+    dc: VC = 402e-03     (40.2 %), step = 2e-03        (200 m%)
+    dc: VC = 404e-03     (40.4 %), step = 2e-03        (200 m%)
+    dc: VC = 406e-03     (40.6 %), step = 2e-03        (200 m%)
+    dc: VC = 408e-03     (40.8 %), step = 2e-03        (200 m%)
+    dc: VC = 410e-03       (41 %), step = 2e-03        (200 m%)
+    dc: VC = 412e-03     (41.2 %), step = 2e-03        (200 m%)
+    dc: VC = 414e-03     (41.4 %), step = 2e-03        (200 m%)
+    dc: VC = 416e-03     (41.6 %), step = 2e-03        (200 m%)
+    dc: VC = 418e-03     (41.8 %), step = 2e-03        (200 m%)
+    dc: VC = 420e-03       (42 %), step = 2e-03        (200 m%)
+    dc: VC = 422e-03     (42.2 %), step = 2e-03        (200 m%)
+    dc: VC = 424e-03     (42.4 %), step = 2e-03        (200 m%)
+    dc: VC = 426e-03     (42.6 %), step = 2e-03        (200 m%)
+    dc: VC = 428e-03     (42.8 %), step = 2e-03        (200 m%)
+    dc: VC = 430e-03       (43 %), step = 2e-03        (200 m%)
+    dc: VC = 432e-03     (43.2 %), step = 2e-03        (200 m%)
+    dc: VC = 434e-03     (43.4 %), step = 2e-03        (200 m%)
+    dc: VC = 436e-03     (43.6 %), step = 2e-03        (200 m%)
+    dc: VC = 438e-03     (43.8 %), step = 2e-03        (200 m%)
+    dc: VC = 440e-03       (44 %), step = 2e-03        (200 m%)
+    dc: VC = 442e-03     (44.2 %), step = 2e-03        (200 m%)
+    dc: VC = 444e-03     (44.4 %), step = 2e-03        (200 m%)
+    dc: VC = 446e-03     (44.6 %), step = 2e-03        (200 m%)
+    dc: VC = 448e-03     (44.8 %), step = 2e-03        (200 m%)
+    dc: VC = 450e-03       (45 %), step = 2e-03        (200 m%)
+    dc: VC = 452e-03     (45.2 %), step = 2e-03        (200 m%)
+    dc: VC = 454e-03     (45.4 %), step = 2e-03        (200 m%)
+    dc: VC = 456e-03     (45.6 %), step = 2e-03        (200 m%)
+    dc: VC = 458e-03     (45.8 %), step = 2e-03        (200 m%)
+    dc: VC = 460e-03       (46 %), step = 2e-03        (200 m%)
+    dc: VC = 462e-03     (46.2 %), step = 2e-03        (200 m%)
+    dc: VC = 464e-03     (46.4 %), step = 2e-03        (200 m%)
+    dc: VC = 466e-03     (46.6 %), step = 2e-03        (200 m%)
+    dc: VC = 468e-03     (46.8 %), step = 2e-03        (200 m%)
+    dc: VC = 470e-03       (47 %), step = 2e-03        (200 m%)
+    dc: VC = 472e-03     (47.2 %), step = 2e-03        (200 m%)
+    dc: VC = 474e-03     (47.4 %), step = 2e-03        (200 m%)
+    dc: VC = 476e-03     (47.6 %), step = 2e-03        (200 m%)
+    dc: VC = 478e-03     (47.8 %), step = 2e-03        (200 m%)
+    dc: VC = 480e-03       (48 %), step = 2e-03        (200 m%)
+    dc: VC = 482e-03     (48.2 %), step = 2e-03        (200 m%)
+    dc: VC = 484e-03     (48.4 %), step = 2e-03        (200 m%)
+    dc: VC = 486e-03     (48.6 %), step = 2e-03        (200 m%)
+    dc: VC = 488e-03     (48.8 %), step = 2e-03        (200 m%)
+    dc: VC = 490e-03       (49 %), step = 2e-03        (200 m%)
+    dc: VC = 492e-03     (49.2 %), step = 2e-03        (200 m%)
+    dc: VC = 494e-03     (49.4 %), step = 2e-03        (200 m%)
+    dc: VC = 496e-03     (49.6 %), step = 2e-03        (200 m%)
+    dc: VC = 498e-03     (49.8 %), step = 2e-03        (200 m%)
+    dc: VC = 500e-03       (50 %), step = 2e-03        (200 m%)
+    dc: VC = 502e-03     (50.2 %), step = 2e-03        (200 m%)
+    dc: VC = 504e-03     (50.4 %), step = 2e-03        (200 m%)
+    dc: VC = 506e-03     (50.6 %), step = 2e-03        (200 m%)
+    dc: VC = 508e-03     (50.8 %), step = 2e-03        (200 m%)
+    dc: VC = 510e-03       (51 %), step = 2e-03        (200 m%)
+    dc: VC = 512e-03     (51.2 %), step = 2e-03        (200 m%)
+    dc: VC = 514e-03     (51.4 %), step = 2e-03        (200 m%)
+    dc: VC = 516e-03     (51.6 %), step = 2e-03        (200 m%)
+    dc: VC = 518e-03     (51.8 %), step = 2e-03        (200 m%)
+    dc: VC = 520e-03       (52 %), step = 2e-03        (200 m%)
+    dc: VC = 522e-03     (52.2 %), step = 2e-03        (200 m%)
+    dc: VC = 524e-03     (52.4 %), step = 2e-03        (200 m%)
+    dc: VC = 526e-03     (52.6 %), step = 2e-03        (200 m%)
+    dc: VC = 528e-03     (52.8 %), step = 2e-03        (200 m%)
+    dc: VC = 530e-03       (53 %), step = 2e-03        (200 m%)
+    dc: VC = 532e-03     (53.2 %), step = 2e-03        (200 m%)
+    dc: VC = 534e-03     (53.4 %), step = 2e-03        (200 m%)
+    dc: VC = 536e-03     (53.6 %), step = 2e-03        (200 m%)
+    dc: VC = 538e-03     (53.8 %), step = 2e-03        (200 m%)
+    dc: VC = 540e-03       (54 %), step = 2e-03        (200 m%)
+    dc: VC = 542e-03     (54.2 %), step = 2e-03        (200 m%)
+    dc: VC = 544e-03     (54.4 %), step = 2e-03        (200 m%)
+    dc: VC = 546e-03     (54.6 %), step = 2e-03        (200 m%)
+    dc: VC = 548e-03     (54.8 %), step = 2e-03        (200 m%)
+    dc: VC = 550e-03       (55 %), step = 2e-03        (200 m%)
+    dc: VC = 552e-03     (55.2 %), step = 2e-03        (200 m%)
+    dc: VC = 554e-03     (55.4 %), step = 2e-03        (200 m%)
+    dc: VC = 556e-03     (55.6 %), step = 2e-03        (200 m%)
+    dc: VC = 558e-03     (55.8 %), step = 2e-03        (200 m%)
+    dc: VC = 560e-03       (56 %), step = 2e-03        (200 m%)
+    dc: VC = 562e-03     (56.2 %), step = 2e-03        (200 m%)
+    dc: VC = 564e-03     (56.4 %), step = 2e-03        (200 m%)
+    dc: VC = 566e-03     (56.6 %), step = 2e-03        (200 m%)
+    dc: VC = 568e-03     (56.8 %), step = 2e-03        (200 m%)
+    dc: VC = 570e-03       (57 %), step = 2e-03        (200 m%)
+    dc: VC = 572e-03     (57.2 %), step = 2e-03        (200 m%)
+    dc: VC = 574e-03     (57.4 %), step = 2e-03        (200 m%)
+    dc: VC = 576e-03     (57.6 %), step = 2e-03        (200 m%)
+    dc: VC = 578e-03     (57.8 %), step = 2e-03        (200 m%)
+    dc: VC = 580e-03       (58 %), step = 2e-03        (200 m%)
+    dc: VC = 582e-03     (58.2 %), step = 2e-03        (200 m%)
+    dc: VC = 584e-03     (58.4 %), step = 2e-03        (200 m%)
+    dc: VC = 586e-03     (58.6 %), step = 2e-03        (200 m%)
+    dc: VC = 588e-03     (58.8 %), step = 2e-03        (200 m%)
+    dc: VC = 590e-03       (59 %), step = 2e-03        (200 m%)
+    dc: VC = 592e-03     (59.2 %), step = 2e-03        (200 m%)
+    dc: VC = 594e-03     (59.4 %), step = 2e-03        (200 m%)
+    dc: VC = 596e-03     (59.6 %), step = 2e-03        (200 m%)
+    dc: VC = 598e-03     (59.8 %), step = 2e-03        (200 m%)
+    dc: VC = 600e-03       (60 %), step = 2e-03        (200 m%)
+    dc: VC = 602e-03     (60.2 %), step = 2e-03        (200 m%)
+    dc: VC = 604e-03     (60.4 %), step = 2e-03        (200 m%)
+    dc: VC = 606e-03     (60.6 %), step = 2e-03        (200 m%)
+    dc: VC = 608e-03     (60.8 %), step = 2e-03        (200 m%)
+    dc: VC = 610e-03       (61 %), step = 2e-03        (200 m%)
+    dc: VC = 612e-03     (61.2 %), step = 2e-03        (200 m%)
+    dc: VC = 614e-03     (61.4 %), step = 2e-03        (200 m%)
+    dc: VC = 616e-03     (61.6 %), step = 2e-03        (200 m%)
+    dc: VC = 618e-03     (61.8 %), step = 2e-03        (200 m%)
+    dc: VC = 620e-03       (62 %), step = 2e-03        (200 m%)
+    dc: VC = 622e-03     (62.2 %), step = 2e-03        (200 m%)
+    dc: VC = 624e-03     (62.4 %), step = 2e-03        (200 m%)
+    dc: VC = 626e-03     (62.6 %), step = 2e-03        (200 m%)
+    dc: VC = 628e-03     (62.8 %), step = 2e-03        (200 m%)
+    dc: VC = 630e-03       (63 %), step = 2e-03        (200 m%)
+    dc: VC = 632e-03     (63.2 %), step = 2e-03        (200 m%)
+    dc: VC = 634e-03     (63.4 %), step = 2e-03        (200 m%)
+    dc: VC = 636e-03     (63.6 %), step = 2e-03        (200 m%)
+    dc: VC = 638e-03     (63.8 %), step = 2e-03        (200 m%)
+    dc: VC = 640e-03       (64 %), step = 2e-03        (200 m%)
+    dc: VC = 642e-03     (64.2 %), step = 2e-03        (200 m%)
+    dc: VC = 644e-03     (64.4 %), step = 2e-03        (200 m%)
+    dc: VC = 646e-03     (64.6 %), step = 2e-03        (200 m%)
+    dc: VC = 648e-03     (64.8 %), step = 2e-03        (200 m%)
+    dc: VC = 650e-03       (65 %), step = 2e-03        (200 m%)
+    dc: VC = 652e-03     (65.2 %), step = 2e-03        (200 m%)
+    dc: VC = 654e-03     (65.4 %), step = 2e-03        (200 m%)
+    dc: VC = 656e-03     (65.6 %), step = 2e-03        (200 m%)
+    dc: VC = 658e-03     (65.8 %), step = 2e-03        (200 m%)
+    dc: VC = 660e-03       (66 %), step = 2e-03        (200 m%)
+    dc: VC = 662e-03     (66.2 %), step = 2e-03        (200 m%)
+    dc: VC = 664e-03     (66.4 %), step = 2e-03        (200 m%)
+    dc: VC = 666e-03     (66.6 %), step = 2e-03        (200 m%)
+    dc: VC = 668e-03     (66.8 %), step = 2e-03        (200 m%)
+    dc: VC = 670e-03       (67 %), step = 2e-03        (200 m%)
+    dc: VC = 672e-03     (67.2 %), step = 2e-03        (200 m%)
+    dc: VC = 674e-03     (67.4 %), step = 2e-03        (200 m%)
+    dc: VC = 676e-03     (67.6 %), step = 2e-03        (200 m%)
+    dc: VC = 678e-03     (67.8 %), step = 2e-03        (200 m%)
+    dc: VC = 680e-03       (68 %), step = 2e-03        (200 m%)
+    dc: VC = 682e-03     (68.2 %), step = 2e-03        (200 m%)
+    dc: VC = 684e-03     (68.4 %), step = 2e-03        (200 m%)
+    dc: VC = 686e-03     (68.6 %), step = 2e-03        (200 m%)
+    dc: VC = 688e-03     (68.8 %), step = 2e-03        (200 m%)
+    dc: VC = 690e-03       (69 %), step = 2e-03        (200 m%)
+    dc: VC = 692e-03     (69.2 %), step = 2e-03        (200 m%)
+    dc: VC = 694e-03     (69.4 %), step = 2e-03        (200 m%)
+    dc: VC = 696e-03     (69.6 %), step = 2e-03        (200 m%)
+    dc: VC = 698e-03     (69.8 %), step = 2e-03        (200 m%)
+    dc: VC = 700e-03       (70 %), step = 2e-03        (200 m%)
+    dc: VC = 702e-03     (70.2 %), step = 2e-03        (200 m%)
+    dc: VC = 704e-03     (70.4 %), step = 2e-03        (200 m%)
+    dc: VC = 706e-03     (70.6 %), step = 2e-03        (200 m%)
+    dc: VC = 708e-03     (70.8 %), step = 2e-03        (200 m%)
+    dc: VC = 710e-03       (71 %), step = 2e-03        (200 m%)
+    dc: VC = 712e-03     (71.2 %), step = 2e-03        (200 m%)
+    dc: VC = 714e-03     (71.4 %), step = 2e-03        (200 m%)
+    dc: VC = 716e-03     (71.6 %), step = 2e-03        (200 m%)
+    dc: VC = 718e-03     (71.8 %), step = 2e-03        (200 m%)
+    dc: VC = 720e-03       (72 %), step = 2e-03        (200 m%)
+    dc: VC = 722e-03     (72.2 %), step = 2e-03        (200 m%)
+    dc: VC = 724e-03     (72.4 %), step = 2e-03        (200 m%)
+    dc: VC = 726e-03     (72.6 %), step = 2e-03        (200 m%)
+    dc: VC = 728e-03     (72.8 %), step = 2e-03        (200 m%)
+    dc: VC = 730e-03       (73 %), step = 2e-03        (200 m%)
+    dc: VC = 732e-03     (73.2 %), step = 2e-03        (200 m%)
+    dc: VC = 734e-03     (73.4 %), step = 2e-03        (200 m%)
+    dc: VC = 736e-03     (73.6 %), step = 2e-03        (200 m%)
+    dc: VC = 738e-03     (73.8 %), step = 2e-03        (200 m%)
+    dc: VC = 740e-03       (74 %), step = 2e-03        (200 m%)
+    dc: VC = 742e-03     (74.2 %), step = 2e-03        (200 m%)
+    dc: VC = 744e-03     (74.4 %), step = 2e-03        (200 m%)
+    dc: VC = 746e-03     (74.6 %), step = 2e-03        (200 m%)
+    dc: VC = 748e-03     (74.8 %), step = 2e-03        (200 m%)
+    dc: VC = 750e-03       (75 %), step = 2e-03        (200 m%)
+    dc: VC = 752e-03     (75.2 %), step = 2e-03        (200 m%)
+    dc: VC = 754e-03     (75.4 %), step = 2e-03        (200 m%)
+    dc: VC = 756e-03     (75.6 %), step = 2e-03        (200 m%)
+    dc: VC = 758e-03     (75.8 %), step = 2e-03        (200 m%)
+    dc: VC = 760e-03       (76 %), step = 2e-03        (200 m%)
+    dc: VC = 762e-03     (76.2 %), step = 2e-03        (200 m%)
+    dc: VC = 764e-03     (76.4 %), step = 2e-03        (200 m%)
+    dc: VC = 766e-03     (76.6 %), step = 2e-03        (200 m%)
+    dc: VC = 768e-03     (76.8 %), step = 2e-03        (200 m%)
+    dc: VC = 770e-03       (77 %), step = 2e-03        (200 m%)
+    dc: VC = 772e-03     (77.2 %), step = 2e-03        (200 m%)
+    dc: VC = 774e-03     (77.4 %), step = 2e-03        (200 m%)
+    dc: VC = 776e-03     (77.6 %), step = 2e-03        (200 m%)
+    dc: VC = 778e-03     (77.8 %), step = 2e-03        (200 m%)
+    dc: VC = 780e-03       (78 %), step = 2e-03        (200 m%)
+    dc: VC = 782e-03     (78.2 %), step = 2e-03        (200 m%)
+    dc: VC = 784e-03     (78.4 %), step = 2e-03        (200 m%)
+    dc: VC = 786e-03     (78.6 %), step = 2e-03        (200 m%)
+    dc: VC = 788e-03     (78.8 %), step = 2e-03        (200 m%)
+    dc: VC = 790e-03       (79 %), step = 2e-03        (200 m%)
+    dc: VC = 792e-03     (79.2 %), step = 2e-03        (200 m%)
+    dc: VC = 794e-03     (79.4 %), step = 2e-03        (200 m%)
+    dc: VC = 796e-03     (79.6 %), step = 2e-03        (200 m%)
+    dc: VC = 798e-03     (79.8 %), step = 2e-03        (200 m%)
+    dc: VC = 800e-03       (80 %), step = 2e-03        (200 m%)
+    dc: VC = 802e-03     (80.2 %), step = 2e-03        (200 m%)
+    dc: VC = 804e-03     (80.4 %), step = 2e-03        (200 m%)
+    dc: VC = 806e-03     (80.6 %), step = 2e-03        (200 m%)
+    dc: VC = 808e-03     (80.8 %), step = 2e-03        (200 m%)
+    dc: VC = 810e-03       (81 %), step = 2e-03        (200 m%)
+    dc: VC = 812e-03     (81.2 %), step = 2e-03        (200 m%)
+    dc: VC = 814e-03     (81.4 %), step = 2e-03        (200 m%)
+    dc: VC = 816e-03     (81.6 %), step = 2e-03        (200 m%)
+    dc: VC = 818e-03     (81.8 %), step = 2e-03        (200 m%)
+    dc: VC = 820e-03       (82 %), step = 2e-03        (200 m%)
+    dc: VC = 822e-03     (82.2 %), step = 2e-03        (200 m%)
+    dc: VC = 824e-03     (82.4 %), step = 2e-03        (200 m%)
+    dc: VC = 826e-03     (82.6 %), step = 2e-03        (200 m%)
+    dc: VC = 828e-03     (82.8 %), step = 2e-03        (200 m%)
+    dc: VC = 830e-03       (83 %), step = 2e-03        (200 m%)
+    dc: VC = 832e-03     (83.2 %), step = 2e-03        (200 m%)
+    dc: VC = 834e-03     (83.4 %), step = 2e-03        (200 m%)
+    dc: VC = 836e-03     (83.6 %), step = 2e-03        (200 m%)
+    dc: VC = 838e-03     (83.8 %), step = 2e-03        (200 m%)
+    dc: VC = 840e-03       (84 %), step = 2e-03        (200 m%)
+    dc: VC = 842e-03     (84.2 %), step = 2e-03        (200 m%)
+    dc: VC = 844e-03     (84.4 %), step = 2e-03        (200 m%)
+    dc: VC = 846e-03     (84.6 %), step = 2e-03        (200 m%)
+    dc: VC = 848e-03     (84.8 %), step = 2e-03        (200 m%)
+    dc: VC = 850e-03       (85 %), step = 2e-03        (200 m%)
+    dc: VC = 852e-03     (85.2 %), step = 2e-03        (200 m%)
+    dc: VC = 854e-03     (85.4 %), step = 2e-03        (200 m%)
+    dc: VC = 856e-03     (85.6 %), step = 2e-03        (200 m%)
+    dc: VC = 858e-03     (85.8 %), step = 2e-03        (200 m%)
+    dc: VC = 860e-03       (86 %), step = 2e-03        (200 m%)
+    dc: VC = 862e-03     (86.2 %), step = 2e-03        (200 m%)
+    dc: VC = 864e-03     (86.4 %), step = 2e-03        (200 m%)
+    dc: VC = 866e-03     (86.6 %), step = 2e-03        (200 m%)
+    dc: VC = 868e-03     (86.8 %), step = 2e-03        (200 m%)
+    dc: VC = 870e-03       (87 %), step = 2e-03        (200 m%)
+    dc: VC = 872e-03     (87.2 %), step = 2e-03        (200 m%)
+    dc: VC = 874e-03     (87.4 %), step = 2e-03        (200 m%)
+    dc: VC = 876e-03     (87.6 %), step = 2e-03        (200 m%)
+    dc: VC = 878e-03     (87.8 %), step = 2e-03        (200 m%)
+    dc: VC = 880e-03       (88 %), step = 2e-03        (200 m%)
+    dc: VC = 882e-03     (88.2 %), step = 2e-03        (200 m%)
+    dc: VC = 884e-03     (88.4 %), step = 2e-03        (200 m%)
+    dc: VC = 886e-03     (88.6 %), step = 2e-03        (200 m%)
+    dc: VC = 888e-03     (88.8 %), step = 2e-03        (200 m%)
+    dc: VC = 890e-03       (89 %), step = 2e-03        (200 m%)
+    dc: VC = 892e-03     (89.2 %), step = 2e-03        (200 m%)
+    dc: VC = 894e-03     (89.4 %), step = 2e-03        (200 m%)
+    dc: VC = 896e-03     (89.6 %), step = 2e-03        (200 m%)
+    dc: VC = 898e-03     (89.8 %), step = 2e-03        (200 m%)
+    dc: VC = 900e-03       (90 %), step = 2e-03        (200 m%)
+    dc: VC = 902e-03     (90.2 %), step = 2e-03        (200 m%)
+    dc: VC = 904e-03     (90.4 %), step = 2e-03        (200 m%)
+    dc: VC = 906e-03     (90.6 %), step = 2e-03        (200 m%)
+    dc: VC = 908e-03     (90.8 %), step = 2e-03        (200 m%)
+    dc: VC = 910e-03       (91 %), step = 2e-03        (200 m%)
+    dc: VC = 912e-03     (91.2 %), step = 2e-03        (200 m%)
+    dc: VC = 914e-03     (91.4 %), step = 2e-03        (200 m%)
+    dc: VC = 916e-03     (91.6 %), step = 2e-03        (200 m%)
+    dc: VC = 918e-03     (91.8 %), step = 2e-03        (200 m%)
+    dc: VC = 920e-03       (92 %), step = 2e-03        (200 m%)
+    dc: VC = 922e-03     (92.2 %), step = 2e-03        (200 m%)
+    dc: VC = 924e-03     (92.4 %), step = 2e-03        (200 m%)
+    dc: VC = 926e-03     (92.6 %), step = 2e-03        (200 m%)
+    dc: VC = 928e-03     (92.8 %), step = 2e-03        (200 m%)
+    dc: VC = 930e-03       (93 %), step = 2e-03        (200 m%)
+    dc: VC = 932e-03     (93.2 %), step = 2e-03        (200 m%)
+    dc: VC = 934e-03     (93.4 %), step = 2e-03        (200 m%)
+    dc: VC = 936e-03     (93.6 %), step = 2e-03        (200 m%)
+    dc: VC = 938e-03     (93.8 %), step = 2e-03        (200 m%)
+    dc: VC = 940e-03       (94 %), step = 2e-03        (200 m%)
+    dc: VC = 942e-03     (94.2 %), step = 2e-03        (200 m%)
+    dc: VC = 944e-03     (94.4 %), step = 2e-03        (200 m%)
+    dc: VC = 946e-03     (94.6 %), step = 2e-03        (200 m%)
+    dc: VC = 948e-03     (94.8 %), step = 2e-03        (200 m%)
+    dc: VC = 950e-03       (95 %), step = 2e-03        (200 m%)
+    dc: VC = 952e-03     (95.2 %), step = 2e-03        (200 m%)
+    dc: VC = 954e-03     (95.4 %), step = 2e-03        (200 m%)
+    dc: VC = 956e-03     (95.6 %), step = 2e-03        (200 m%)
+    dc: VC = 958e-03     (95.8 %), step = 2e-03        (200 m%)
+    dc: VC = 960e-03       (96 %), step = 2e-03        (200 m%)
+    dc: VC = 962e-03     (96.2 %), step = 2e-03        (200 m%)
+    dc: VC = 964e-03     (96.4 %), step = 2e-03        (200 m%)
+    dc: VC = 966e-03     (96.6 %), step = 2e-03        (200 m%)
+    dc: VC = 968e-03     (96.8 %), step = 2e-03        (200 m%)
+    dc: VC = 970e-03       (97 %), step = 2e-03        (200 m%)
+    dc: VC = 972e-03     (97.2 %), step = 2e-03        (200 m%)
+    dc: VC = 974e-03     (97.4 %), step = 2e-03        (200 m%)
+    dc: VC = 976e-03     (97.6 %), step = 2e-03        (200 m%)
+    dc: VC = 978e-03     (97.8 %), step = 2e-03        (200 m%)
+    dc: VC = 980e-03       (98 %), step = 2e-03        (200 m%)
+    dc: VC = 982e-03     (98.2 %), step = 2e-03        (200 m%)
+    dc: VC = 984e-03     (98.4 %), step = 2e-03        (200 m%)
+    dc: VC = 986e-03     (98.6 %), step = 2e-03        (200 m%)
+    dc: VC = 988e-03     (98.8 %), step = 2e-03        (200 m%)
+    dc: VC = 990e-03       (99 %), step = 2e-03        (200 m%)
+    dc: VC = 992e-03     (99.2 %), step = 2e-03        (200 m%)
+    dc: VC = 994e-03     (99.4 %), step = 2e-03        (200 m%)
+    dc: VC = 996e-03     (99.6 %), step = 2e-03        (200 m%)
+    dc: VC = 998e-03     (99.8 %), step = 2e-03        (200 m%)
+    dc: VC = 1            (100 %), step = 2e-03        (200 m%)
+
+Maximum value achieved for any signal of each quantity: 
+V: V(VDD) = 1.21 V
+I: I(VSUP:p) = 104.1 mA
+DC simulation time: CPU = 22.633 ms, elapsed = 23.6549 ms.
+
+Notice from spectre at VC = 1 during DC analysis `dc'.
+    The value of parameter 'VC' has been reset to the original value 0.5.
+
+Total time required for dc analysis `dc': CPU = 22.662 ms, elapsed = 23.679 ms, util. = 95.7%.
+Time accumulated: CPU = 310.319 ms, elapsed = 1.05171 s.
+Peak resident memory used = 183 Mbytes.
+
+modelParameter: writing model parameter values to rawfile.
+
+Opening the PSF file ../../../../../Documents/Siddhant_ACMOS/buf_results/sim_buf/psf/modelParameter.info ...
+element: writing instance parameter values to rawfile.
+
+Opening the PSF file ../../../../../Documents/Siddhant_ACMOS/buf_results/sim_buf/psf/element.info ...
+outputParameter: writing output parameter values to rawfile.
+
+Opening the PSF file ../../../../../Documents/Siddhant_ACMOS/buf_results/sim_buf/psf/outputParameter.info ...
+designParamVals: writing netlist parameters to rawfile.
+
+Opening the PSFASCII file ../../../../../Documents/Siddhant_ACMOS/buf_results/sim_buf/psf/designParamVals.info ...
+primitives: writing primitives to rawfile.
+
+Opening the PSFASCII file ../../../../../Documents/Siddhant_ACMOS/buf_results/sim_buf/psf/primitives.info.primitives ...
+subckts: writing subcircuits to rawfile.
+
+Opening the PSFASCII file ../../../../../Documents/Siddhant_ACMOS/buf_results/sim_buf/psf/subckts.info.subckts ...
+Licensing Information:
+Lic Summary:
+[02:43:19.371761] Cdslmd servers:5280@172.16.201.225
+[02:43:19.371771] Feature usage summary:
+[02:43:19.371771] Virtuoso_Multi_mode_Simulation
+
+
+Aggregate audit (2:43:19 AM, Fri Dec 4, 2026):
+Time used: CPU = 328 ms, elapsed = 800 s (13m  19.6s), util. = 41e-03%.
+Time spent in licensing: elapsed = 11.2 ms.
+Peak memory used = 187 Mbytes.
+Simulation started at: 2:29:59 AM, Fri Dec 4, 2026, ended at: 2:43:19 AM, Fri Dec 4, 2026, with elapsed time (wall clock): 800 s (13m  19.6s).
+spectre completes with 0 errors, 0 warnings, and 6 notices.

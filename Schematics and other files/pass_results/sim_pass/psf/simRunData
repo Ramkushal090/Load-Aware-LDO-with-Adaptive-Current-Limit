@@ -1,0 +1,10 @@
+HEADER
+"PSFversion" "1.00"
+"design" "(\"Siddhant_ACMOS\" \"pass_pmos\" \"schematic\" \"\")"
+"simulator" "spectre"
+"temperature" "27"
+"host" ""
+"date" "Nov 24 08:56:20 2026"
+"title" ""
+"analysisList" "()"
+END

@@ -1,0 +1,63 @@
+;; char_long.ocn - extra gm/ID characterisation at long channel lengths, for the error amplifier
+;;
+;; Same test circuits as char_mos.ocn (cells char_nmos and char_pmos, variables VGS, VDS, L).
+;; Runs VGS sweeps 0 -> 1.1 V at VDS = 0.5 V for L = 360n, 720n and 1u, for both devices.
+;; Output files use the same names as before (e.g. nmos_vgs_L360n_gm.txt), so analyze_char.py
+;; picks them up automatically.
+;;
+;; Run from the CIW:  load("/home/redhatacademy26/char_long.ocn")
+
+;;---------------- edit these if your names differ ----------------
+libName   = "Siddhant_ACMOS"
+devices   = list(list("char_nmos" "NM0" "nmos") list("char_pmos" "PM0" "pmos"))
+modelPath = "/mnt/cadence_tools/gpdk045_v_6_0/gpdk045/../models/spectre/gpdk045.scs"
+outDir    = "/home/redhatacademy26/char_results"
+lengths   = list("360n" "720n" "1u")
+;;------------------------------------------------------------------
+
+params = list("gm" "gds" "id" "ids" "vth" "vdsat" "cgg" "region")
+createDir(outDir)
+
+foreach(dev devices
+  let((cellName instName tag saveFile port)
+    cellName = nth(0 dev)
+    instName = nth(1 dev)
+    tag = nth(2 dev)
+
+    saveFile = strcat(outDir "/saves_long_" tag ".scs")
+    port = outfile(saveFile "w")
+    fprintf(port "save")
+    foreach(p params fprintf(port " %s:%s" instName p))
+    fprintf(port "\n")
+    close(port)
+
+    simulator('spectre)
+    design(libName cellName "schematic")
+    resultsDir(strcat(outDir "/sim_long_" tag))
+    modelFile(list(modelPath "tt"))
+    definitionFile(saveFile)
+    temp(27)
+
+    foreach(Lval lengths
+      desVar("L" Lval)
+      desVar("VDS" "0.5")
+      desVar("VGS" "0.6")
+      analysis('dc ?param "VGS" ?start 0 ?stop 1.1 ?step 0.005)
+      run()
+      foreach(p params
+        let((w)
+          w = getData(strcat(instName ":" p) ?result "dc")
+          if(w then
+            ocnPrint(?output strcat(outDir "/" tag "_vgs_L" Lval "_" p ".txt")
+                     ?numberNotation 'scientific ?precision 6 w)
+          else
+            printf("char_long: no data for %s:%s at L=%s\n" instName p Lval)
+          )
+        )
+      )
+      delete('analysis 'dc)
+    )
+    printf("char_long.ocn: %s done\n" tag)
+  )
+)
+printf("char_long.ocn: all done, results in %s\n" outDir)

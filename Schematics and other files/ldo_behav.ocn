@@ -1,0 +1,129 @@
+;; ldo_behav.ocn - behavioural LDO: real gpdk045 pass PMOS (400 um), ideal error amplifier and buffer
+;;
+;; Checks the hand calculations before the amplifier and buffer are designed:
+;;   1. Stability (stb): loop gain, unity-gain frequency, phase margin at 100 uA .. 20 mA,
+;;      plus the same loop without a buffer (RBUF = 500k) to show why the buffer is needed
+;;   2. DC: output vs load (load regulation) and output vs input (dropout, line regulation)
+;;   3. Transient: load step 100 uA -> 10 mA -> 100 uA with 100 ns edges
+;;   4. AC: PSRR (output response to a 1 V AC signal on the input)
+;; All at tt, 27 C.
+;;
+;; Schematic needed: cell "ldo_behav" with design variables
+;;   VIN, AEA, REA, CEA, RBUF, ILOAD, ISTEP  and net labels VIN, REF, FB, FBI, EAO, GATE, VOUT
+;;   (see the build table that comes with this script).
+;;
+;; Run from the CIW:  load("/home/redhatacademy26/ldo_behav.ocn")
+
+;;---------------- edit these if your names differ ----------------
+libName   = "Siddhant_ACMOS"
+cellName  = "ldo_behav"
+probeName = "/IPRB0"         ; iprobe instance in the feedback path
+modelPath = "/mnt/cadence_tools/gpdk045_v_6_0/gpdk045/../models/spectre/gpdk045.scs"
+outDir    = "/home/redhatacademy26/ldo_results"
+;;------------------------------------------------------------------
+
+createDir(outDir)
+
+simulator('spectre)
+design(libName cellName "schematic")
+resultsDir(strcat(outDir "/sim_ldo"))
+modelFile(list(modelPath "tt"))
+temp(27)
+save('v "/VOUT" "/GATE" "/FB" "/EAO" "/VIN")
+
+;; default values
+desVar("VIN" "1.1")
+desVar("AEA" "100")       ; error amplifier gain (40 dB)
+desVar("REA" "500k")      ; error amplifier output resistance
+desVar("CEA" "0.1p")      ; sets the amplifier's own pole at about 3 MHz
+desVar("RBUF" "50k")      ; buffer output resistance
+desVar("ILOAD" "1m")
+desVar("ISTEP" "0")       ; load step size, used only in the transient run
+
+sumPort = outfile(strcat(outDir "/ldo_summary.txt") "w")
+fprintf(sumPort "case, load, VIN, RBUF, VOUT_V, VGATE_V, loopgain_dB, UGF_Hz, PM_deg\n")
+
+procedure(ldoWrite(name wave)
+  if(wave then
+    ocnPrint(?output strcat(outDir "/" name ".txt") ?numberNotation 'scientific ?precision 6 wave)
+  else
+    printf("ldoWrite: no data for %s\n" name)
+  )
+)
+
+;; ---- Run 1: stability at several loads
+procedure(ldoStb(caseName load vin rbuf)
+  let((lg dc ugf pm vo vg)
+    desVar("ILOAD" load)
+    desVar("VIN" vin)
+    desVar("RBUF" rbuf)
+    desVar("ISTEP" "0")
+    analysis('dc ?saveOppoint t)
+    analysis('stb ?start "1" ?stop "1G" ?dec "20" ?probe probeName)
+    run()
+    vo = v("/VOUT" ?result "dcOp")
+    vg = v("/GATE" ?result "dcOp")
+    lg = getData("loopGain" ?result "stb")
+    dc = ugf = pm = nil
+    when(lg
+      dc = car(errset(value(dB20(lg) 1.0)))
+      ugf = car(errset(cross(dB20(lg) 0 1 "falling")))
+      pm = car(errset(phaseMargin(lg)))
+      ldoWrite(strcat("stb_" caseName "_gain_dB") dB20(lg))
+      ldoWrite(strcat("stb_" caseName "_phase_deg") phaseDeg(lg))
+    )
+    fprintf(sumPort "%s, %s, %s, %s, %L, %L, %L, %L, %L\n" caseName load vin rbuf vo vg dc ugf pm)
+    printf("stb %s: VOUT=%L  gain=%L dB  UGF=%L Hz  PM=%L deg\n" caseName vo dc ugf pm)
+    delete('analysis 'stb)
+    delete('analysis 'dc)
+  )
+)
+
+ldoStb("L100u"  "100u" "1.1" "50k")
+ldoStb("L1m"    "1m"   "1.1" "50k")
+ldoStb("L5m"    "5m"   "1.1" "50k")
+ldoStb("L10m"   "10m"  "1.1" "50k")
+ldoStb("L20m"   "20m"  "1.1" "50k")
+ldoStb("L20m_VIN1p0"  "20m"  "1.0" "50k")
+ldoStb("L100u_nobuf"  "100u" "1.1" "500k")
+ldoStb("L20m_nobuf"   "20m"  "1.1" "500k")
+close(sumPort)
+
+desVar("VIN" "1.1")
+desVar("RBUF" "50k")
+desVar("ISTEP" "0")
+
+;; ---- Run 2a: load regulation (output vs load current)
+analysis('dc ?param "ILOAD" ?start 100e-6 ?stop 20e-3 ?step 100e-6)
+run()
+ldoWrite("dc_load_VOUT" v("/VOUT" ?result "dc"))
+ldoWrite("dc_load_GATE" v("/GATE" ?result "dc"))
+delete('analysis 'dc)
+
+;; ---- Run 2b: dropout and line regulation (output vs input) at 20 mA
+desVar("ILOAD" "20m")
+analysis('dc ?param "VIN" ?start 0.7 ?stop 1.21 ?step 0.002)
+run()
+ldoWrite("dc_line_VOUT" v("/VOUT" ?result "dc"))
+ldoWrite("dc_line_GATE" v("/GATE" ?result "dc"))
+delete('analysis 'dc)
+desVar("VIN" "1.1")
+
+;; ---- Run 3: load step 100 uA -> 10 mA -> 100 uA (ISTEP adds 9.9 mA through the ipulse source)
+desVar("ILOAD" "100u")
+desVar("ISTEP" "9.9m")
+analysis('tran ?stop "600u" ?maxstep "20n" ?errpreset "moderate")
+run()
+ldoWrite("tran_VOUT" v("/VOUT" ?result "tran"))
+ldoWrite("tran_GATE" v("/GATE" ?result "tran"))
+delete('analysis 'tran)
+desVar("ISTEP" "0")
+
+;; ---- Run 4: PSRR at 20 mA (input source has AC magnitude 1)
+desVar("ILOAD" "20m")
+analysis('ac ?start "1" ?stop "100M" ?dec "20")
+run()
+ldoWrite("ac_psrr_VOUT_dB" dB20(v("/VOUT" ?result "ac")))
+delete('analysis 'ac)
+
+printf("ldo_behav.ocn: done, results in %s\n" outDir)

@@ -1,0 +1,45 @@
+// Generated for: spectre
+// Generated on: Nov 25 12:59:16 2026
+// Design library name: Siddhant_ACMOS
+// Design cell name: ldo_behav
+// Design view name: schematic
+simulator lang=spectre
+include "ade_e.scs"
+global 0
+parameters ISTEP=0 ILOAD=100u RBUF=50k CEA=0.1p REA=500k AEA=100 VIN=1.1
+include "/mnt/cadence_tools/gpdk045_v_6_0/gpdk045/../models/spectre/gpdk045.scs" section=tt
+
+// Library name: Siddhant_ACMOS
+// Cell name: ldo_behav
+// View name: schematic
+VREF (REF 0) vsource dc=400.0m type=dc
+VSUP (VIN 0) vsource dc=VIN mag=1 type=dc
+E1 (BUFX 0 EAO 0) vcvs gain=1.0
+E0 (EAX REF FBI REF) vcvs gain=AEA
+RESR (VOUT CX) resistor r=50m
+R2 (FB 0) resistor r=80K
+R1 (VOUT FB) resistor r=80K
+RBUF (BUFX GATE) resistor r=RBUF
+REA (EAX EAO) resistor r=REA
+COUT (CX 0) capacitor c=1u
+CEA (EAO 0) capacitor c=CEA
+PM0 (VOUT GATE VIN VIN) g45p1svt w=(10u) l=45n nf=1 as=1.4p ad=1.4p \
+        ps=20.28u pd=20.28u nrd=14m nrs=14m sa=140n sb=140n sd=160n \
+        sca=44.12978 scb=0.04989 scc=0.00563 m=(40)
+IPRB0 (FB FBI) iprobe
+ILOAD (VOUT 0) isource dc=ILOAD type=dc
+ISTEP (VOUT 0) isource type=pulse val0=0 val1=ISTEP period=1m delay=50u \
+        rise=100n fall=100n width=150u
+simulatorOptions options psfversion="1.4.0" reltol=1e-3 vabstol=1e-6 \
+    iabstol=1e-12 temp=27 tnom=27 scalem=1.0 scale=1.0 gmin=1e-12 rforce=1 \
+    maxnotes=5 maxwarns=5 digits=5 cols=80 pivrel=1e-3 \
+    sensfile="../../../../../ldo_results2/sim_ldo/psf/sens.output" \
+    checklimitdest=psf 
+modelParameter info what=models where=rawfile
+element info what=inst where=rawfile
+outputParameter info what=output where=rawfile
+designParamVals info what=parameters where=rawfile
+primitives info what=primitives where=rawfile
+subckts info what=subckts where=rawfile
+save VIN EAO FB GATE VOUT 
+saveOptions options save=allpub

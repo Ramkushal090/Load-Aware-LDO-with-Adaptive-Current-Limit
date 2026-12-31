@@ -1,0 +1,340 @@
+
+Spectre (R) Circuit Simulator
+Version 23.1.0.275.isr2 64bit -- 13 Oct 2023
+Copyright (C) 1989-2023 Cadence Design Systems, Inc. All rights reserved worldwide. Cadence and Spectre are registered trademarks of Cadence Design Systems, Inc. All others are the property of their respective holders.
+
+Includes RSA BSAFE(R) Cryptographic or Security Protocol Software from RSA Security, Inc.
+
+User: redhatacademy26   Host: redhatacademy26   HostID: 10AC4379   PID: 103210
+Memory  available: 56.8319 GB  physical: 67.0123 GB
+Linux   : Red Hat Enterprise Linux release 8.10 (Ootpa)
+CPU Type: 12th Gen Intel(R) Core(TM) i9-12900K
+        Socket: Processors [Frequency] (Hyperthreaded Processor)
+        0:       0 [3200.0] (  1 ),  1 [3200.0] (),  2 [3200.0] (  3 )
+                 3 [3200.0] (),  4 [3200.0] (  5 ),  5 [3200.0] (),  6 [4900.2] (  7 )
+                 7 [3200.0] (),  8 [3200.0] (  9 ),  9 [3200.0] (), 10 [3200.0] ( 11 )
+                11 [3200.0] (), 12 [4912.4] ( 13 ), 13 [3200.0] (), 14 [3200.0] ( 15 )
+                15 [3200.0] (), 16 [3200.0] (), 17 [3200.0] (), 18 [3200.0] (), 19 [3200.0] ()
+                20 [3200.0] (), 21 [3200.0] (), 22 [3200.0] (), 23 [3200.0] ()
+        
+System load averages (1min, 5min, 15min) : 8.5 %, 7.8 %, 5.6 %
+Hyperthreading is enabled
+HPC is enabled
+
+
+Simulating `input.scs' on redhatacademy26 at 9:59:43 AM, Sun Dec 6, 2026 (process id: 103210).
+Current working directory: /home/redhatacademy26/simulation/ldo_lim/spectre/schematic/netlist
+Command line:
+    /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/bin/spectre -64  \
+        input.scs +escchars +log  \
+        ../../../../../Documents/Siddhant_ACMOS/ldo_lim_results/sim_lim/psf/spectre.out  \
+        +inter=mpsc +mpssession=spectre1_93248_6 -format psfxl -raw  \
+        ../../../../../Documents/Siddhant_ACMOS/ldo_lim_results/sim_lim/psf  \
+        +mpshost=redhatacademy26 +aps +mt +lqtimeout 900 -maxw 5 -maxn  \
+        5 -env ade +adespetkn=adespe
+spectre pid = 103210
+
+Licensing Information:
+[09:59:43.349169] Configured Lic search path (22.01-s002): 5280@172.16.201.225
+
+Licensing Information:
+[09:59:43.200307] Periodic Lic check successful
+
+Loading /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/cmi/lib/64bit/5.0/libinfineon_sh.so ...
+Loading /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/cmi/lib/64bit/5.0/libphilips_I_sh.so ...
+Loading /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/cmi/lib/64bit/5.0/libphilips_sh.so ...
+Loading /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/cmi/lib/64bit/5.0/libsparam_sh.so ...
+Loading /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/cmi/lib/64bit/5.0/libstmodels_sh.so ...
+Reading file:  /home/redhatacademy26/simulation/ldo_lim/spectre/schematic/netlist/input.scs
+Reading file:  /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/spectre/etc/configs/spectre.cfg
+Reading file:  /home/redhatacademy26/simulation/ldo_lim/spectre/schematic/netlist/ade_e.scs
+Reading file:  /home/redhatacademy26/Documents/Siddhant_ACMOS/ldo_lim_results/saves_lim.scs
+Reading file:  /mnt/cadence_tools/gpdk045_v_6_0/models/spectre/gpdk045.scs
+Reading file:  /mnt/cadence_tools/gpdk045_v_6_0/models/spectre/gpdk045_mos.scs
+Reading file:  /mnt/cadence_tools/gpdk045_v_6_0/models/spectre/gpdk045_diode.scs
+Reading file:  /mnt/cadence_tools/gpdk045_v_6_0/models/spectre/gpdk045_bipolar.scs
+Reading file:  /mnt/cadence_tools/gpdk045_v_6_0/models/spectre/gpdk045_mimcap.scs
+Reading file:  /mnt/cadence_tools/gpdk045_v_6_0/models/spectre/gpdk045_moscap.scs
+Reading file:  /mnt/cadence_tools/gpdk045_v_6_0/models/spectre/gpdk045_resistor.scs
+Reading file:  /mnt/cadence_tools/gpdk045_v_6_0/models/spectre/gpdk045_inductor.scs
+Reading file:  /mnt/cadence_tools/gpdk045_v_6_0/models/spectre/gpdk045_soa.scs
+Reading file:  /home/redhatacademy26/Documents/Siddhant_ACMOS/ldo_limiter/veriloga/veriloga.va
+Reading file:  /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/spectre/etc/ahdl/constants.vams
+Reading file:  /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/spectre/etc/ahdl/disciplines.vams
+Reading file:  /home/redhatacademy26/Documents/Siddhant_ACMOS/sc_switch/veriloga/veriloga.va
+Time for NDB Parsing: CPU = 231.484 ms, elapsed = 280.195 ms.
+Time accumulated: CPU = 275.272 ms, elapsed = 280.196 ms.
+Peak resident memory used = 165 Mbytes.
+
+Existing shared object for module ldo_limiter is up to date.
+Installed compiled interface for ldo_limiter.
+Existing shared object for module sc_switch is up to date.
+Installed compiled interface for sc_switch.
+Reading link:  /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/spectre/etc/ahdl/discipline.h
+Reading link:  /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/spectre/etc/ahdl/constants.h
+Existing shared object for module bsource_2b273e is up to date.
+Installed compiled interface for bsource_2b273e.
+Time for Elaboration: CPU = 12.301 ms, elapsed = 12.367 ms.
+Time accumulated: CPU = 287.612 ms, elapsed = 292.602 ms.
+Peak resident memory used = 175 Mbytes.
+
+
+Notice from spectre during hierarchy flattening.
+    The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
+
+ Start ADE Session ID: O6DA2pXZVelbUcgk
+
+Time for EDB Visiting: CPU = 691 us, elapsed = 690.937 us.
+Time accumulated: CPU = 288.348 ms, elapsed = 293.338 ms.
+Peak resident memory used = 177 Mbytes.
+
+
+Notice from spectre during topology check.
+    Only one connection to the following 3 nodes:
+        IEST
+        ITRIP
+        FLT
+Notice from spectre during initial setup.
+    Multithreading is disabled due to the size of the design being too small.
+
+
+Global user options:
+         psfversion = 1.4.0
+            vabstol = 1e-06
+            iabstol = 1e-12
+               temp = 27
+               gmin = 1e-12
+             rforce = 1
+           maxnotes = 5
+           maxwarns = 5
+             digits = 5
+               cols = 80
+             pivrel = 0.001
+           sensfile = ../../../../../Documents/Siddhant_ACMOS/ldo_lim_results/sim_lim/psf/sens.output
+     checklimitdest = psf
+               save = allpub
+             reltol = 0.001
+               tnom = 27
+             scalem = 1
+              scale = 1
+
+Scoped user options:
+
+Circuit inventory:
+              nodes 32
+              bsim4 14    
+     bsource_2b273e 14    
+          capacitor 2     
+             iprobe 1     
+            isource 3     
+        ldo_limiter 1     
+           resistor 4     
+          sc_switch 1     
+            vsource 2     
+
+Analysis and control statement inventory:
+                 dc 1     
+               info 6     
+
+Output statements:
+             .probe 0     
+           .measure 0     
+               save 2     
+
+Design checks inventory:
+          paramtest 1     
+
+
+Notice from spectre during initial setup.
+    Protected devices exist and are not included in the circuit inventory.
+    APS enabled.
+
+Time for parsing: CPU = 1.553 ms, elapsed = 2.90585 ms.
+Time accumulated: CPU = 289.934 ms, elapsed = 296.277 ms.
+Peak resident memory used = 180 Mbytes.
+
+~~~~~~~~~~~~~~~~~~~~~~
+Pre-Simulation Summary
+~~~~~~~~~~~~~~~~~~~~~~
+   -   (APS) Multi-threading. The recommended number of threads is 1, consider adding +mt=1 on command line.
+~~~~~~~~~~~~~~~~~~~~~~
+Entering remote command mode using MPSC service (spectre, ipi, v0.0, spectre1_93248_6, redhatacademy26).
+
+******************************************
+DC Analysis `dc': RSC = (100e-03 -> 1e+03)
+******************************************
+
+Opening the PSF file ../../../../../Documents/Siddhant_ACMOS/ldo_lim_results/sim_lim/psf/dc.dc ...
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+    rabsshort = 1 mOhm
+Trying `homotopy = gmin'.
+
+Notice from spectre at RSC = 100e-03 during DC analysis `dc'.
+    Bad pivoting is found during DC analysis. Option dc_pivot_check=yes is recommended for possible improvement of convergence.
+Notice from spectre at RSC = 112.202e-03 during DC analysis `dc'.
+    Bad pivoting is found during DC analysis. Option dc_pivot_check=yes is recommended for possible improvement of convergence.
+Notice from spectre at RSC = 125.893e-03 during DC analysis `dc'.
+    Bad pivoting is found during DC analysis. Option dc_pivot_check=yes is recommended for possible improvement of convergence.
+
+    dc: RSC = 125.9e-03    (2.5 %), step = 13.69e-03    (1.25 %)
+
+Notice from spectre at RSC = 141.254e-03 during DC analysis `dc'.
+    Bad pivoting is found during DC analysis. Option dc_pivot_check=yes is recommended for possible improvement of convergence.
+
+    dc: RSC = 141.3e-03   (3.75 %), step = 15.36e-03    (1.25 %)
+
+Notice from spectre at RSC = 158.489e-03 during DC analysis `dc'.
+    Bad pivoting is found during DC analysis. Option dc_pivot_check=yes is recommended for possible improvement of convergence.
+        Further occurrences of this notice will be suppressed.
+
+    dc: RSC = 158.5e-03      (5 %), step = 17.24e-03    (1.25 %)
+    dc: RSC = 177.8e-03   (6.25 %), step = 19.34e-03    (1.25 %)
+    dc: RSC = 199.5e-03    (7.5 %), step = 21.7e-03     (1.25 %)
+    dc: RSC = 223.9e-03   (8.75 %), step = 24.35e-03    (1.25 %)
+    dc: RSC = 251.2e-03     (10 %), step = 27.32e-03    (1.25 %)
+    dc: RSC = 281.8e-03   (11.2 %), step = 30.65e-03    (1.25 %)
+    dc: RSC = 316.2e-03   (12.5 %), step = 34.39e-03    (1.25 %)
+    dc: RSC = 354.8e-03   (13.8 %), step = 38.59e-03    (1.25 %)
+    dc: RSC = 398.1e-03     (15 %), step = 43.29e-03    (1.25 %)
+    dc: RSC = 446.7e-03   (16.2 %), step = 48.58e-03    (1.25 %)
+    dc: RSC = 501.2e-03   (17.5 %), step = 54.5e-03     (1.25 %)
+    dc: RSC = 562.3e-03   (18.8 %), step = 61.15e-03    (1.25 %)
+    dc: RSC = 631e-03       (20 %), step = 68.62e-03    (1.25 %)
+    dc: RSC = 707.9e-03   (21.2 %), step = 76.99e-03    (1.25 %)
+    dc: RSC = 794.3e-03   (22.5 %), step = 86.38e-03    (1.25 %)
+    dc: RSC = 891.3e-03   (23.8 %), step = 96.92e-03    (1.25 %)
+    dc: RSC = 1             (25 %), step = 108.7e-03    (1.25 %)
+    dc: RSC = 1.122       (26.2 %), step = 122e-03      (1.25 %)
+    dc: RSC = 1.259       (27.5 %), step = 136.9e-03    (1.25 %)
+    dc: RSC = 1.413       (28.7 %), step = 153.6e-03    (1.25 %)
+    dc: RSC = 1.585         (30 %), step = 172.4e-03    (1.25 %)
+    dc: RSC = 1.778       (31.2 %), step = 193.4e-03    (1.25 %)
+    dc: RSC = 1.995       (32.5 %), step = 217e-03      (1.25 %)
+    dc: RSC = 2.239       (33.8 %), step = 243.5e-03    (1.25 %)
+    dc: RSC = 2.512         (35 %), step = 273.2e-03    (1.25 %)
+    dc: RSC = 2.818       (36.2 %), step = 306.5e-03    (1.25 %)
+    dc: RSC = 3.162       (37.5 %), step = 343.9e-03    (1.25 %)
+    dc: RSC = 3.548       (38.8 %), step = 385.9e-03    (1.25 %)
+    dc: RSC = 3.981         (40 %), step = 432.9e-03    (1.25 %)
+    dc: RSC = 4.467       (41.2 %), step = 485.8e-03    (1.25 %)
+    dc: RSC = 5.012       (42.5 %), step = 545e-03      (1.25 %)
+    dc: RSC = 5.623       (43.8 %), step = 611.5e-03    (1.25 %)
+    dc: RSC = 6.31          (45 %), step = 686.2e-03    (1.25 %)
+    dc: RSC = 7.079       (46.2 %), step = 769.9e-03    (1.25 %)
+    dc: RSC = 7.943       (47.5 %), step = 863.8e-03    (1.25 %)
+    dc: RSC = 8.913       (48.8 %), step = 969.2e-03    (1.25 %)
+    dc: RSC = 10            (50 %), step = 1.087        (1.25 %)
+    dc: RSC = 11.22       (51.2 %), step = 1.22         (1.25 %)
+    dc: RSC = 12.59       (52.5 %), step = 1.369        (1.25 %)
+    dc: RSC = 14.13       (53.8 %), step = 1.536        (1.25 %)
+    dc: RSC = 15.85         (55 %), step = 1.724        (1.25 %)
+    dc: RSC = 17.78       (56.2 %), step = 1.934        (1.25 %)
+    dc: RSC = 19.95       (57.5 %), step = 2.17         (1.25 %)
+    dc: RSC = 22.39       (58.8 %), step = 2.435        (1.25 %)
+    dc: RSC = 25.12         (60 %), step = 2.732        (1.25 %)
+    dc: RSC = 28.18       (61.3 %), step = 3.065        (1.25 %)
+    dc: RSC = 31.62       (62.5 %), step = 3.439        (1.25 %)
+    dc: RSC = 35.48       (63.7 %), step = 3.859        (1.25 %)
+    dc: RSC = 39.81         (65 %), step = 4.329        (1.25 %)
+    dc: RSC = 44.67       (66.2 %), step = 4.858        (1.25 %)
+    dc: RSC = 50.12       (67.5 %), step = 5.45         (1.25 %)
+    dc: RSC = 56.23       (68.8 %), step = 6.115        (1.25 %)
+    dc: RSC = 63.1          (70 %), step = 6.862        (1.25 %)
+    dc: RSC = 70.79       (71.2 %), step = 7.699        (1.25 %)
+    dc: RSC = 79.43       (72.5 %), step = 8.638        (1.25 %)
+    dc: RSC = 89.13       (73.8 %), step = 9.692        (1.25 %)
+    dc: RSC = 100           (75 %), step = 10.87        (1.25 %)
+    dc: RSC = 112.2       (76.2 %), step = 12.2         (1.25 %)
+    dc: RSC = 125.9       (77.5 %), step = 13.69        (1.25 %)
+    dc: RSC = 141.3       (78.8 %), step = 15.36        (1.25 %)
+    dc: RSC = 158.5         (80 %), step = 17.24        (1.25 %)
+    dc: RSC = 177.8       (81.2 %), step = 19.34        (1.25 %)
+    dc: RSC = 199.5       (82.5 %), step = 21.7         (1.25 %)
+    dc: RSC = 223.9       (83.8 %), step = 24.35        (1.25 %)
+    dc: RSC = 251.2         (85 %), step = 27.32        (1.25 %)
+    dc: RSC = 281.8       (86.2 %), step = 30.65        (1.25 %)
+    dc: RSC = 316.2       (87.5 %), step = 34.39        (1.25 %)
+    dc: RSC = 354.8       (88.8 %), step = 38.59        (1.25 %)
+    dc: RSC = 398.1         (90 %), step = 43.29        (1.25 %)
+    dc: RSC = 446.7       (91.2 %), step = 48.58        (1.25 %)
+    dc: RSC = 501.2       (92.5 %), step = 54.5         (1.25 %)
+    dc: RSC = 562.3       (93.8 %), step = 61.15        (1.25 %)
+    dc: RSC = 631           (95 %), step = 68.62        (1.25 %)
+    dc: RSC = 707.9       (96.2 %), step = 76.99        (1.25 %)
+    dc: RSC = 794.3       (97.5 %), step = 86.38        (1.25 %)
+    dc: RSC = 891.3       (98.8 %), step = 96.92        (1.25 %)
+    dc: RSC = 1e+03        (100 %), step = 108.7        (1.25 %)
+
+Maximum value achieved for any signal of each quantity: 
+V: V(ITRIP) = 30 V
+I: I(VSUP:p) = 928.3 uA
+Maximum value of each quantity, excluding Verilog-A modules or dangling current sources:
+V: V(XEA.TAIL) = 1 V
+I: I(VSUP:p) = 928.3 uA
+DC simulation time: CPU = 17.99 ms, elapsed = 18.842 ms.
+
+Notice from spectre at RSC = 1e+03 during DC analysis `dc'.
+    The value of parameter 'RSC' has been reset to the original value 0.1.
+
+Total time required for dc analysis `dc': CPU = 18.019 ms, elapsed = 18.8661 ms, util. = 95.5%.
+Time accumulated: CPU = 310.96 ms, elapsed = 1.0467 s.
+Peak resident memory used = 183 Mbytes.
+
+
+Notice from spectre.
+    76 notices suppressed.
+
+modelParameter: writing model parameter values to rawfile.
+
+Opening the PSF file ../../../../../Documents/Siddhant_ACMOS/ldo_lim_results/sim_lim/psf/modelParameter.info ...
+element: writing instance parameter values to rawfile.
+
+Opening the PSF file ../../../../../Documents/Siddhant_ACMOS/ldo_lim_results/sim_lim/psf/element.info ...
+outputParameter: writing output parameter values to rawfile.
+
+Opening the PSF file ../../../../../Documents/Siddhant_ACMOS/ldo_lim_results/sim_lim/psf/outputParameter.info ...
+designParamVals: writing netlist parameters to rawfile.
+
+Opening the PSFASCII file ../../../../../Documents/Siddhant_ACMOS/ldo_lim_results/sim_lim/psf/designParamVals.info ...
+primitives: writing primitives to rawfile.
+
+Opening the PSFASCII file ../../../../../Documents/Siddhant_ACMOS/ldo_lim_results/sim_lim/psf/primitives.info.primitives ...
+subckts: writing subcircuits to rawfile.
+
+Opening the PSFASCII file ../../../../../Documents/Siddhant_ACMOS/ldo_lim_results/sim_lim/psf/subckts.info.subckts ...
+
+Spectre received SIGTERM sent from PID: 103207 with UID: 1000.
+Process hierarchy of PID 103207 :
+    PID        COMMAND
+    103207     /mnt/cadence_tools/IC23.1/IC/tools/bin/64bit/cdsServIpc -c 47777 -n 16 -r 0 -x cd /home/redhatacademy26/simulation/ldo_lim/spectre/schematic/netlist ; ./runSimulation 
+    93248      /mnt/cadence_tools/IC23.1/IC/tools.lnx86/dfII/bin/64bit/virtuoso 
+    93221      -sh 
+    93142      bash 
+    93101      /usr/libexec/gnome-terminal-server 
+    91436      /usr/lib/systemd/systemd --user 
+About to end simulation, please wait for a moment...
+Licensing Information:
+Lic Summary:
+[10:12:28.048339] Cdslmd servers:5280@172.16.201.225
+[10:12:28.048362] Feature usage summary:
+[10:12:28.048362] Virtuoso_Multi_mode_Simulation
+
+
+Error found by spectre.
+    ERROR (SPECTRE-25): The simulation is stopped either by the user or the farm.
+
+
+Aggregate audit (10:12:28 AM, Sun Dec 6, 2026):
+Time used: CPU = 328 ms, elapsed = 765 s (12m  44.9s), util. = 42.9e-03%.
+Time spent in licensing: elapsed = 41.2 ms.
+Peak memory used = 186 Mbytes.
+Simulation started at: 9:59:43 AM, Sun Dec 6, 2026, ended at: 10:12:28 AM, Sun Dec 6, 2026, with elapsed time (wall clock): 765 s (12m  44.9s).
+spectre completes with 1 error, 0 warnings, and 13 notices.
+spectre terminated prematurely due to fatal error.

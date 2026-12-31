@@ -1,0 +1,2037 @@
+
+Spectre (R) Circuit Simulator
+Version 23.1.0.275.isr2 64bit -- 13 Oct 2023
+Copyright (C) 1989-2023 Cadence Design Systems, Inc. All rights reserved worldwide. Cadence and Spectre are registered trademarks of Cadence Design Systems, Inc. All others are the property of their respective holders.
+
+Includes RSA BSAFE(R) Cryptographic or Security Protocol Software from RSA Security, Inc.
+
+User: redhatacademy26   Host: redhatacademy26   HostID: 10AC4379   PID: 45991
+Memory  available: 61.4078 GB  physical: 67.0123 GB
+Linux   : Red Hat Enterprise Linux release 8.10 (Ootpa)
+CPU Type: 12th Gen Intel(R) Core(TM) i9-12900K
+        Socket: Processors [Frequency] (Hyperthreaded Processor)
+        0:       0 [3200.0] (  1 ),  1 [3200.0] (),  2 [3200.0] (  3 )
+                 3 [3200.0] (),  4 [3200.0] (  5 ),  5 [3200.0] (),  6 [3200.0] (  7 )
+                 7 [3200.0] (),  8 [3200.0] (  9 ),  9 [3200.0] (), 10 [3200.0] ( 11 )
+                11 [3200.0] (), 12 [3200.0] ( 13 ), 13 [3200.0] (), 14 [4151.2] ( 15 )
+                15 [3200.0] (), 16 [3200.0] (), 17 [3200.0] (), 18 [3200.0] (), 19 [3200.0] ()
+                20 [3200.0] (), 21 [3200.0] (), 22 [3200.0] (), 23 [3200.0] ()
+        
+System load averages (1min, 5min, 15min) : 1.0 %, 0.9 %, 1.0 %
+Hyperthreading is enabled
+HPC is enabled
+
+
+Simulating `input.scs' on redhatacademy26 at 1:26:35 PM, Wed Nov 25, 2026 (process id: 45991).
+Current working directory: /home/redhatacademy26/simulation/ldo_behav/spectre/schematic/netlist
+Command line:
+    /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/bin/spectre -64  \
+        input.scs +escchars +log  \
+        ../../../../../ldo_results3/sim_ldo/psf/spectre.out +inter=mpsc  \
+        +mpssession=spectre2_36492_34 -format psfxl -raw  \
+        ../../../../../ldo_results3/sim_ldo/psf  \
+        +mpshost=redhatacademy26 +aps +mt +lqtimeout 900 -maxw 5 -maxn  \
+        5 -env ade +adespetkn=adespe
+spectre pid = 45991
+
+Licensing Information:
+[13:26:35.349089] Configured Lic search path (22.01-s002): 5280@172.16.201.225
+
+Licensing Information:
+[13:26:35.395779] Periodic Lic check successful
+
+Loading /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/cmi/lib/64bit/5.0/libinfineon_sh.so ...
+Loading /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/cmi/lib/64bit/5.0/libphilips_I_sh.so ...
+Loading /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/cmi/lib/64bit/5.0/libphilips_sh.so ...
+Loading /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/cmi/lib/64bit/5.0/libsparam_sh.so ...
+Loading /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/cmi/lib/64bit/5.0/libstmodels_sh.so ...
+Reading file:  /home/redhatacademy26/simulation/ldo_behav/spectre/schematic/netlist/input.scs
+Reading file:  /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/spectre/etc/configs/spectre.cfg
+Reading file:  /home/redhatacademy26/simulation/ldo_behav/spectre/schematic/netlist/ade_e.scs
+Reading file:  /home/redhatacademy26/ldo_results3/stb_analysis.scs
+Reading file:  /mnt/cadence_tools/gpdk045_v_6_0/models/spectre/gpdk045.scs
+Reading file:  /mnt/cadence_tools/gpdk045_v_6_0/models/spectre/gpdk045_mos.scs
+Reading file:  /mnt/cadence_tools/gpdk045_v_6_0/models/spectre/gpdk045_diode.scs
+Reading file:  /mnt/cadence_tools/gpdk045_v_6_0/models/spectre/gpdk045_bipolar.scs
+Reading file:  /mnt/cadence_tools/gpdk045_v_6_0/models/spectre/gpdk045_mimcap.scs
+Reading file:  /mnt/cadence_tools/gpdk045_v_6_0/models/spectre/gpdk045_moscap.scs
+Reading file:  /mnt/cadence_tools/gpdk045_v_6_0/models/spectre/gpdk045_resistor.scs
+Reading file:  /mnt/cadence_tools/gpdk045_v_6_0/models/spectre/gpdk045_inductor.scs
+Reading file:  /mnt/cadence_tools/gpdk045_v_6_0/models/spectre/gpdk045_soa.scs
+Time for NDB Parsing: CPU = 230.522 ms, elapsed = 296.938 ms.
+Time accumulated: CPU = 274.873 ms, elapsed = 296.939 ms.
+Peak resident memory used = 164 Mbytes.
+
+Reading link:  /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/spectre/etc/ahdl/discipline.h
+Reading file:  /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/spectre/etc/ahdl/disciplines.vams
+Reading link:  /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/spectre/etc/ahdl/constants.h
+Reading file:  /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/spectre/etc/ahdl/constants.vams
+Existing shared object for module bsource_2b273e is up to date.
+Installed compiled interface for bsource_2b273e.
+Time for Elaboration: CPU = 10.17 ms, elapsed = 13.6569 ms.
+Time accumulated: CPU = 285.09 ms, elapsed = 310.642 ms.
+Peak resident memory used = 176 Mbytes.
+
+
+Notice from spectre during hierarchy flattening.
+    The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
+
+ Start ADE Session ID: VR5o99LZd7ygeegH
+
+Time for EDB Visiting: CPU = 372 us, elapsed = 370.979 us.
+Time accumulated: CPU = 285.505 ms, elapsed = 311.056 ms.
+Peak resident memory used = 178 Mbytes.
+
+
+Notice from spectre during initial setup.
+    Multithreading is disabled due to the size of the design being too small.
+
+
+Global user options:
+         psfversion = 1.4.0
+            vabstol = 1e-06
+            iabstol = 1e-12
+               temp = 27
+               gmin = 1e-12
+             rforce = 1
+           maxnotes = 5
+           maxwarns = 5
+             digits = 5
+               cols = 80
+             pivrel = 0.001
+           sensfile = ../../../../../ldo_results3/sim_ldo/psf/sens.output
+     checklimitdest = psf
+               save = allpub
+             reltol = 0.001
+               tnom = 27
+             scalem = 1
+              scale = 1
+
+Scoped user options:
+
+Circuit inventory:
+              nodes 11
+              bsim4 1     
+     bsource_2b273e 1     
+          capacitor 2     
+             iprobe 1     
+            isource 2     
+           resistor 5     
+               vcvs 2     
+            vsource 2     
+
+Analysis and control statement inventory:
+                 dc 1     
+               info 7     
+                stb 1     
+
+Output statements:
+             .probe 0     
+           .measure 0     
+               save 1     
+
+Design checks inventory:
+          paramtest 1     
+
+
+Notice from spectre during initial setup.
+    Protected devices exist and are not included in the circuit inventory.
+    APS enabled.
+
+Time for parsing: CPU = 1.38 ms, elapsed = 2.76208 ms.
+Time accumulated: CPU = 286.916 ms, elapsed = 313.85 ms.
+Peak resident memory used = 181 Mbytes.
+
+~~~~~~~~~~~~~~~~~~~~~~
+Pre-Simulation Summary
+~~~~~~~~~~~~~~~~~~~~~~
+   -   (APS) Multi-threading. The recommended number of threads is 1, consider adding +mt=1 on command line.
+~~~~~~~~~~~~~~~~~~~~~~
+Entering remote command mode using MPSC service (spectre, ipi, v0.0, spectre2_36492_34, redhatacademy26).
+
+************************************************
+Stability Analysis `stb': freq = (1 Hz -> 1 GHz)
+************************************************
+Trying `homotopy = gmin'.
+
+Notice from spectre during DC analysis, during STB analysis `stb'.
+    Bad pivoting is found during DC analysis. Option dc_pivot_check=yes is recommended for possible improvement of convergence.
+
+DC simulation time: CPU = 1.796 ms, elapsed = 1.80101 ms.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/stb.stb ...
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/stb.margin.stb ...
+......9......8......7......6......5......4......3......2......1......0
+Gain margin = 107.974 dB at frequency = 281.351 MHz.
+Phase margin = 89.9969 Deg at frequency = 19.8153 kHz.
+Accumulated DC solution time =            1.81985 ms.
+Intrinsic stb analysis time =              2.93016 ms.
+Total time required for stb analysis `stb': CPU = 3.183 ms, elapsed = 4.78196 ms, util. = 66.6%.
+Time accumulated: CPU = 293.123 ms, elapsed = 911.379 ms.
+Peak resident memory used = 183 Mbytes.
+
+
+******************
+DC Analysis `dcOp'
+******************
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/dcOp.dc ...
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+    rabsshort = 1 mOhm
+
+Maximum value achieved for any signal of each quantity: 
+V: V(VIN) = 1.1 V
+I: I(VSUP:p) = 105 uA
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 482 us, elapsed = 1.23501 ms.
+Total time required for dc analysis `dcOp': CPU = 493 us, elapsed = 1.24502 ms, util. = 39.6%.
+Time accumulated: CPU = 293.702 ms, elapsed = 912.71 ms.
+Peak resident memory used = 183 Mbytes.
+
+dcOpInfo: writing operating point information to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/dcOpInfo.info ...
+modelParameter: writing model parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/modelParameter.info ...
+element: writing instance parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/element.info ...
+outputParameter: writing output parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/outputParameter.info ...
+designParamVals: writing netlist parameters to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/designParamVals.info ...
+primitives: writing primitives to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/primitives.info.primitives ...
+subckts: writing subcircuits to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/subckts.info.subckts ...
+ Start ADE Session ID: VR5o99LZd7ygeegH
+
+Notice from spectre.
+    The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
+
+
+************************************************
+Stability Analysis `stb': freq = (1 Hz -> 1 GHz)
+************************************************
+Trying `homotopy = gmin'.
+
+Notice from spectre during DC analysis, during STB analysis `stb'.
+    Bad pivoting is found during DC analysis. Option dc_pivot_check=yes is recommended for possible improvement of convergence.
+
+DC simulation time: CPU = 1.076 ms, elapsed = 1.07908 ms.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/stb.stb ...
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/stb.margin.stb ...
+......9......8......7......6......5......4......3......2......1......0
+Gain margin = 107.863 dB at frequency = 710.221 MHz.
+Phase margin = 89.4599 Deg at frequency = 148.371 kHz.
+Accumulated DC solution time =            1.091 ms.
+Intrinsic stb analysis time =              2.43187 ms.
+Total time required for stb analysis `stb': CPU = 2.127 ms, elapsed = 3.54886 ms, util. = 59.9%.
+Time accumulated: CPU = 302.177 ms, elapsed = 2.04185 s.
+Peak resident memory used = 185 Mbytes.
+
+
+******************
+DC Analysis `dcOp'
+******************
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/dcOp.dc ...
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+    rabsshort = 1 mOhm
+
+Maximum value achieved for any signal of each quantity: 
+V: V(VIN) = 1.1 V
+I: I(VSUP:p) = 1.005 mA
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 687 us, elapsed = 1.441 ms.
+Total time required for dc analysis `dcOp': CPU = 706 us, elapsed = 1.45888 ms, util. = 48.4%.
+Time accumulated: CPU = 303.019 ms, elapsed = 2.04345 s.
+Peak resident memory used = 185 Mbytes.
+
+dcOpInfo: writing operating point information to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/dcOpInfo.info ...
+modelParameter: writing model parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/modelParameter.info ...
+element: writing instance parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/element.info ...
+outputParameter: writing output parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/outputParameter.info ...
+designParamVals: writing netlist parameters to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/designParamVals.info ...
+primitives: writing primitives to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/primitives.info.primitives ...
+subckts: writing subcircuits to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/subckts.info.subckts ...
+ Start ADE Session ID: VR5o99LZd7ygeegH
+
+Notice from spectre.
+    The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
+
+
+************************************************
+Stability Analysis `stb': freq = (1 Hz -> 1 GHz)
+************************************************
+Trying `homotopy = gmin'.
+
+Notice from spectre during DC analysis, during STB analysis `stb'.
+    Bad pivoting is found during DC analysis. Option dc_pivot_check=yes is recommended for possible improvement of convergence.
+
+DC simulation time: CPU = 819 us, elapsed = 821.829 us.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/stb.stb ...
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/stb.margin.stb ...
+......9......8......7......6......5......4......3......2......1......0
+
+Notice from spectre at freq = 1 GHz during STB analysis `stb'.
+    No gain margin. Phase does not reach 0 Deg.
+
+Phase margin = 87.2648 Deg at frequency = 559.544 kHz.
+Accumulated DC solution time =            834.942 us.
+Intrinsic stb analysis time =              2.40493 ms.
+Total time required for stb analysis `stb': CPU = 1.808 ms, elapsed = 3.26014 ms, util. = 55.5%.
+Time accumulated: CPU = 311.024 ms, elapsed = 3.1532 s.
+Peak resident memory used = 185 Mbytes.
+
+
+******************
+DC Analysis `dcOp'
+******************
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/dcOp.dc ...
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+    rabsshort = 1 mOhm
+
+Maximum value achieved for any signal of each quantity: 
+V: V(VIN) = 1.1 V
+I: I(VSUP:p) = 5.005 mA
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 425 us, elapsed = 1.18804 ms.
+Total time required for dc analysis `dcOp': CPU = 435 us, elapsed = 1.1971 ms, util. = 36.3%.
+Time accumulated: CPU = 311.54 ms, elapsed = 3.15448 s.
+Peak resident memory used = 185 Mbytes.
+
+dcOpInfo: writing operating point information to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/dcOpInfo.info ...
+modelParameter: writing model parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/modelParameter.info ...
+element: writing instance parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/element.info ...
+outputParameter: writing output parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/outputParameter.info ...
+designParamVals: writing netlist parameters to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/designParamVals.info ...
+primitives: writing primitives to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/primitives.info.primitives ...
+subckts: writing subcircuits to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/subckts.info.subckts ...
+ Start ADE Session ID: VR5o99LZd7ygeegH
+
+Notice from spectre.
+    The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
+
+
+************************************************
+Stability Analysis `stb': freq = (1 Hz -> 1 GHz)
+************************************************
+Trying `homotopy = gmin'.
+
+Notice from spectre during DC analysis, during STB analysis `stb'.
+    Bad pivoting is found during DC analysis. Option dc_pivot_check=yes is recommended for possible improvement of convergence.
+
+DC simulation time: CPU = 1.045 ms, elapsed = 1.04904 ms.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/stb.stb ...
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/stb.margin.stb ...
+......9......8......7......6......5......4......3......2......1......0
+
+Notice from spectre at freq = 1 GHz during STB analysis `stb'.
+    No gain margin. Phase does not reach 0 Deg.
+
+Phase margin = 85.2099 Deg at frequency = 891.661 kHz.
+Accumulated DC solution time =            1.0879 ms.
+Intrinsic stb analysis time =              2.35009 ms.
+Total time required for stb analysis `stb': CPU = 2.074 ms, elapsed = 3.45802 ms, util. = 60%.
+Time accumulated: CPU = 319.432 ms, elapsed = 4.26497 s.
+Peak resident memory used = 185 Mbytes.
+
+
+******************
+DC Analysis `dcOp'
+******************
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/dcOp.dc ...
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+    rabsshort = 1 mOhm
+
+Maximum value achieved for any signal of each quantity: 
+V: V(VIN) = 1.1 V
+I: I(VSUP:p) = 10.01 mA
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 402 us, elapsed = 1.06001 ms.
+Total time required for dc analysis `dcOp': CPU = 411 us, elapsed = 1.07002 ms, util. = 38.4%.
+Time accumulated: CPU = 319.924 ms, elapsed = 4.26612 s.
+Peak resident memory used = 185 Mbytes.
+
+dcOpInfo: writing operating point information to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/dcOpInfo.info ...
+modelParameter: writing model parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/modelParameter.info ...
+element: writing instance parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/element.info ...
+outputParameter: writing output parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/outputParameter.info ...
+designParamVals: writing netlist parameters to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/designParamVals.info ...
+primitives: writing primitives to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/primitives.info.primitives ...
+subckts: writing subcircuits to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/subckts.info.subckts ...
+ Start ADE Session ID: VR5o99LZd7ygeegH
+
+Notice from spectre.
+    The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
+
+
+************************************************
+Stability Analysis `stb': freq = (1 Hz -> 1 GHz)
+************************************************
+Trying `homotopy = gmin'.
+
+Notice from spectre during DC analysis, during STB analysis `stb'.
+    Bad pivoting is found during DC analysis. Option dc_pivot_check=yes is recommended for possible improvement of convergence.
+
+DC simulation time: CPU = 903 us, elapsed = 907.898 us.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/stb.stb ...
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/stb.margin.stb ...
+......9......8......7......6......5......4......3......2......1......0
+
+Notice from spectre at freq = 1 GHz during STB analysis `stb'.
+    No gain margin. Phase does not reach 0 Deg.
+
+Phase margin = 82.7598 Deg at frequency = 1.25145 MHz.
+Accumulated DC solution time =            921.965 us.
+Intrinsic stb analysis time =              2.37393 ms.
+Total time required for stb analysis `stb': CPU = 1.891 ms, elapsed = 3.31712 ms, util. = 57%.
+Time accumulated: CPU = 327.871 ms, elapsed = 5.41824 s.
+Peak resident memory used = 185 Mbytes.
+
+
+******************
+DC Analysis `dcOp'
+******************
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/dcOp.dc ...
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+    rabsshort = 1 mOhm
+
+Maximum value achieved for any signal of each quantity: 
+V: V(VIN) = 1.1 V
+I: I(VSUP:p) = 20.01 mA
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 519 us, elapsed = 1.25098 ms.
+Total time required for dc analysis `dcOp': CPU = 532 us, elapsed = 1.26195 ms, util. = 42.2%.
+Time accumulated: CPU = 328.489 ms, elapsed = 5.4196 s.
+Peak resident memory used = 185 Mbytes.
+
+dcOpInfo: writing operating point information to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/dcOpInfo.info ...
+modelParameter: writing model parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/modelParameter.info ...
+element: writing instance parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/element.info ...
+outputParameter: writing output parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/outputParameter.info ...
+designParamVals: writing netlist parameters to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/designParamVals.info ...
+primitives: writing primitives to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/primitives.info.primitives ...
+subckts: writing subcircuits to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/subckts.info.subckts ...
+ Start ADE Session ID: VR5o99LZd7ygeegH
+
+Notice from spectre.
+    The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
+
+
+************************************************
+Stability Analysis `stb': freq = (1 Hz -> 1 GHz)
+************************************************
+Trying `homotopy = gmin'.
+
+Notice from spectre during DC analysis, during STB analysis `stb'.
+    Bad pivoting is found during DC analysis. Option dc_pivot_check=yes is recommended for possible improvement of convergence.
+
+DC simulation time: CPU = 749 us, elapsed = 748.873 us.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/stb.stb ...
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/stb.margin.stb ...
+......9......8......7......6......5......4......3......2......1......0
+
+Notice from spectre at freq = 1 GHz during STB analysis `stb'.
+    No gain margin. Phase does not reach 0 Deg.
+
+Phase margin = 83.5539 Deg at frequency = 1.1244 MHz.
+Accumulated DC solution time =            761.986 us.
+Intrinsic stb analysis time =              2.46906 ms.
+Total time required for stb analysis `stb': CPU = 1.774 ms, elapsed = 3.25203 ms, util. = 54.6%.
+Time accumulated: CPU = 336.209 ms, elapsed = 6.5368 s.
+Peak resident memory used = 185 Mbytes.
+
+
+******************
+DC Analysis `dcOp'
+******************
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/dcOp.dc ...
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+    rabsshort = 1 mOhm
+
+Maximum value achieved for any signal of each quantity: 
+V: V(VIN) = 1 V
+I: I(VSUP:p) = 20 mA
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 400 us, elapsed = 1.13702 ms.
+Total time required for dc analysis `dcOp': CPU = 410 us, elapsed = 1.14703 ms, util. = 35.7%.
+Time accumulated: CPU = 336.703 ms, elapsed = 6.53803 s.
+Peak resident memory used = 185 Mbytes.
+
+dcOpInfo: writing operating point information to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/dcOpInfo.info ...
+modelParameter: writing model parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/modelParameter.info ...
+element: writing instance parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/element.info ...
+outputParameter: writing output parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/outputParameter.info ...
+designParamVals: writing netlist parameters to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/designParamVals.info ...
+primitives: writing primitives to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/primitives.info.primitives ...
+subckts: writing subcircuits to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/subckts.info.subckts ...
+ Start ADE Session ID: VR5o99LZd7ygeegH
+
+Notice from spectre.
+    The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
+
+ Start ADE Session ID: VR5o99LZd7ygeegH
+
+Notice from spectre.
+    The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
+
+ Start ADE Session ID: VR5o99LZd7ygeegH
+
+Notice from spectre.
+    The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
+
+
+************************************************
+Stability Analysis `stb': freq = (1 Hz -> 1 GHz)
+************************************************
+Trying `homotopy = gmin'.
+
+Notice from spectre during DC analysis, during STB analysis `stb'.
+    Bad pivoting is found during DC analysis. Option dc_pivot_check=yes is recommended for possible improvement of convergence.
+
+DC simulation time: CPU = 1.194 ms, elapsed = 1.1971 ms.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/stb.stb ...
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/stb.margin.stb ...
+......9......8......7......6......5......4......3......2......1......0
+Gain margin = 108.003 dB at frequency = 89.1463 MHz.
+Phase margin = 89.3624 Deg at frequency = 19.7462 kHz.
+Accumulated DC solution time =            1.21021 ms.
+Intrinsic stb analysis time =              2.38585 ms.
+Total time required for stb analysis `stb': CPU = 2.181 ms, elapsed = 3.613 ms, util. = 60.4%.
+Time accumulated: CPU = 345.562 ms, elapsed = 7.65028 s.
+Peak resident memory used = 185 Mbytes.
+
+
+******************
+DC Analysis `dcOp'
+******************
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/dcOp.dc ...
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+    rabsshort = 1 mOhm
+
+Maximum value achieved for any signal of each quantity: 
+V: V(VIN) = 1.1 V
+I: I(VSUP:p) = 105 uA
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 431 us, elapsed = 1.18089 ms.
+Total time required for dc analysis `dcOp': CPU = 441 us, elapsed = 1.19019 ms, util. = 37.1%.
+Time accumulated: CPU = 346.089 ms, elapsed = 7.65156 s.
+Peak resident memory used = 185 Mbytes.
+
+dcOpInfo: writing operating point information to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/dcOpInfo.info ...
+modelParameter: writing model parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/modelParameter.info ...
+element: writing instance parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/element.info ...
+outputParameter: writing output parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/outputParameter.info ...
+designParamVals: writing netlist parameters to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/designParamVals.info ...
+primitives: writing primitives to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/primitives.info.primitives ...
+subckts: writing subcircuits to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/subckts.info.subckts ...
+ Start ADE Session ID: VR5o99LZd7ygeegH
+
+Notice from spectre.
+    The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
+
+
+************************************************
+Stability Analysis `stb': freq = (1 Hz -> 1 GHz)
+************************************************
+Trying `homotopy = gmin'.
+
+Notice from spectre during DC analysis, during STB analysis `stb'.
+    Bad pivoting is found during DC analysis. Option dc_pivot_check=yes is recommended for possible improvement of convergence.
+
+DC simulation time: CPU = 895 us, elapsed = 895.977 us.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/stb.stb ...
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/stb.margin.stb ...
+......9......8......7......6......5......4......3......2......1......0
+Gain margin = 107.728 dB at frequency = 544.584 MHz.
+Phase margin = 47.2962 Deg at frequency = 910.766 kHz.
+Accumulated DC solution time =            909.09 us.
+Intrinsic stb analysis time =              2.40993 ms.
+Total time required for stb analysis `stb': CPU = 1.895 ms, elapsed = 3.34001 ms, util. = 56.7%.
+Time accumulated: CPU = 354.062 ms, elapsed = 8.76093 s.
+Peak resident memory used = 185 Mbytes.
+
+
+******************
+DC Analysis `dcOp'
+******************
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/dcOp.dc ...
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+    rabsshort = 1 mOhm
+
+Maximum value achieved for any signal of each quantity: 
+V: V(VIN) = 1.1 V
+I: I(VSUP:p) = 20.01 mA
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 398 us, elapsed = 1.11604 ms.
+Total time required for dc analysis `dcOp': CPU = 409 us, elapsed = 1.12605 ms, util. = 36.3%.
+Time accumulated: CPU = 354.552 ms, elapsed = 8.76214 s.
+Peak resident memory used = 185 Mbytes.
+
+dcOpInfo: writing operating point information to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/dcOpInfo.info ...
+modelParameter: writing model parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/modelParameter.info ...
+element: writing instance parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/element.info ...
+outputParameter: writing output parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/outputParameter.info ...
+designParamVals: writing netlist parameters to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/designParamVals.info ...
+primitives: writing primitives to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/primitives.info.primitives ...
+subckts: writing subcircuits to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/subckts.info.subckts ...
+ Start ADE Session ID: VR5o99LZd7ygeegH
+
+Notice from spectre.
+    The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
+
+ Start ADE Session ID: VR5o99LZd7ygeegH
+
+Notice from spectre.
+    The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
+
+ Start ADE Session ID: VR5o99LZd7ygeegH
+
+Notice from spectre.
+    The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
+
+
+************************************************
+Stability Analysis `stb': freq = (1 Hz -> 1 GHz)
+************************************************
+Trying `homotopy = gmin'.
+
+Notice from spectre during DC analysis, during STB analysis `stb'.
+    Bad pivoting is found during DC analysis. Option dc_pivot_check=yes is recommended for possible improvement of convergence.
+
+DC simulation time: CPU = 1.994 ms, elapsed = 1.9989 ms.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/stb.stb ...
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/stb.margin.stb ...
+......9......8......7......6......5......4......3......2......1......0
+Gain margin = 97.9847 dB at frequency = 281.507 MHz.
+Phase margin = 89.7959 Deg at frequency = 62.6278 kHz.
+Accumulated DC solution time =            2.01106 ms.
+Intrinsic stb analysis time =              2.37989 ms.
+Total time required for stb analysis `stb': CPU = 2.985 ms, elapsed = 4.41217 ms, util. = 67.7%.
+Time accumulated: CPU = 364.331 ms, elapsed = 9.8784 s.
+Peak resident memory used = 185 Mbytes.
+
+
+******************
+DC Analysis `dcOp'
+******************
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/dcOp.dc ...
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+    rabsshort = 1 mOhm
+
+Maximum value achieved for any signal of each quantity: 
+V: V(VIN) = 1.1 V
+I: I(VSUP:p) = 105 uA
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 419 us, elapsed = 1.14417 ms.
+Total time required for dc analysis `dcOp': CPU = 430 us, elapsed = 1.15395 ms, util. = 37.3%.
+Time accumulated: CPU = 364.847 ms, elapsed = 9.87964 s.
+Peak resident memory used = 185 Mbytes.
+
+dcOpInfo: writing operating point information to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/dcOpInfo.info ...
+modelParameter: writing model parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/modelParameter.info ...
+element: writing instance parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/element.info ...
+outputParameter: writing output parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/outputParameter.info ...
+designParamVals: writing netlist parameters to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/designParamVals.info ...
+primitives: writing primitives to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/primitives.info.primitives ...
+subckts: writing subcircuits to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/subckts.info.subckts ...
+ Start ADE Session ID: VR5o99LZd7ygeegH
+
+Notice from spectre.
+    The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
+
+
+************************************************
+Stability Analysis `stb': freq = (1 Hz -> 1 GHz)
+************************************************
+Trying `homotopy = gmin'.
+
+Notice from spectre during DC analysis, during STB analysis `stb'.
+    Bad pivoting is found during DC analysis. Option dc_pivot_check=yes is recommended for possible improvement of convergence.
+
+DC simulation time: CPU = 1.729 ms, elapsed = 1.73116 ms.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/stb.stb ...
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/stb.margin.stb ...
+......9......8......7......6......5......4......3......2......1......0
+Gain margin = 97.8708 dB at frequency = 710.52 MHz.
+Phase margin = 88.0722 Deg at frequency = 468.721 kHz.
+Accumulated DC solution time =            1.74403 ms.
+Intrinsic stb analysis time =              2.4159 ms.
+Total time required for stb analysis `stb': CPU = 2.718 ms, elapsed = 4.18019 ms, util. = 65%.
+Time accumulated: CPU = 373.445 ms, elapsed = 10.991 s.
+Peak resident memory used = 185 Mbytes.
+
+
+******************
+DC Analysis `dcOp'
+******************
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/dcOp.dc ...
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+    rabsshort = 1 mOhm
+
+Maximum value achieved for any signal of each quantity: 
+V: V(VIN) = 1.1 V
+I: I(VSUP:p) = 1.005 mA
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 394 us, elapsed = 1.14083 ms.
+Total time required for dc analysis `dcOp': CPU = 403 us, elapsed = 1.15013 ms, util. = 35%.
+Time accumulated: CPU = 373.932 ms, elapsed = 10.9922 s.
+Peak resident memory used = 185 Mbytes.
+
+dcOpInfo: writing operating point information to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/dcOpInfo.info ...
+modelParameter: writing model parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/modelParameter.info ...
+element: writing instance parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/element.info ...
+outputParameter: writing output parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/outputParameter.info ...
+designParamVals: writing netlist parameters to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/designParamVals.info ...
+primitives: writing primitives to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/primitives.info.primitives ...
+subckts: writing subcircuits to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/subckts.info.subckts ...
+ Start ADE Session ID: VR5o99LZd7ygeegH
+
+Notice from spectre.
+    The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
+
+
+************************************************
+Stability Analysis `stb': freq = (1 Hz -> 1 GHz)
+************************************************
+Trying `homotopy = gmin'.
+
+Notice from spectre during DC analysis, during STB analysis `stb'.
+    Bad pivoting is found during DC analysis. Option dc_pivot_check=yes is recommended for possible improvement of convergence.
+
+DC simulation time: CPU = 973 us, elapsed = 975.847 us.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/stb.stb ...
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/stb.margin.stb ...
+......9......8......7......6......5......4......3......2......1......0
+
+Notice from spectre at freq = 1 GHz during STB analysis `stb'.
+    No gain margin. Phase does not reach 0 Deg.
+
+Phase margin = 81.2514 Deg at frequency = 1.75004 MHz.
+Accumulated DC solution time =            989.914 us.
+Intrinsic stb analysis time =              2.38824 ms.
+Total time required for stb analysis `stb': CPU = 1.963 ms, elapsed = 3.39985 ms, util. = 57.7%.
+Time accumulated: CPU = 382.096 ms, elapsed = 12.1025 s.
+Peak resident memory used = 185 Mbytes.
+
+
+******************
+DC Analysis `dcOp'
+******************
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/dcOp.dc ...
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+    rabsshort = 1 mOhm
+
+Maximum value achieved for any signal of each quantity: 
+V: V(VIN) = 1.1 V
+I: I(VSUP:p) = 5.005 mA
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 441 us, elapsed = 1.08695 ms.
+Total time required for dc analysis `dcOp': CPU = 452 us, elapsed = 1.09792 ms, util. = 41.2%.
+Time accumulated: CPU = 382.642 ms, elapsed = 12.1037 s.
+Peak resident memory used = 185 Mbytes.
+
+dcOpInfo: writing operating point information to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/dcOpInfo.info ...
+modelParameter: writing model parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/modelParameter.info ...
+element: writing instance parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/element.info ...
+outputParameter: writing output parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/outputParameter.info ...
+designParamVals: writing netlist parameters to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/designParamVals.info ...
+primitives: writing primitives to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/primitives.info.primitives ...
+subckts: writing subcircuits to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/subckts.info.subckts ...
+ Start ADE Session ID: VR5o99LZd7ygeegH
+
+Notice from spectre.
+    The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
+
+
+************************************************
+Stability Analysis `stb': freq = (1 Hz -> 1 GHz)
+************************************************
+Trying `homotopy = gmin'.
+
+Notice from spectre during DC analysis, during STB analysis `stb'.
+    Bad pivoting is found during DC analysis. Option dc_pivot_check=yes is recommended for possible improvement of convergence.
+
+DC simulation time: CPU = 981 us, elapsed = 985.146 us.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/stb.stb ...
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/stb.margin.stb ...
+......9......8......7......6......5......4......3......2......1......0
+
+Notice from spectre at freq = 1 GHz during STB analysis `stb'.
+    No gain margin. Phase does not reach 0 Deg.
+
+Phase margin = 75.304 Deg at frequency = 2.73561 MHz.
+Accumulated DC solution time =            996.828 us.
+Intrinsic stb analysis time =              2.43735 ms.
+Total time required for stb analysis `stb': CPU = 1.994 ms, elapsed = 3.45397 ms, util. = 57.7%.
+Time accumulated: CPU = 392.851 ms, elapsed = 13.2158 s.
+Peak resident memory used = 185 Mbytes.
+
+
+******************
+DC Analysis `dcOp'
+******************
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/dcOp.dc ...
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+    rabsshort = 1 mOhm
+
+Maximum value achieved for any signal of each quantity: 
+V: V(VIN) = 1.1 V
+I: I(VSUP:p) = 10.01 mA
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 398 us, elapsed = 1.12104 ms.
+Total time required for dc analysis `dcOp': CPU = 409 us, elapsed = 1.13106 ms, util. = 36.2%.
+Time accumulated: CPU = 393.342 ms, elapsed = 13.217 s.
+Peak resident memory used = 185 Mbytes.
+
+dcOpInfo: writing operating point information to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/dcOpInfo.info ...
+modelParameter: writing model parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/modelParameter.info ...
+element: writing instance parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/element.info ...
+outputParameter: writing output parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/outputParameter.info ...
+designParamVals: writing netlist parameters to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/designParamVals.info ...
+primitives: writing primitives to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/primitives.info.primitives ...
+subckts: writing subcircuits to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/subckts.info.subckts ...
+ Start ADE Session ID: VR5o99LZd7ygeegH
+
+Notice from spectre.
+    The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
+
+
+************************************************
+Stability Analysis `stb': freq = (1 Hz -> 1 GHz)
+************************************************
+Trying `homotopy = gmin'.
+
+Notice from spectre during DC analysis, during STB analysis `stb'.
+    Bad pivoting is found during DC analysis. Option dc_pivot_check=yes is recommended for possible improvement of convergence.
+
+DC simulation time: CPU = 877 us, elapsed = 879.049 us.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/stb.stb ...
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/stb.margin.stb ...
+......9......8......7......6......5......4......3......2......1......0
+
+Notice from spectre at freq = 1 GHz during STB analysis `stb'.
+    No gain margin. Phase does not reach 0 Deg.
+
+Phase margin = 68.9665 Deg at frequency = 3.71981 MHz.
+Accumulated DC solution time =            891.924 us.
+Intrinsic stb analysis time =              2.41399 ms.
+Total time required for stb analysis `stb': CPU = 1.868 ms, elapsed = 3.32594 ms, util. = 56.2%.
+Time accumulated: CPU = 401.335 ms, elapsed = 14.3276 s.
+Peak resident memory used = 185 Mbytes.
+
+
+******************
+DC Analysis `dcOp'
+******************
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/dcOp.dc ...
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+    rabsshort = 1 mOhm
+
+Maximum value achieved for any signal of each quantity: 
+V: V(VIN) = 1.1 V
+I: I(VSUP:p) = 20.01 mA
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 418 us, elapsed = 1.15991 ms.
+Total time required for dc analysis `dcOp': CPU = 428 us, elapsed = 1.17016 ms, util. = 36.6%.
+Time accumulated: CPU = 401.849 ms, elapsed = 14.3289 s.
+Peak resident memory used = 185 Mbytes.
+
+dcOpInfo: writing operating point information to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/dcOpInfo.info ...
+modelParameter: writing model parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/modelParameter.info ...
+element: writing instance parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/element.info ...
+outputParameter: writing output parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/outputParameter.info ...
+designParamVals: writing netlist parameters to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/designParamVals.info ...
+primitives: writing primitives to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/primitives.info.primitives ...
+subckts: writing subcircuits to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/subckts.info.subckts ...
+ Start ADE Session ID: VR5o99LZd7ygeegH
+
+Notice from spectre.
+    The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
+
+
+************************************************
+Stability Analysis `stb': freq = (1 Hz -> 1 GHz)
+************************************************
+Trying `homotopy = gmin'.
+
+Notice from spectre during DC analysis, during STB analysis `stb'.
+    Bad pivoting is found during DC analysis. Option dc_pivot_check=yes is recommended for possible improvement of convergence.
+
+DC simulation time: CPU = 858 us, elapsed = 860.929 us.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/stb.stb ...
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/stb.margin.stb ...
+......9......8......7......6......5......4......3......2......1......0
+
+Notice from spectre at freq = 1 GHz during STB analysis `stb'.
+    No gain margin. Phase does not reach 0 Deg.
+
+Phase margin = 70.6499 Deg at frequency = 3.36029 MHz.
+Accumulated DC solution time =            873.089 us.
+Intrinsic stb analysis time =              2.40779 ms.
+Total time required for stb analysis `stb': CPU = 1.845 ms, elapsed = 3.299 ms, util. = 55.9%.
+Time accumulated: CPU = 409.891 ms, elapsed = 15.4391 s.
+Peak resident memory used = 185 Mbytes.
+
+
+******************
+DC Analysis `dcOp'
+******************
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/dcOp.dc ...
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+    rabsshort = 1 mOhm
+
+Maximum value achieved for any signal of each quantity: 
+V: V(VIN) = 1 V
+I: I(VSUP:p) = 20.01 mA
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 454 us, elapsed = 1.21593 ms.
+Total time required for dc analysis `dcOp': CPU = 464 us, elapsed = 1.22595 ms, util. = 37.8%.
+Time accumulated: CPU = 410.438 ms, elapsed = 15.4404 s.
+Peak resident memory used = 185 Mbytes.
+
+dcOpInfo: writing operating point information to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/dcOpInfo.info ...
+modelParameter: writing model parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/modelParameter.info ...
+element: writing instance parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/element.info ...
+outputParameter: writing output parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/outputParameter.info ...
+designParamVals: writing netlist parameters to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/designParamVals.info ...
+primitives: writing primitives to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/primitives.info.primitives ...
+subckts: writing subcircuits to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/subckts.info.subckts ...
+ Start ADE Session ID: VR5o99LZd7ygeegH
+
+Notice from spectre.
+    The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
+
+ Start ADE Session ID: VR5o99LZd7ygeegH
+
+Notice from spectre.
+    The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
+
+ Start ADE Session ID: VR5o99LZd7ygeegH
+
+Notice from spectre.
+    The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
+
+
+************************************************
+Stability Analysis `stb': freq = (1 Hz -> 1 GHz)
+************************************************
+Trying `homotopy = gmin'.
+
+Notice from spectre during DC analysis, during STB analysis `stb'.
+    Bad pivoting is found during DC analysis. Option dc_pivot_check=yes is recommended for possible improvement of convergence.
+
+DC simulation time: CPU = 1.825 ms, elapsed = 1.83105 ms.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/stb.stb ...
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/stb.margin.stb ...
+......9......8......7......6......5......4......3......2......1......0
+Gain margin = 98.0143 dB at frequency = 89.1945 MHz.
+Phase margin = 87.7915 Deg at frequency = 62.3689 kHz.
+Accumulated DC solution time =            1.84298 ms.
+Intrinsic stb analysis time =              2.46 ms.
+Total time required for stb analysis `stb': CPU = 2.849 ms, elapsed = 4.32396 ms, util. = 65.9%.
+Time accumulated: CPU = 419.978 ms, elapsed = 16.5515 s.
+Peak resident memory used = 185 Mbytes.
+
+
+******************
+DC Analysis `dcOp'
+******************
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/dcOp.dc ...
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+    rabsshort = 1 mOhm
+
+Maximum value achieved for any signal of each quantity: 
+V: V(VIN) = 1.1 V
+I: I(VSUP:p) = 105 uA
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 424 us, elapsed = 1.15705 ms.
+Total time required for dc analysis `dcOp': CPU = 434 us, elapsed = 1.16682 ms, util. = 37.2%.
+Time accumulated: CPU = 420.5 ms, elapsed = 16.5528 s.
+Peak resident memory used = 185 Mbytes.
+
+dcOpInfo: writing operating point information to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/dcOpInfo.info ...
+modelParameter: writing model parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/modelParameter.info ...
+element: writing instance parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/element.info ...
+outputParameter: writing output parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/outputParameter.info ...
+designParamVals: writing netlist parameters to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/designParamVals.info ...
+primitives: writing primitives to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/primitives.info.primitives ...
+subckts: writing subcircuits to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/subckts.info.subckts ...
+ Start ADE Session ID: VR5o99LZd7ygeegH
+
+Notice from spectre.
+    The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
+
+
+************************************************
+Stability Analysis `stb': freq = (1 Hz -> 1 GHz)
+************************************************
+Trying `homotopy = gmin'.
+
+Notice from spectre during DC analysis, during STB analysis `stb'.
+    Bad pivoting is found during DC analysis. Option dc_pivot_check=yes is recommended for possible improvement of convergence.
+
+DC simulation time: CPU = 916 us, elapsed = 945.091 us.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/stb.stb ...
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/stb.margin.stb ...
+......9......8......7......6......5......4......3......2......1......0
+Gain margin = 97.7335 dB at frequency = 544.483 MHz.
+Phase margin = 28.0892 Deg at frequency = 1.84349 MHz.
+Accumulated DC solution time =            957.012 us.
+Intrinsic stb analysis time =              2.43998 ms.
+Total time required for stb analysis `stb': CPU = 1.933 ms, elapsed = 3.41892 ms, util. = 56.5%.
+Time accumulated: CPU = 429.204 ms, elapsed = 17.6644 s.
+Peak resident memory used = 185 Mbytes.
+
+
+******************
+DC Analysis `dcOp'
+******************
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/dcOp.dc ...
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+    rabsshort = 1 mOhm
+
+Maximum value achieved for any signal of each quantity: 
+V: V(VIN) = 1.1 V
+I: I(VSUP:p) = 20.01 mA
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 442 us, elapsed = 1.19305 ms.
+Total time required for dc analysis `dcOp': CPU = 453 us, elapsed = 1.20306 ms, util. = 37.7%.
+Time accumulated: CPU = 429.744 ms, elapsed = 17.6657 s.
+Peak resident memory used = 185 Mbytes.
+
+dcOpInfo: writing operating point information to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/dcOpInfo.info ...
+modelParameter: writing model parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/modelParameter.info ...
+element: writing instance parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/element.info ...
+outputParameter: writing output parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/outputParameter.info ...
+designParamVals: writing netlist parameters to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/designParamVals.info ...
+primitives: writing primitives to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/primitives.info.primitives ...
+subckts: writing subcircuits to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/subckts.info.subckts ...
+ Start ADE Session ID: VR5o99LZd7ygeegH
+
+Notice from spectre.
+    The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
+
+ Start ADE Session ID: VR5o99LZd7ygeegH
+
+Notice from spectre.
+    The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
+
+ Start ADE Session ID: VR5o99LZd7ygeegH
+
+Notice from spectre.
+    The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
+
+
+************************************************
+Stability Analysis `stb': freq = (1 Hz -> 1 GHz)
+************************************************
+Trying `homotopy = gmin'.
+
+Notice from spectre during DC analysis, during STB analysis `stb'.
+    Bad pivoting is found during DC analysis. Option dc_pivot_check=yes is recommended for possible improvement of convergence.
+
+DC simulation time: CPU = 1.081 ms, elapsed = 1.08385 ms.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/stb.stb ...
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/stb.margin.stb ...
+......9......8......7......6......5......4......3......2......1......0
+Gain margin = 87.98 dB at frequency = 281.556 MHz.
+Phase margin = 89.293 Deg at frequency = 198.187 kHz.
+Accumulated DC solution time =            1.12104 ms.
+Intrinsic stb analysis time =              2.42686 ms.
+Total time required for stb analysis `stb': CPU = 2.113 ms, elapsed = 3.56603 ms, util. = 59.3%.
+Time accumulated: CPU = 438.533 ms, elapsed = 18.7789 s.
+Peak resident memory used = 185 Mbytes.
+
+
+******************
+DC Analysis `dcOp'
+******************
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/dcOp.dc ...
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+    rabsshort = 1 mOhm
+
+Maximum value achieved for any signal of each quantity: 
+V: V(VIN) = 1.1 V
+I: I(VSUP:p) = 105 uA
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 414 us, elapsed = 1.05309 ms.
+Total time required for dc analysis `dcOp': CPU = 426 us, elapsed = 1.06287 ms, util. = 40.1%.
+Time accumulated: CPU = 439.047 ms, elapsed = 18.7801 s.
+Peak resident memory used = 185 Mbytes.
+
+dcOpInfo: writing operating point information to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/dcOpInfo.info ...
+modelParameter: writing model parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/modelParameter.info ...
+element: writing instance parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/element.info ...
+outputParameter: writing output parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/outputParameter.info ...
+designParamVals: writing netlist parameters to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/designParamVals.info ...
+primitives: writing primitives to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/primitives.info.primitives ...
+subckts: writing subcircuits to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/subckts.info.subckts ...
+ Start ADE Session ID: VR5o99LZd7ygeegH
+
+Notice from spectre.
+    The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
+
+
+************************************************
+Stability Analysis `stb': freq = (1 Hz -> 1 GHz)
+************************************************
+Trying `homotopy = gmin'.
+
+Notice from spectre during DC analysis, during STB analysis `stb'.
+    Bad pivoting is found during DC analysis. Option dc_pivot_check=yes is recommended for possible improvement of convergence.
+
+DC simulation time: CPU = 2.124 ms, elapsed = 2.13003 ms.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/stb.stb ...
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/stb.margin.stb ...
+......9......8......7......6......5......4......3......2......1......0
+Gain margin = 87.8651 dB at frequency = 710.614 MHz.
+Phase margin = 83.8821 Deg at frequency = 1.4758 MHz.
+Accumulated DC solution time =            2.14291 ms.
+Intrinsic stb analysis time =              2.4581 ms.
+Total time required for stb analysis `stb': CPU = 3.179 ms, elapsed = 4.62198 ms, util. = 68.8%.
+Time accumulated: CPU = 448.214 ms, elapsed = 19.8904 s.
+Peak resident memory used = 185 Mbytes.
+
+
+******************
+DC Analysis `dcOp'
+******************
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/dcOp.dc ...
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+    rabsshort = 1 mOhm
+
+Maximum value achieved for any signal of each quantity: 
+V: V(VIN) = 1.1 V
+I: I(VSUP:p) = 1.005 mA
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 472 us, elapsed = 1.23096 ms.
+Total time required for dc analysis `dcOp': CPU = 482 us, elapsed = 1.24097 ms, util. = 38.8%.
+Time accumulated: CPU = 448.783 ms, elapsed = 19.8917 s.
+Peak resident memory used = 185 Mbytes.
+
+dcOpInfo: writing operating point information to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/dcOpInfo.info ...
+modelParameter: writing model parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/modelParameter.info ...
+element: writing instance parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/element.info ...
+outputParameter: writing output parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/outputParameter.info ...
+designParamVals: writing netlist parameters to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/designParamVals.info ...
+primitives: writing primitives to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/primitives.info.primitives ...
+subckts: writing subcircuits to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/subckts.info.subckts ...
+ Start ADE Session ID: VR5o99LZd7ygeegH
+
+Notice from spectre.
+    The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
+
+
+************************************************
+Stability Analysis `stb': freq = (1 Hz -> 1 GHz)
+************************************************
+Trying `homotopy = gmin'.
+
+Notice from spectre during DC analysis, during STB analysis `stb'.
+    Bad pivoting is found during DC analysis. Option dc_pivot_check=yes is recommended for possible improvement of convergence.
+
+DC simulation time: CPU = 931 us, elapsed = 934.124 us.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/stb.stb ...
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/stb.margin.stb ...
+......9......8......7......6......5......4......3......2......1......0
+
+Notice from spectre at freq = 1 GHz during STB analysis `stb'.
+    No gain margin. Phase does not reach 0 Deg.
+
+Phase margin = 65.7451 Deg at frequency = 5.10916 MHz.
+Accumulated DC solution time =            947.952 us.
+Intrinsic stb analysis time =              2.36702 ms.
+Total time required for stb analysis `stb': CPU = 1.915 ms, elapsed = 3.33595 ms, util. = 57.4%.
+Time accumulated: CPU = 456.695 ms, elapsed = 21.0007 s.
+Peak resident memory used = 185 Mbytes.
+
+
+******************
+DC Analysis `dcOp'
+******************
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/dcOp.dc ...
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+    rabsshort = 1 mOhm
+
+Maximum value achieved for any signal of each quantity: 
+V: V(VIN) = 1.1 V
+I: I(VSUP:p) = 5.005 mA
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 415 us, elapsed = 1.13702 ms.
+Total time required for dc analysis `dcOp': CPU = 425 us, elapsed = 1.14703 ms, util. = 37.1%.
+Time accumulated: CPU = 457.206 ms, elapsed = 21.0019 s.
+Peak resident memory used = 185 Mbytes.
+
+dcOpInfo: writing operating point information to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/dcOpInfo.info ...
+modelParameter: writing model parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/modelParameter.info ...
+element: writing instance parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/element.info ...
+outputParameter: writing output parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/outputParameter.info ...
+designParamVals: writing netlist parameters to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/designParamVals.info ...
+primitives: writing primitives to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/primitives.info.primitives ...
+subckts: writing subcircuits to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/subckts.info.subckts ...
+ Start ADE Session ID: VR5o99LZd7ygeegH
+
+Notice from spectre.
+    The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
+
+
+************************************************
+Stability Analysis `stb': freq = (1 Hz -> 1 GHz)
+************************************************
+Trying `homotopy = gmin'.
+
+Notice from spectre during DC analysis, during STB analysis `stb'.
+    Bad pivoting is found during DC analysis. Option dc_pivot_check=yes is recommended for possible improvement of convergence.
+
+DC simulation time: CPU = 1.166 ms, elapsed = 1.17087 ms.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/stb.stb ...
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/stb.margin.stb ...
+......9......8......7......6......5......4......3......2......1......0
+
+Notice from spectre at freq = 1 GHz during STB analysis `stb'.
+    No gain margin. Phase does not reach 0 Deg.
+
+Phase margin = 54.8807 Deg at frequency = 7.32116 MHz.
+Accumulated DC solution time =            1.18995 ms.
+Intrinsic stb analysis time =              2.39396 ms.
+Total time required for stb analysis `stb': CPU = 2.182 ms, elapsed = 3.60918 ms, util. = 60.5%.
+Time accumulated: CPU = 465.556 ms, elapsed = 22.1146 s.
+Peak resident memory used = 185 Mbytes.
+
+
+******************
+DC Analysis `dcOp'
+******************
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/dcOp.dc ...
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+    rabsshort = 1 mOhm
+
+Maximum value achieved for any signal of each quantity: 
+V: V(VIN) = 1.1 V
+I: I(VSUP:p) = 10.01 mA
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 421 us, elapsed = 1.15204 ms.
+Total time required for dc analysis `dcOp': CPU = 432 us, elapsed = 1.16396 ms, util. = 37.1%.
+Time accumulated: CPU = 466.075 ms, elapsed = 22.1158 s.
+Peak resident memory used = 185 Mbytes.
+
+dcOpInfo: writing operating point information to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/dcOpInfo.info ...
+modelParameter: writing model parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/modelParameter.info ...
+element: writing instance parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/element.info ...
+outputParameter: writing output parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/outputParameter.info ...
+designParamVals: writing netlist parameters to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/designParamVals.info ...
+primitives: writing primitives to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/primitives.info.primitives ...
+subckts: writing subcircuits to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/subckts.info.subckts ...
+ Start ADE Session ID: VR5o99LZd7ygeegH
+
+Notice from spectre.
+    The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
+
+
+************************************************
+Stability Analysis `stb': freq = (1 Hz -> 1 GHz)
+************************************************
+Trying `homotopy = gmin'.
+
+Notice from spectre during DC analysis, during STB analysis `stb'.
+    Bad pivoting is found during DC analysis. Option dc_pivot_check=yes is recommended for possible improvement of convergence.
+
+DC simulation time: CPU = 807 us, elapsed = 809.908 us.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/stb.stb ...
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/stb.margin.stb ...
+......9......8......7......6......5......4......3......2......1......0
+
+Notice from spectre at freq = 1 GHz during STB analysis `stb'.
+    No gain margin. Phase does not reach 0 Deg.
+
+Phase margin = 46.53 Deg at frequency = 9.15233 MHz.
+Accumulated DC solution time =            823.021 us.
+Intrinsic stb analysis time =              2.57397 ms.
+Total time required for stb analysis `stb': CPU = 1.889 ms, elapsed = 3.41797 ms, util. = 55.3%.
+Time accumulated: CPU = 473.84 ms, elapsed = 23.2288 s.
+Peak resident memory used = 185 Mbytes.
+
+
+******************
+DC Analysis `dcOp'
+******************
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/dcOp.dc ...
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+    rabsshort = 1 mOhm
+
+Maximum value achieved for any signal of each quantity: 
+V: V(VIN) = 1.1 V
+I: I(VSUP:p) = 20.01 mA
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 415 us, elapsed = 1.19519 ms.
+Total time required for dc analysis `dcOp': CPU = 425 us, elapsed = 1.20497 ms, util. = 35.3%.
+Time accumulated: CPU = 474.352 ms, elapsed = 23.2301 s.
+Peak resident memory used = 185 Mbytes.
+
+dcOpInfo: writing operating point information to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/dcOpInfo.info ...
+modelParameter: writing model parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/modelParameter.info ...
+element: writing instance parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/element.info ...
+outputParameter: writing output parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/outputParameter.info ...
+designParamVals: writing netlist parameters to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/designParamVals.info ...
+primitives: writing primitives to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/primitives.info.primitives ...
+subckts: writing subcircuits to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/subckts.info.subckts ...
+ Start ADE Session ID: VR5o99LZd7ygeegH
+
+Notice from spectre.
+    The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
+
+
+************************************************
+Stability Analysis `stb': freq = (1 Hz -> 1 GHz)
+************************************************
+Trying `homotopy = gmin'.
+
+Notice from spectre during DC analysis, during STB analysis `stb'.
+    Bad pivoting is found during DC analysis. Option dc_pivot_check=yes is recommended for possible improvement of convergence.
+
+DC simulation time: CPU = 911 us, elapsed = 916.004 us.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/stb.stb ...
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/stb.margin.stb ...
+......9......8......7......6......5......4......3......2......1......0
+
+Notice from spectre at freq = 1 GHz during STB analysis `stb'.
+    No gain margin. Phase does not reach 0 Deg.
+
+Phase margin = 48.4983 Deg at frequency = 8.43011 MHz.
+Accumulated DC solution time =            928.879 us.
+Intrinsic stb analysis time =              2.43592 ms.
+Total time required for stb analysis `stb': CPU = 1.948 ms, elapsed = 3.38507 ms, util. = 57.5%.
+Time accumulated: CPU = 482.466 ms, elapsed = 24.3862 s.
+Peak resident memory used = 185 Mbytes.
+
+
+******************
+DC Analysis `dcOp'
+******************
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/dcOp.dc ...
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+    rabsshort = 1 mOhm
+
+Maximum value achieved for any signal of each quantity: 
+V: V(VIN) = 1 V
+I: I(VSUP:p) = 20.01 mA
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 411 us, elapsed = 1.13297 ms.
+Total time required for dc analysis `dcOp': CPU = 422 us, elapsed = 1.14298 ms, util. = 36.9%.
+Time accumulated: CPU = 482.974 ms, elapsed = 24.3874 s.
+Peak resident memory used = 185 Mbytes.
+
+dcOpInfo: writing operating point information to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/dcOpInfo.info ...
+modelParameter: writing model parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/modelParameter.info ...
+element: writing instance parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/element.info ...
+outputParameter: writing output parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/outputParameter.info ...
+designParamVals: writing netlist parameters to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/designParamVals.info ...
+primitives: writing primitives to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/primitives.info.primitives ...
+subckts: writing subcircuits to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/subckts.info.subckts ...
+ Start ADE Session ID: VR5o99LZd7ygeegH
+
+Notice from spectre.
+    The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
+
+ Start ADE Session ID: VR5o99LZd7ygeegH
+
+Notice from spectre.
+    The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
+
+ Start ADE Session ID: VR5o99LZd7ygeegH
+
+Notice from spectre.
+    The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
+
+
+************************************************
+Stability Analysis `stb': freq = (1 Hz -> 1 GHz)
+************************************************
+Trying `homotopy = gmin'.
+
+Notice from spectre during DC analysis, during STB analysis `stb'.
+    Bad pivoting is found during DC analysis. Option dc_pivot_check=yes is recommended for possible improvement of convergence.
+
+DC simulation time: CPU = 1.423 ms, elapsed = 1.43099 ms.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/stb.stb ...
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/stb.margin.stb ...
+......9......8......7......6......5......4......3......2......1......0
+Gain margin = 88.0095 dB at frequency = 89.21 MHz.
+Phase margin = 83.0277 Deg at frequency = 196.07 kHz.
+Accumulated DC solution time =            1.47104 ms.
+Intrinsic stb analysis time =              2.41089 ms.
+Total time required for stb analysis `stb': CPU = 2.456 ms, elapsed = 3.90196 ms, util. = 62.9%.
+Time accumulated: CPU = 492.288 ms, elapsed = 25.5012 s.
+Peak resident memory used = 185 Mbytes.
+
+
+******************
+DC Analysis `dcOp'
+******************
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/dcOp.dc ...
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+    rabsshort = 1 mOhm
+
+Maximum value achieved for any signal of each quantity: 
+V: V(VIN) = 1.1 V
+I: I(VSUP:p) = 105 uA
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 448 us, elapsed = 1.0829 ms.
+Total time required for dc analysis `dcOp': CPU = 458 us, elapsed = 1.09291 ms, util. = 41.9%.
+Time accumulated: CPU = 492.836 ms, elapsed = 25.5024 s.
+Peak resident memory used = 185 Mbytes.
+
+dcOpInfo: writing operating point information to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/dcOpInfo.info ...
+modelParameter: writing model parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/modelParameter.info ...
+element: writing instance parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/element.info ...
+outputParameter: writing output parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/outputParameter.info ...
+designParamVals: writing netlist parameters to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/designParamVals.info ...
+primitives: writing primitives to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/primitives.info.primitives ...
+subckts: writing subcircuits to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/subckts.info.subckts ...
+ Start ADE Session ID: VR5o99LZd7ygeegH
+
+Notice from spectre.
+    The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
+
+
+************************************************
+Stability Analysis `stb': freq = (1 Hz -> 1 GHz)
+************************************************
+Trying `homotopy = gmin'.
+
+Notice from spectre during DC analysis, during STB analysis `stb'.
+    Bad pivoting is found during DC analysis. Option dc_pivot_check=yes is recommended for possible improvement of convergence.
+
+DC simulation time: CPU = 805 us, elapsed = 810.862 us.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/stb.stb ...
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/stb.margin.stb ...
+......9......8......7......6......5......4......3......2......1......0
+Gain margin = 87.7272 dB at frequency = 544.45 MHz.
+Phase margin = 16.0318 Deg at frequency = 3.42158 MHz.
+Accumulated DC solution time =            823.021 us.
+Intrinsic stb analysis time =              2.36607 ms.
+Total time required for stb analysis `stb': CPU = 1.774 ms, elapsed = 3.21007 ms, util. = 55.3%.
+Time accumulated: CPU = 500.536 ms, elapsed = 26.6113 s.
+Peak resident memory used = 185 Mbytes.
+
+
+******************
+DC Analysis `dcOp'
+******************
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/dcOp.dc ...
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+    rabsshort = 1 mOhm
+
+Maximum value achieved for any signal of each quantity: 
+V: V(VIN) = 1.1 V
+I: I(VSUP:p) = 20.01 mA
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 428 us, elapsed = 1.20521 ms.
+Total time required for dc analysis `dcOp': CPU = 438 us, elapsed = 1.21498 ms, util. = 36%.
+Time accumulated: CPU = 501.059 ms, elapsed = 26.6126 s.
+Peak resident memory used = 185 Mbytes.
+
+dcOpInfo: writing operating point information to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/dcOpInfo.info ...
+modelParameter: writing model parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/modelParameter.info ...
+element: writing instance parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/element.info ...
+outputParameter: writing output parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results3/sim_ldo/psf/outputParameter.info ...
+designParamVals: writing netlist parameters to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/designParamVals.info ...
+primitives: writing primitives to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/primitives.info.primitives ...
+subckts: writing subcircuits to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results3/sim_ldo/psf/subckts.info.subckts ...
+
+Spectre received SIGTERM sent from PID: 45988 with UID: 1000.
+Process hierarchy of PID 45988 :
+    PID        COMMAND
+    45988      /mnt/cadence_tools/IC23.1/IC/tools/bin/64bit/cdsServIpc -c 60755 -n 43 -r 0 -x cd /home/redhatacademy26/simulation/ldo_behav/spectre/schematic/netlist ; ./runSimulation 
+    36492      /mnt/cadence_tools/IC23.1/IC/tools.lnx86/dfII/bin/64bit/virtuoso 
+    36463      -sh 
+    36411      bash 
+    36371      /usr/libexec/gnome-terminal-server 
+    2780       /usr/lib/systemd/systemd --user 
+About to end simulation, please wait for a moment...
+Licensing Information:
+Lic Summary:
+[13:36:03.376035] Cdslmd servers:5280@172.16.201.225
+[13:36:03.376056] Feature usage summary:
+[13:36:03.376056] Virtuoso_Multi_mode_Simulation
+
+
+Error found by spectre.
+    ERROR (SPECTRE-25): 
+        -
+
+
+Aggregate audit (1:36:03 PM, Wed Nov 25, 2026):
+Time used: CPU = 525 ms, elapsed = 568 s (9m  27.5s), util. = 92.5e-03%.
+Time spent in licensing: elapsed = 34.1 ms.
+Peak memory used = 187 Mbytes.
+Simulation started at: 1:26:35 PM, Wed Nov 25, 2026, ended at: 1:36:03 PM, Wed Nov 25, 2026, with elapsed time (wall clock): 568 s (9m  27.5s).
+spectre completes with 1 error, 0 warnings, and 74 notices.
+spectre terminated prematurely due to fatal error.

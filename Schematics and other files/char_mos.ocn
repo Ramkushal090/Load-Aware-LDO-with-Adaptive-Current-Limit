@@ -1,0 +1,85 @@
+;; char_mos.ocn - gm/ID characterisation of gpdk045 nmos1v / pmos1v
+;;
+;; Runs three DC sweeps and writes each device parameter to a text file:
+;;   1. VGS sweep 0 -> 1.1 V at VDS = 0.5 V, for L = 45n, 90n, 180n  (gm/ID, Vth, gain, Cgg)
+;;   2. VGS sweep 0 -> 1.1 V at VDS = 0.05 V, L = 45n                (uCox, linear region)
+;;   3. VDS sweep 0 -> 1.1 V at VGS = 0.5, 0.6, 0.7 V, L = 45n       (lambda)
+;;
+;; Schematic needed (variables VGS, VDS, L):
+;;   NMOS cell: gate source = VGS,  drain source = VDS,  source and bulk to gnd
+;;   PMOS cell: same circuit with pmos1v, gate source = -VGS, drain source = -VDS
+;;              (source and bulk to gnd, so VGS and VDS are magnitudes)
+;;
+;; Run from the CIW:  load("/home/redhatacademy26/char_mos.ocn")
+
+;;---------------- edit these for each device ----------------
+libName   = "Siddhant_ACMOS"
+cellName  = "char_pmos"      ; "char_pmos" for the PMOS
+instName  = "PM0"            ; transistor instance name, e.g. "PM0" for the PMOS
+tag       = "pmos"           ; "pmos" for the PMOS
+modelPath = "/mnt/cadence_tools/gpdk045_v_6_0/gpdk045/../models/spectre/gpdk045.scs"
+outDir    = "/home/redhatacademy26/char_results"
+;;-------------------------------------------------------------
+
+params = list("gm" "gds" "id" "ids" "vth" "vdsat" "cgg" "region")
+
+createDir(outDir)
+
+;; Spectre save statements, so the operating-point values are kept at every sweep point
+saveFile = strcat(outDir "/saves_" tag ".scs")
+port = outfile(saveFile "w")
+fprintf(port "save")
+foreach(p params fprintf(port " %s:%s" instName p))
+fprintf(port "\n")
+close(port)
+
+simulator('spectre)
+design(libName cellName "schematic")
+resultsDir(strcat(outDir "/sim_" tag))
+modelFile(list(modelPath "tt"))
+definitionFile(saveFile)
+temp(27)
+
+;; Write each saved parameter of the last run to <outDir>/<tag>_<runName>_<param>.txt
+procedure(charDump(runName)
+  let((w fname)
+    foreach(p params
+      w = getData(strcat(instName ":" p) ?result "dc")
+      fname = strcat(outDir "/" tag "_" runName "_" p ".txt")
+      if(w then
+        ocnPrint(?output fname ?numberNotation 'scientific ?precision 6 w)
+      else
+        printf("charDump: no data for %s:%s in run %s\n" instName p runName)
+      )
+    )
+  )
+)
+
+;; Run 1: VGS sweeps at VDS = 0.5 V for three lengths
+foreach(Lval list("45n" "90n" "180n")
+  desVar("L" Lval)
+  desVar("VDS" "0.5")
+  desVar("VGS" "0.6")
+  analysis('dc ?param "VGS" ?start 0 ?stop 1.1 ?step 0.005)
+  run()
+  charDump(strcat("vgs_L" Lval))
+)
+
+;; Run 2: VGS sweep at VDS = 0.05 V (linear region) for uCox
+desVar("L" "45n")
+desVar("VDS" "0.05")
+analysis('dc ?param "VGS" ?start 0 ?stop 1.1 ?step 0.005)
+run()
+charDump("lin_L45n")
+
+;; Run 3: VDS sweeps at three gate voltages for lambda
+desVar("L" "45n")
+foreach(Vg list("0.5" "0.6" "0.7")
+  desVar("VGS" Vg)
+  desVar("VDS" "0.5")
+  analysis('dc ?param "VDS" ?start 0 ?stop 1.1 ?step 0.005)
+  run()
+  charDump(strcat("vds_VGS" Vg))
+)
+
+printf("char_mos.ocn: %s done, results in %s\n" tag outDir)

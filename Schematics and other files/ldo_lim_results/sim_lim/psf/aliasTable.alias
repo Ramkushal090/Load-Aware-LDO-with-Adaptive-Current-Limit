@@ -1,0 +1,6 @@
+# ALIAS_TABLE_V01
+# Created at: Sun Dec  6 09:59:44 2026
+#
+# aliasSignalName, realSignalName(data)
+#
+"PM0:1", "PM0:d"

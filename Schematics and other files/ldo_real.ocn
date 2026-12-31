@@ -1,0 +1,131 @@
+;; ldo_real.ocn - LDO with the transistor-level error amplifier (no buffer)
+;;
+;; Cell "ldo_real": copy of ldo_behav with E0, REA, CEA, E1 and RBUF replaced by the error_amp
+;; symbol (XEA) and the current-mirror gate_buffer (XBUF). A lag network RZ + CZ from EAO to ground
+;; lowers the high-frequency loop gain for stability. Variables: VIN, ILOAD, ISTEP, RZ, CZ.
+;;
+;; Runs (all at tt, 27 C):
+;;   1. Stability (stb) at 100 uA, 1 mA, 5 mA, 10 mA, 20 mA (input 1.1 V), plus 100 uA and 20 mA at input 1.0 V,
+;;      and a CZ sweep (1, 2.2, 3.3, 4.7 pF) at 20 mA
+;;   2. DC: output vs load (load regulation) and output vs input at 20 mA (dropout, line regulation)
+;;   3. Transient: load step 100 uA -> 10 mA -> 100 uA, 100 ns edges
+;;   4. AC: PSRR at 20 mA
+;;
+;; Run from the CIW:  load("/home/redhatacademy26/Documents/Siddhant_ACMOS/ldo_real.ocn")
+
+;;---------------- edit these if your names differ ----------------
+libName   = "Siddhant_ACMOS"
+cellName  = "ldo_real"
+probeInst = "IPRB0"          ; iprobe instance in the feedback path (no slash)
+modelPath = "/mnt/cadence_tools/gpdk045_v_6_0/gpdk045/../models/spectre/gpdk045.scs"
+outDir    = "/home/redhatacademy26/Documents/Siddhant_ACMOS/ldo_real_results"
+;;------------------------------------------------------------------
+
+createDir(outDir)
+
+;; the stb statement goes in through a definition file (OCEAN's own analysis('stb ...) is dropped)
+stbFile = strcat(outDir "/stb_analysis.scs")
+port = outfile(stbFile "w")
+fprintf(port "stb stb start=1 stop=1G dec=20 probe=%s\n" probeInst)
+close(port)
+emptyFile = strcat(outDir "/empty.scs")
+port = outfile(emptyFile "w")
+fprintf(port "// no extra statements\n")
+close(port)
+
+simulator('spectre)
+design(libName cellName "schematic")
+resultsDir(strcat(outDir "/sim_ldo"))
+modelFile(list(modelPath "tt"))
+temp(27)
+save('v "/VOUT" "/GATE" "/FB" "/VIN")
+
+desVar("VIN" "1.1")
+desVar("ILOAD" "1m")
+desVar("ISTEP" "0")
+desVar("RZ" "47k")
+desVar("CZ" "3.3p")
+
+procedure(ldoWrite(name wave)
+  if(wave then
+    ocnPrint(?output strcat(outDir "/" name ".txt") ?numberNotation 'scientific ?precision 6 wave)
+  else
+    printf("ldoWrite: no data for %s\n" name)
+  )
+)
+
+;; ---- Run 1: stability
+definitionFile(stbFile)
+analysis('dc ?saveOppoint t)
+sumPort = outfile(strcat(outDir "/stb_summary.txt") "w")
+fprintf(sumPort "case, load, VIN, VOUT_V, VGATE_V, loopgain_dB, UGF_Hz\n")
+
+procedure(ldoStb(caseName load vin)
+  let((lg dc ugf vo vg)
+    desVar("ILOAD" load)
+    desVar("VIN" vin)
+    run()
+    vo = car(errset(v("/VOUT" ?result "dcOp")))
+    vg = car(errset(v("/GATE" ?result "dcOp")))
+    lg = getData("loopGain" ?result "stb")
+    dc = ugf = nil
+    when(lg
+      dc = car(errset(value(dB20(lg) 1.0)))
+      ugf = car(errset(cross(dB20(lg) 0 1 "falling")))
+      ldoWrite(strcat("stb_" caseName "_gain_dB") dB20(lg))
+      ldoWrite(strcat("stb_" caseName "_phase_deg") phaseDeg(lg))
+    )
+    fprintf(sumPort "%s, %s, %s, %L, %L, %L, %L\n" caseName load vin vo vg dc ugf)
+    printf("stb %s: VOUT=%L  VGATE=%L  gain=%L dB  UGF=%L Hz\n" caseName vo vg dc ugf)
+  )
+)
+
+foreach(ld list("100u" "1m" "5m" "10m" "20m")
+  ldoStb(strcat("L" ld "_real") ld "1.1")
+)
+ldoStb("L100u_VIN1p0_real" "100u" "1.0")
+ldoStb("L20m_VIN1p0_real" "20m" "1.0")
+foreach(cz list("1p" "2.2p" "4.7p")
+  desVar("CZ" cz)
+  ldoStb(strcat("L20m_Cz" cz "_real") "20m" "1.1")
+)
+desVar("CZ" "3.3p")
+close(sumPort)
+delete('analysis 'dc)
+definitionFile(emptyFile)
+desVar("VIN" "1.1")
+
+;; ---- Run 2a: load regulation
+analysis('dc ?param "ILOAD" ?start 100e-6 ?stop 20e-3 ?step 100e-6)
+run()
+ldoWrite("dc_load_VOUT" v("/VOUT" ?result "dc"))
+ldoWrite("dc_load_GATE" v("/GATE" ?result "dc"))
+delete('analysis 'dc)
+
+;; ---- Run 2b: dropout and line regulation at 20 mA
+desVar("ILOAD" "20m")
+analysis('dc ?param "VIN" ?start 0.7 ?stop 1.21 ?step 0.002)
+run()
+ldoWrite("dc_line_VOUT" v("/VOUT" ?result "dc"))
+ldoWrite("dc_line_GATE" v("/GATE" ?result "dc"))
+delete('analysis 'dc)
+desVar("VIN" "1.1")
+
+;; ---- Run 3: load step
+desVar("ILOAD" "100u")
+desVar("ISTEP" "9.9m")
+analysis('tran ?stop "600u" ?maxstep "20n" ?errpreset "moderate")
+run()
+ldoWrite("tran_VOUT" v("/VOUT" ?result "tran"))
+ldoWrite("tran_GATE" v("/GATE" ?result "tran"))
+delete('analysis 'tran)
+desVar("ISTEP" "0")
+
+;; ---- Run 4: PSRR at 20 mA
+desVar("ILOAD" "20m")
+analysis('ac ?start "1" ?stop "100M" ?dec "20")
+run()
+ldoWrite("ac_psrr_VOUT_dB" dB20(v("/VOUT" ?result "ac")))
+delete('analysis 'ac)
+
+printf("ldo_real.ocn: done, results in %s\n" outDir)

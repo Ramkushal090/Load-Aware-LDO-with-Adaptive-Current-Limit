@@ -1,0 +1,354 @@
+
+Spectre (R) Circuit Simulator
+Version 23.1.0.275.isr2 64bit -- 13 Oct 2023
+Copyright (C) 1989-2023 Cadence Design Systems, Inc. All rights reserved worldwide. Cadence and Spectre are registered trademarks of Cadence Design Systems, Inc. All others are the property of their respective holders.
+
+Includes RSA BSAFE(R) Cryptographic or Security Protocol Software from RSA Security, Inc.
+
+User: redhatacademy26   Host: redhatacademy26   HostID: 10AC4379   PID: 42270
+Memory  available: 61.4867 GB  physical: 67.0123 GB
+Linux   : Red Hat Enterprise Linux release 8.10 (Ootpa)
+CPU Type: 12th Gen Intel(R) Core(TM) i9-12900K
+        Socket: Processors [Frequency] (Hyperthreaded Processor)
+        0:       0 [3200.0] (  1 ),  1 [3200.0] (),  2 [3200.0] (  3 )
+                 3 [3200.0] (),  4 [3200.0] (  5 ),  5 [3200.0] (),  6 [3200.0] (  7 )
+                 7 [3200.0] (),  8 [3200.0] (  9 ),  9 [3200.0] (), 10 [3200.0] ( 11 )
+                11 [3200.0] (), 12 [4853.0] ( 13 ), 13 [3200.0] (), 14 [3200.0] ( 15 )
+                15 [3200.0] (), 16 [3200.0] (), 17 [3200.0] (), 18 [3200.0] (), 19 [3200.0] ()
+                20 [3200.0] (), 21 [3200.0] (), 22 [3200.0] (), 23 [3200.0] ()
+        
+System load averages (1min, 5min, 15min) : 2.7 %, 2.0 %, 1.4 %
+Hyperthreading is enabled
+HPC is enabled
+
+
+Simulating `input.scs' on redhatacademy26 at 1:00:30 PM, Wed Nov 25, 2026 (process id: 42270).
+Current working directory: /home/redhatacademy26/simulation/ldo_behav/spectre/schematic/netlist
+Command line:
+    /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/bin/spectre -64  \
+        input.scs +escchars +log  \
+        ../../../../../ldo_results/sim_ldo/psf/spectre.out +inter=mpsc  \
+        +mpssession=spectre0_36492_12 -format psfxl -raw  \
+        ../../../../../ldo_results/sim_ldo/psf +mpshost=redhatacademy26  \
+        +aps +mt +lqtimeout 900 -maxw 5 -maxn 5 -env ade  \
+        +adespetkn=adespe
+spectre pid = 42270
+
+Licensing Information:
+[13:00:30.348985] Configured Lic search path (22.01-s002): 5280@172.16.201.225
+
+Licensing Information:
+[13:00:30.025104] Periodic Lic check successful
+
+Loading /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/cmi/lib/64bit/5.0/libinfineon_sh.so ...
+Loading /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/cmi/lib/64bit/5.0/libphilips_I_sh.so ...
+Loading /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/cmi/lib/64bit/5.0/libphilips_sh.so ...
+Loading /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/cmi/lib/64bit/5.0/libsparam_sh.so ...
+Loading /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/cmi/lib/64bit/5.0/libstmodels_sh.so ...
+Reading file:  /home/redhatacademy26/simulation/ldo_behav/spectre/schematic/netlist/input.scs
+Reading file:  /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/spectre/etc/configs/spectre.cfg
+Reading file:  /home/redhatacademy26/simulation/ldo_behav/spectre/schematic/netlist/ade_e.scs
+Reading file:  /mnt/cadence_tools/gpdk045_v_6_0/models/spectre/gpdk045.scs
+Reading file:  /mnt/cadence_tools/gpdk045_v_6_0/models/spectre/gpdk045_mos.scs
+Reading file:  /mnt/cadence_tools/gpdk045_v_6_0/models/spectre/gpdk045_diode.scs
+Reading file:  /mnt/cadence_tools/gpdk045_v_6_0/models/spectre/gpdk045_bipolar.scs
+Reading file:  /mnt/cadence_tools/gpdk045_v_6_0/models/spectre/gpdk045_mimcap.scs
+Reading file:  /mnt/cadence_tools/gpdk045_v_6_0/models/spectre/gpdk045_moscap.scs
+Reading file:  /mnt/cadence_tools/gpdk045_v_6_0/models/spectre/gpdk045_resistor.scs
+Reading file:  /mnt/cadence_tools/gpdk045_v_6_0/models/spectre/gpdk045_inductor.scs
+Reading file:  /mnt/cadence_tools/gpdk045_v_6_0/models/spectre/gpdk045_soa.scs
+Time for NDB Parsing: CPU = 218.842 ms, elapsed = 285.697 ms.
+Time accumulated: CPU = 263.3 ms, elapsed = 285.698 ms.
+Peak resident memory used = 167 Mbytes.
+
+Reading link:  /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/spectre/etc/ahdl/discipline.h
+Reading file:  /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/spectre/etc/ahdl/disciplines.vams
+Reading link:  /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/spectre/etc/ahdl/constants.h
+Reading file:  /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/spectre/etc/ahdl/constants.vams
+Existing shared object for module bsource_2b273e is up to date.
+Installed compiled interface for bsource_2b273e.
+Time for Elaboration: CPU = 9.33 ms, elapsed = 10.5948 ms.
+Time accumulated: CPU = 272.676 ms, elapsed = 296.338 ms.
+Peak resident memory used = 179 Mbytes.
+
+
+Notice from spectre during hierarchy flattening.
+    The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
+
+ Start ADE Session ID: VR5o99LZd7ygeegH
+
+Time for EDB Visiting: CPU = 343 us, elapsed = 346.899 us.
+Time accumulated: CPU = 273.061 ms, elapsed = 296.727 ms.
+Peak resident memory used = 181 Mbytes.
+
+
+Notice from spectre during initial setup.
+    Multithreading is disabled due to the size of the design being too small.
+
+
+Global user options:
+         psfversion = 1.4.0
+            vabstol = 1e-06
+            iabstol = 1e-12
+               temp = 27
+               gmin = 1e-12
+             rforce = 1
+           maxnotes = 5
+           maxwarns = 5
+             digits = 5
+               cols = 80
+             pivrel = 0.001
+           sensfile = ../../../../../ldo_results/sim_ldo/psf/sens.output
+     checklimitdest = psf
+               save = allpub
+             reltol = 0.001
+               tnom = 27
+             scalem = 1
+              scale = 1
+
+Scoped user options:
+
+Circuit inventory:
+              nodes 11
+              bsim4 1     
+     bsource_2b273e 1     
+          capacitor 2     
+             iprobe 1     
+            isource 2     
+           resistor 5     
+               vcvs 2     
+            vsource 2     
+
+Analysis and control statement inventory:
+                 ac 1     
+               info 6     
+
+Output statements:
+             .probe 0     
+           .measure 0     
+               save 1     
+
+Design checks inventory:
+          paramtest 1     
+
+
+Notice from spectre during initial setup.
+    Protected devices exist and are not included in the circuit inventory.
+    APS enabled.
+
+Time for parsing: CPU = 1.333 ms, elapsed = 2.72489 ms.
+Time accumulated: CPU = 274.425 ms, elapsed = 299.482 ms.
+Peak resident memory used = 184 Mbytes.
+
+~~~~~~~~~~~~~~~~~~~~~~
+Pre-Simulation Summary
+~~~~~~~~~~~~~~~~~~~~~~
+   -   (APS) Multi-threading. The recommended number of threads is 1, consider adding +mt=1 on command line.
+~~~~~~~~~~~~~~~~~~~~~~
+Entering remote command mode using MPSC service (spectre, ipi, v0.0, spectre0_36492_12, redhatacademy26).
+
+******************************************
+AC Analysis `ac': freq = (1 Hz -> 100 MHz)
+******************************************
+Trying `homotopy = gmin'.
+
+Notice from spectre during DC analysis, during AC analysis `ac'.
+    Bad pivoting is found during DC analysis. Option dc_pivot_check=yes is recommended for possible improvement of convergence.
+
+DC simulation time: CPU = 977 us, elapsed = 978.947 us.
+
+Opening the PSF file ../../../../../ldo_results/sim_ldo/psf/ac.ac ...
+    ac: freq = 1.585 Hz     (2.5 %), step = 172.4 mHz    (625 m%)
+    ac: freq = 1.778 Hz    (3.12 %), step = 193.4 mHz    (625 m%)
+    ac: freq = 1.995 Hz    (3.75 %), step = 217 mHz      (625 m%)
+    ac: freq = 2.239 Hz    (4.38 %), step = 243.5 mHz    (625 m%)
+    ac: freq = 2.512 Hz       (5 %), step = 273.2 mHz    (625 m%)
+    ac: freq = 2.818 Hz    (5.62 %), step = 306.5 mHz    (625 m%)
+    ac: freq = 3.162 Hz    (6.25 %), step = 343.9 mHz    (625 m%)
+    ac: freq = 3.548 Hz    (6.88 %), step = 385.9 mHz    (625 m%)
+    ac: freq = 3.981 Hz     (7.5 %), step = 432.9 mHz    (625 m%)
+    ac: freq = 4.467 Hz    (8.12 %), step = 485.8 mHz    (625 m%)
+    ac: freq = 5.012 Hz    (8.75 %), step = 545 mHz      (625 m%)
+    ac: freq = 5.623 Hz    (9.38 %), step = 611.5 mHz    (625 m%)
+    ac: freq = 6.31 Hz       (10 %), step = 686.2 mHz    (625 m%)
+    ac: freq = 7.079 Hz    (10.6 %), step = 769.9 mHz    (625 m%)
+    ac: freq = 7.943 Hz    (11.2 %), step = 863.8 mHz    (625 m%)
+    ac: freq = 8.913 Hz    (11.9 %), step = 969.2 mHz    (625 m%)
+    ac: freq = 10 Hz       (12.5 %), step = 1.087 Hz     (625 m%)
+    ac: freq = 11.22 Hz    (13.1 %), step = 1.22 Hz      (625 m%)
+    ac: freq = 12.59 Hz    (13.8 %), step = 1.369 Hz     (625 m%)
+    ac: freq = 14.13 Hz    (14.4 %), step = 1.536 Hz     (625 m%)
+    ac: freq = 15.85 Hz      (15 %), step = 1.724 Hz     (625 m%)
+    ac: freq = 17.78 Hz    (15.6 %), step = 1.934 Hz     (625 m%)
+    ac: freq = 19.95 Hz    (16.2 %), step = 2.17 Hz      (625 m%)
+    ac: freq = 22.39 Hz    (16.9 %), step = 2.435 Hz     (625 m%)
+    ac: freq = 25.12 Hz    (17.5 %), step = 2.732 Hz     (625 m%)
+    ac: freq = 28.18 Hz    (18.1 %), step = 3.065 Hz     (625 m%)
+    ac: freq = 31.62 Hz    (18.8 %), step = 3.439 Hz     (625 m%)
+    ac: freq = 35.48 Hz    (19.4 %), step = 3.859 Hz     (625 m%)
+    ac: freq = 39.81 Hz      (20 %), step = 4.329 Hz     (625 m%)
+    ac: freq = 44.67 Hz    (20.6 %), step = 4.858 Hz     (625 m%)
+    ac: freq = 50.12 Hz    (21.2 %), step = 5.45 Hz      (625 m%)
+    ac: freq = 56.23 Hz    (21.9 %), step = 6.115 Hz     (625 m%)
+    ac: freq = 63.1 Hz     (22.5 %), step = 6.862 Hz     (625 m%)
+    ac: freq = 70.79 Hz    (23.1 %), step = 7.699 Hz     (625 m%)
+    ac: freq = 79.43 Hz    (23.8 %), step = 8.638 Hz     (625 m%)
+    ac: freq = 89.13 Hz    (24.4 %), step = 9.692 Hz     (625 m%)
+    ac: freq = 100 Hz        (25 %), step = 10.87 Hz     (625 m%)
+    ac: freq = 112.2 Hz    (25.6 %), step = 12.2 Hz      (625 m%)
+    ac: freq = 125.9 Hz    (26.2 %), step = 13.69 Hz     (625 m%)
+    ac: freq = 141.3 Hz    (26.9 %), step = 15.36 Hz     (625 m%)
+    ac: freq = 158.5 Hz    (27.5 %), step = 17.24 Hz     (625 m%)
+    ac: freq = 177.8 Hz    (28.1 %), step = 19.34 Hz     (625 m%)
+    ac: freq = 199.5 Hz    (28.7 %), step = 21.7 Hz      (625 m%)
+    ac: freq = 223.9 Hz    (29.4 %), step = 24.35 Hz     (625 m%)
+    ac: freq = 251.2 Hz      (30 %), step = 27.32 Hz     (625 m%)
+    ac: freq = 281.8 Hz    (30.6 %), step = 30.65 Hz     (625 m%)
+    ac: freq = 316.2 Hz    (31.2 %), step = 34.39 Hz     (625 m%)
+    ac: freq = 354.8 Hz    (31.9 %), step = 38.59 Hz     (625 m%)
+    ac: freq = 398.1 Hz    (32.5 %), step = 43.29 Hz     (625 m%)
+    ac: freq = 446.7 Hz    (33.1 %), step = 48.58 Hz     (625 m%)
+    ac: freq = 501.2 Hz    (33.8 %), step = 54.5 Hz      (625 m%)
+    ac: freq = 562.3 Hz    (34.4 %), step = 61.15 Hz     (625 m%)
+    ac: freq = 631 Hz        (35 %), step = 68.62 Hz     (625 m%)
+    ac: freq = 707.9 Hz    (35.6 %), step = 76.99 Hz     (625 m%)
+    ac: freq = 794.3 Hz    (36.2 %), step = 86.38 Hz     (625 m%)
+    ac: freq = 891.3 Hz    (36.9 %), step = 96.92 Hz     (625 m%)
+    ac: freq = 1 kHz       (37.5 %), step = 108.7 Hz     (625 m%)
+    ac: freq = 1.122 kHz   (38.1 %), step = 122 Hz       (625 m%)
+    ac: freq = 1.259 kHz   (38.8 %), step = 136.9 Hz     (625 m%)
+    ac: freq = 1.413 kHz   (39.4 %), step = 153.6 Hz     (625 m%)
+    ac: freq = 1.585 kHz     (40 %), step = 172.4 Hz     (625 m%)
+    ac: freq = 1.778 kHz   (40.6 %), step = 193.4 Hz     (625 m%)
+    ac: freq = 1.995 kHz   (41.2 %), step = 217 Hz       (625 m%)
+    ac: freq = 2.239 kHz   (41.9 %), step = 243.5 Hz     (625 m%)
+    ac: freq = 2.512 kHz   (42.5 %), step = 273.2 Hz     (625 m%)
+    ac: freq = 2.818 kHz   (43.1 %), step = 306.5 Hz     (625 m%)
+    ac: freq = 3.162 kHz   (43.8 %), step = 343.9 Hz     (625 m%)
+    ac: freq = 3.548 kHz   (44.4 %), step = 385.9 Hz     (625 m%)
+    ac: freq = 3.981 kHz     (45 %), step = 432.9 Hz     (625 m%)
+    ac: freq = 4.467 kHz   (45.6 %), step = 485.8 Hz     (625 m%)
+    ac: freq = 5.012 kHz   (46.2 %), step = 545 Hz       (625 m%)
+    ac: freq = 5.623 kHz   (46.9 %), step = 611.5 Hz     (625 m%)
+    ac: freq = 6.31 kHz    (47.5 %), step = 686.2 Hz     (625 m%)
+    ac: freq = 7.079 kHz   (48.1 %), step = 769.9 Hz     (625 m%)
+    ac: freq = 7.943 kHz   (48.8 %), step = 863.8 Hz     (625 m%)
+    ac: freq = 8.913 kHz   (49.4 %), step = 969.2 Hz     (625 m%)
+    ac: freq = 10 kHz        (50 %), step = 1.087 kHz    (625 m%)
+    ac: freq = 11.22 kHz   (50.6 %), step = 1.22 kHz     (625 m%)
+    ac: freq = 12.59 kHz   (51.2 %), step = 1.369 kHz    (625 m%)
+    ac: freq = 14.13 kHz   (51.9 %), step = 1.536 kHz    (625 m%)
+    ac: freq = 15.85 kHz   (52.5 %), step = 1.724 kHz    (625 m%)
+    ac: freq = 17.78 kHz   (53.1 %), step = 1.934 kHz    (625 m%)
+    ac: freq = 19.95 kHz   (53.8 %), step = 2.17 kHz     (625 m%)
+    ac: freq = 22.39 kHz   (54.4 %), step = 2.435 kHz    (625 m%)
+    ac: freq = 25.12 kHz     (55 %), step = 2.732 kHz    (625 m%)
+    ac: freq = 28.18 kHz   (55.6 %), step = 3.065 kHz    (625 m%)
+    ac: freq = 31.62 kHz   (56.2 %), step = 3.439 kHz    (625 m%)
+    ac: freq = 35.48 kHz   (56.9 %), step = 3.859 kHz    (625 m%)
+    ac: freq = 39.81 kHz   (57.5 %), step = 4.329 kHz    (625 m%)
+    ac: freq = 44.67 kHz   (58.1 %), step = 4.858 kHz    (625 m%)
+    ac: freq = 50.12 kHz   (58.8 %), step = 5.45 kHz     (625 m%)
+    ac: freq = 56.23 kHz   (59.4 %), step = 6.115 kHz    (625 m%)
+    ac: freq = 63.1 kHz      (60 %), step = 6.862 kHz    (625 m%)
+    ac: freq = 70.79 kHz   (60.6 %), step = 7.699 kHz    (625 m%)
+    ac: freq = 79.43 kHz   (61.3 %), step = 8.638 kHz    (625 m%)
+    ac: freq = 89.13 kHz   (61.9 %), step = 9.692 kHz    (625 m%)
+    ac: freq = 100 kHz     (62.5 %), step = 10.87 kHz    (625 m%)
+    ac: freq = 112.2 kHz   (63.1 %), step = 12.2 kHz     (625 m%)
+    ac: freq = 125.9 kHz   (63.7 %), step = 13.69 kHz    (625 m%)
+    ac: freq = 141.3 kHz   (64.4 %), step = 15.36 kHz    (625 m%)
+    ac: freq = 158.5 kHz     (65 %), step = 17.24 kHz    (625 m%)
+    ac: freq = 177.8 kHz   (65.6 %), step = 19.34 kHz    (625 m%)
+    ac: freq = 199.5 kHz   (66.2 %), step = 21.7 kHz     (625 m%)
+    ac: freq = 223.9 kHz   (66.9 %), step = 24.35 kHz    (625 m%)
+    ac: freq = 251.2 kHz   (67.5 %), step = 27.32 kHz    (625 m%)
+    ac: freq = 281.8 kHz   (68.1 %), step = 30.65 kHz    (625 m%)
+    ac: freq = 316.2 kHz   (68.8 %), step = 34.39 kHz    (625 m%)
+    ac: freq = 354.8 kHz   (69.4 %), step = 38.59 kHz    (625 m%)
+    ac: freq = 398.1 kHz     (70 %), step = 43.29 kHz    (625 m%)
+    ac: freq = 446.7 kHz   (70.6 %), step = 48.58 kHz    (625 m%)
+    ac: freq = 501.2 kHz   (71.2 %), step = 54.5 kHz     (625 m%)
+    ac: freq = 562.3 kHz   (71.9 %), step = 61.15 kHz    (625 m%)
+    ac: freq = 631 kHz     (72.5 %), step = 68.62 kHz    (625 m%)
+    ac: freq = 707.9 kHz   (73.1 %), step = 76.99 kHz    (625 m%)
+    ac: freq = 794.3 kHz   (73.8 %), step = 86.38 kHz    (625 m%)
+    ac: freq = 891.3 kHz   (74.4 %), step = 96.92 kHz    (625 m%)
+    ac: freq = 1 MHz         (75 %), step = 108.7 kHz    (625 m%)
+    ac: freq = 1.122 MHz   (75.6 %), step = 122 kHz      (625 m%)
+    ac: freq = 1.259 MHz   (76.2 %), step = 136.9 kHz    (625 m%)
+    ac: freq = 1.413 MHz   (76.9 %), step = 153.6 kHz    (625 m%)
+    ac: freq = 1.585 MHz   (77.5 %), step = 172.4 kHz    (625 m%)
+    ac: freq = 1.778 MHz   (78.1 %), step = 193.4 kHz    (625 m%)
+    ac: freq = 1.995 MHz   (78.8 %), step = 217 kHz      (625 m%)
+    ac: freq = 2.239 MHz   (79.4 %), step = 243.5 kHz    (625 m%)
+    ac: freq = 2.512 MHz     (80 %), step = 273.2 kHz    (625 m%)
+    ac: freq = 2.818 MHz   (80.6 %), step = 306.5 kHz    (625 m%)
+    ac: freq = 3.162 MHz   (81.2 %), step = 343.9 kHz    (625 m%)
+    ac: freq = 3.548 MHz   (81.9 %), step = 385.9 kHz    (625 m%)
+    ac: freq = 3.981 MHz   (82.5 %), step = 432.9 kHz    (625 m%)
+    ac: freq = 4.467 MHz   (83.1 %), step = 485.8 kHz    (625 m%)
+    ac: freq = 5.012 MHz   (83.8 %), step = 545 kHz      (625 m%)
+    ac: freq = 5.623 MHz   (84.4 %), step = 611.5 kHz    (625 m%)
+    ac: freq = 6.31 MHz      (85 %), step = 686.2 kHz    (625 m%)
+    ac: freq = 7.079 MHz   (85.6 %), step = 769.9 kHz    (625 m%)
+    ac: freq = 7.943 MHz   (86.2 %), step = 863.8 kHz    (625 m%)
+    ac: freq = 8.913 MHz   (86.9 %), step = 969.2 kHz    (625 m%)
+    ac: freq = 10 MHz      (87.5 %), step = 1.087 MHz    (625 m%)
+    ac: freq = 11.22 MHz   (88.1 %), step = 1.22 MHz     (625 m%)
+    ac: freq = 12.59 MHz   (88.8 %), step = 1.369 MHz    (625 m%)
+    ac: freq = 14.13 MHz   (89.4 %), step = 1.536 MHz    (625 m%)
+    ac: freq = 15.85 MHz     (90 %), step = 1.724 MHz    (625 m%)
+    ac: freq = 17.78 MHz   (90.6 %), step = 1.934 MHz    (625 m%)
+    ac: freq = 19.95 MHz   (91.2 %), step = 2.17 MHz     (625 m%)
+    ac: freq = 22.39 MHz   (91.9 %), step = 2.435 MHz    (625 m%)
+    ac: freq = 25.12 MHz   (92.5 %), step = 2.732 MHz    (625 m%)
+    ac: freq = 28.18 MHz   (93.1 %), step = 3.065 MHz    (625 m%)
+    ac: freq = 31.62 MHz   (93.8 %), step = 3.439 MHz    (625 m%)
+    ac: freq = 35.48 MHz   (94.4 %), step = 3.859 MHz    (625 m%)
+    ac: freq = 39.81 MHz     (95 %), step = 4.329 MHz    (625 m%)
+    ac: freq = 44.67 MHz   (95.6 %), step = 4.858 MHz    (625 m%)
+    ac: freq = 50.12 MHz   (96.2 %), step = 5.45 MHz     (625 m%)
+    ac: freq = 56.23 MHz   (96.9 %), step = 6.115 MHz    (625 m%)
+    ac: freq = 63.1 MHz    (97.5 %), step = 6.862 MHz    (625 m%)
+    ac: freq = 70.79 MHz   (98.1 %), step = 7.699 MHz    (625 m%)
+    ac: freq = 79.43 MHz   (98.8 %), step = 8.638 MHz    (625 m%)
+    ac: freq = 89.13 MHz   (99.4 %), step = 9.692 MHz    (625 m%)
+    ac: freq = 100 MHz      (100 %), step = 10.87 MHz    (625 m%)
+Accumulated DC solution time =            999.928 us.
+Intrinsic ac analysis time =              3.95703 ms.
+Total time required for ac analysis `ac': CPU = 3.299 ms, elapsed = 4.97794 ms, util. = 66.3%.
+Time accumulated: CPU = 280.702 ms, elapsed = 1.02089 s.
+Peak resident memory used = 186 Mbytes.
+
+modelParameter: writing model parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results/sim_ldo/psf/modelParameter.info ...
+element: writing instance parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results/sim_ldo/psf/element.info ...
+outputParameter: writing output parameter values to rawfile.
+
+Opening the PSF file ../../../../../ldo_results/sim_ldo/psf/outputParameter.info ...
+designParamVals: writing netlist parameters to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results/sim_ldo/psf/designParamVals.info ...
+primitives: writing primitives to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results/sim_ldo/psf/primitives.info.primitives ...
+subckts: writing subcircuits to rawfile.
+
+Opening the PSFASCII file ../../../../../ldo_results/sim_ldo/psf/subckts.info.subckts ...
+Licensing Information:
+Lic Summary:
+[13:14:02.369744] Cdslmd servers:5280@172.16.201.225
+[13:14:02.369760] Feature usage summary:
+[13:14:02.369760] Virtuoso_Multi_mode_Simulation
+
+
+Aggregate audit (1:14:02 PM, Wed Nov 25, 2026):
+Time used: CPU = 317 ms, elapsed = 812 s (13m  31.9s), util. = 39e-03%.
+Time spent in licensing: elapsed = 15.5 ms.
+Peak memory used = 189 Mbytes.
+Simulation started at: 1:00:30 PM, Wed Nov 25, 2026, ended at: 1:14:02 PM, Wed Nov 25, 2026, with elapsed time (wall clock): 812 s (13m  31.9s).
+spectre completes with 0 errors, 0 warnings, and 6 notices.

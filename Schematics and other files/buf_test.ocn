@@ -1,0 +1,60 @@
+;; buf_test.ocn - DC test of the current-mirror gate buffer (cell "gate_buffer") driving the pass PMOS
+;;
+;; Testbench cell "buf_tb" (variables VDDV, VC):
+;;   VSUP = VDDV supplies the buffer and the pass PMOS source; VCTL = VC drives the buffer input
+;;   (in the LDO this is the error amplifier output); VO holds the pass drain at 0.8 V.
+;; Sweep VC 0 -> 1.0 V at supply 1.0 / 1.1 / 1.21 V and record:
+;;   gate voltage, pass current, buffer (MN) current, and gm / gds of the diode MD (sets the gate resistance).
+;;
+;; Run from the CIW:  load("/home/redhatacademy26/Documents/Siddhant_ACMOS/buf_test.ocn")
+
+;;---------------- edit these if your names differ ----------------
+libName   = "Siddhant_ACMOS"
+cellName  = "buf_tb"
+bufInst   = "XBUF"
+passInst  = "PM0"
+drainSrc  = "VO"
+modelPath = "/mnt/cadence_tools/gpdk045_v_6_0/gpdk045/../models/spectre/gpdk045.scs"
+outDir    = "/home/redhatacademy26/Documents/Siddhant_ACMOS/buf_results"
+;;------------------------------------------------------------------
+
+createDir(outDir)
+saveFile = strcat(outDir "/saves_buf.scs")
+port = outfile(saveFile "w")
+fprintf(port "save %s:p %s:cgg %s.MN:id %s.MD:id %s.MD:gm %s.MD:gds %s.MN:gds\n"
+        drainSrc passInst bufInst bufInst bufInst bufInst bufInst)
+close(port)
+
+simulator('spectre)
+design(libName cellName "schematic")
+resultsDir(strcat(outDir "/sim_buf"))
+modelFile(list(modelPath "tt"))
+definitionFile(saveFile)
+temp(27)
+save('v "/GATE" "/VC" "/VDD")
+
+procedure(bufWrite(name wave)
+  if(wave then
+    ocnPrint(?output strcat(outDir "/" name ".txt") ?numberNotation 'scientific ?precision 6 wave)
+  else
+    printf("bufWrite: no data for %s\n" name)
+  )
+)
+
+desVar("VC" "0.5")
+foreach(vdd list("1.0" "1.1" "1.21")
+  desVar("VDDV" vdd)
+  analysis('dc ?param "VC" ?start 0 ?stop 1.0 ?step 0.002)
+  run()
+  bufWrite(strcat("buf_VDD" vdd "_GATE") v("/GATE" ?result "dc"))
+  bufWrite(strcat("buf_VDD" vdd "_IPASS") getData(strcat(drainSrc ":p") ?result "dc"))
+  bufWrite(strcat("buf_VDD" vdd "_CGG") getData(strcat(passInst ":cgg") ?result "dc"))
+  bufWrite(strcat("buf_VDD" vdd "_IMN") getData(strcat(bufInst ".MN:id") ?result "dc"))
+  bufWrite(strcat("buf_VDD" vdd "_IMD") getData(strcat(bufInst ".MD:id") ?result "dc"))
+  bufWrite(strcat("buf_VDD" vdd "_GMD") getData(strcat(bufInst ".MD:gm") ?result "dc"))
+  bufWrite(strcat("buf_VDD" vdd "_GDSD") getData(strcat(bufInst ".MD:gds") ?result "dc"))
+  bufWrite(strcat("buf_VDD" vdd "_GDSN") getData(strcat(bufInst ".MN:gds") ?result "dc"))
+  delete('analysis 'dc)
+  printf("buf_test.ocn: supply %s V done\n" vdd)
+)
+printf("buf_test.ocn: done, results in %s\n" outDir)

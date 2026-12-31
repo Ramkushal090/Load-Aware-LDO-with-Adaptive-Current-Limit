@@ -1,0 +1,13 @@
+case, load, VIN, RBUF, AEA, VOUT_V, loopgain_dB, UGF_Hz, PM_deg
+L100u, 100u, 1.1, 50k, 100, nil, nil, nil, nil
+L1m, 1m, 1.1, 50k, 100, nil, nil, nil, nil
+L5m, 5m, 1.1, 50k, 100, nil, nil, nil, nil
+L10m, 10m, 1.1, 50k, 100, nil, nil, nil, nil
+L20m, 20m, 1.1, 50k, 100, nil, nil, nil, nil
+L20m_VIN1p0, 20m, 1.0, 50k, 100, nil, nil, nil, nil
+L100u_nobuf, 100u, 1.1, 500k, 100, nil, nil, nil, nil
+L20m_nobuf, 20m, 1.1, 500k, 100, nil, nil, nil, nil
+L100u_A316, 100u, 1.1, 50k, 316, nil, nil, nil, nil
+L20m_A316, 20m, 1.1, 50k, 316, nil, nil, nil, nil
+L100u_A1000, 100u, 1.1, 50k, 1000, nil, nil, nil, nil
+L20m_A1000, 20m, 1.1, 50k, 1000, nil, nil, nil, nil

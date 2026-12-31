@@ -1,0 +1,98 @@
+;; ldo_stb2.ocn - stability (loop gain, phase margin) of the behavioural LDO
+;;
+;; ldo_stb.ocn found that OCEAN's analysis('stb ...) was never written into the netlist.
+;; This script adds the Spectre stb statement directly through a definition file instead:
+;;     stb stb start=1 stop=1G dec=20 probe=IPRB0
+;; Cases: amplifier gain 40, 50, 60 dB at five loads, plus 1.0 V input and no-buffer checks.
+;; Same schematic as before (cell "ldo_behav"). All at tt, 27 C.
+;;
+;; Run from the CIW:  load("/home/redhatacademy26/ldo_stb2.ocn")
+
+;;---------------- edit these if your names differ ----------------
+libName   = "Siddhant_ACMOS"
+cellName  = "ldo_behav"
+probeInst = "IPRB0"          ; iprobe instance name (no slash here)
+modelPath = "/mnt/cadence_tools/gpdk045_v_6_0/gpdk045/../models/spectre/gpdk045.scs"
+outDir    = "/home/redhatacademy26/ldo_results3"
+netlistDir = "/home/redhatacademy26/simulation/ldo_behav/spectre/schematic/netlist"
+;;------------------------------------------------------------------
+
+createDir(outDir)
+simDir = strcat(outDir "/sim_ldo")
+
+;; definition file holding the stb analysis statement
+stbFile = strcat(outDir "/stb_analysis.scs")
+port = outfile(stbFile "w")
+fprintf(port "stb stb start=1 stop=1G dec=20 probe=%s\n" probeInst)
+close(port)
+
+simulator('spectre)
+design(libName cellName "schematic")
+resultsDir(simDir)
+modelFile(list(modelPath "tt"))
+definitionFile(stbFile)
+temp(27)
+save('v "/VOUT" "/GATE" "/FB" "/EAO" "/VIN")
+
+desVar("VIN" "1.1")
+desVar("AEA" "100")
+desVar("REA" "500k")
+desVar("CEA" "0.1p")
+desVar("RBUF" "50k")
+desVar("ILOAD" "1m")
+desVar("ISTEP" "0")
+
+;; a DC operating point is also run each time, so OCEAN always has an analysis to start
+analysis('dc ?saveOppoint t)
+
+procedure(ldoWrite(name wave)
+  if(wave then
+    ocnPrint(?output strcat(outDir "/" name ".txt") ?numberNotation 'scientific ?precision 6 wave)
+  else
+    printf("ldoWrite: no data for %s\n" name)
+  )
+)
+
+sumPort = outfile(strcat(outDir "/stb_summary.txt") "w")
+fprintf(sumPort "case, load, VIN, RBUF, AEA, VOUT_V, loopgain_dB, UGF_Hz, PM_deg\n")
+firstRun = t
+
+procedure(ldoStb(caseName load vin rbuf aea)
+  let((lg dc ugf pm vo)
+    desVar("ILOAD" load)
+    desVar("VIN" vin)
+    desVar("RBUF" rbuf)
+    desVar("AEA" aea)
+    run()
+    when(firstRun
+      printf("DEBUG results available: %L\n" results())
+      system(sprintf(nil "cp %s/psf/spectre.out %s/debug_spectre_stb.out" simDir outDir))
+      system(sprintf(nil "cp %s/input.scs %s/debug_netlist.scs" netlistDir outDir))
+      firstRun = nil
+    )
+    vo = car(errset(v("/VOUT" ?result "dcOp")))
+    lg = getData("loopGain" ?result "stb")
+    dc = ugf = pm = nil
+    when(lg
+      dc = car(errset(value(dB20(lg) 1.0)))
+      ugf = car(errset(cross(dB20(lg) 0 1 "falling")))
+      pm = car(errset(phaseMargin(lg)))
+      ldoWrite(strcat("stb_" caseName "_gain_dB") dB20(lg))
+      ldoWrite(strcat("stb_" caseName "_phase_deg") phaseDeg(lg))
+    )
+    fprintf(sumPort "%s, %s, %s, %s, %s, %L, %L, %L, %L\n" caseName load vin rbuf aea vo dc ugf pm)
+    printf("stb %s: VOUT=%L  gain=%L dB  UGF=%L Hz  PM=%L deg\n" caseName vo dc ugf pm)
+  )
+)
+
+foreach(aea list("100" "316" "1000")
+  foreach(ld list("100u" "1m" "5m" "10m" "20m")
+    ldoStb(strcat("L" ld "_A" aea) ld "1.1" "50k" aea)
+  )
+  ldoStb(strcat("L20m_VIN1p0_A" aea) "20m" "1.0" "50k" aea)
+  ldoStb(strcat("L100u_nobuf_A" aea) "100u" "1.1" "500k" aea)
+  ldoStb(strcat("L20m_nobuf_A" aea) "20m" "1.1" "500k" aea)
+)
+close(sumPort)
+
+printf("ldo_stb2.ocn: done, results in %s\n" outDir)

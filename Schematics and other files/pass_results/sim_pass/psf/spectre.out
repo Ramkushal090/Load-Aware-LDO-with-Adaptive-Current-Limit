@@ -1,0 +1,955 @@
+
+Spectre (R) Circuit Simulator
+Version 23.1.0.275.isr2 64bit -- 13 Oct 2023
+Copyright (C) 1989-2023 Cadence Design Systems, Inc. All rights reserved worldwide. Cadence and Spectre are registered trademarks of Cadence Design Systems, Inc. All others are the property of their respective holders.
+
+Includes RSA BSAFE(R) Cryptographic or Security Protocol Software from RSA Security, Inc.
+
+User: redhatacademy26   Host: redhatacademy26   HostID: 10AC4379   PID: 15536
+Memory  available: 61.6378 GB  physical: 67.0123 GB
+Linux   : Red Hat Enterprise Linux release 8.10 (Ootpa)
+CPU Type: 12th Gen Intel(R) Core(TM) i9-12900K
+        Socket: Processors [Frequency] (Hyperthreaded Processor)
+        0:       0 [3200.0] (  1 ),  1 [3200.0] (),  2 [3200.0] (  3 )
+                 3 [3200.0] (),  4 [3200.0] (  5 ),  5 [3200.0] (),  6 [3200.0] (  7 )
+                 7 [3200.0] (),  8 [3200.0] (  9 ),  9 [3200.0] (), 10 [3200.0] ( 11 )
+                11 [3200.0] (), 12 [3200.0] ( 13 ), 13 [3200.0] (), 14 [2989.8] ( 15 )
+                15 [3200.0] (), 16 [3594.4] (), 17 [3200.0] (), 18 [3200.0] (), 19 [3200.0] ()
+                20 [3200.0] (), 21 [3200.0] (), 22 [3200.0] (), 23 [3200.0] ()
+        
+System load averages (1min, 5min, 15min) : 5.0 %, 3.2 %, 2.4 %
+Hyperthreading is enabled
+HPC is enabled
+
+
+Simulating `input.scs' on redhatacademy26 at 8:56:14 AM, Tue Nov 24, 2026 (process id: 15536).
+Current working directory: /home/redhatacademy26/simulation/pass_pmos/spectre/schematic/netlist
+Command line:
+    /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/bin/spectre -64  \
+        input.scs +escchars +log  \
+        ../../../../../pass_results/sim_pass/psf/spectre.out  \
+        +inter=mpsc +mpssession=spectre0_10368_2 -format psfxl -raw  \
+        ../../../../../pass_results/sim_pass/psf  \
+        +mpshost=redhatacademy26 +aps +mt +lqtimeout 900 -maxw 5 -maxn  \
+        5 -env ade +adespetkn=adespe
+spectre pid = 15536
+
+Licensing Information:
+[08:56:14.349121] Configured Lic search path (22.01-s002): 5280@172.16.201.225
+
+Licensing Information:
+[08:56:14.456163] Periodic Lic check successful
+
+Loading /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/cmi/lib/64bit/5.0/libinfineon_sh.so ...
+Loading /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/cmi/lib/64bit/5.0/libphilips_I_sh.so ...
+Loading /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/cmi/lib/64bit/5.0/libphilips_sh.so ...
+Loading /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/cmi/lib/64bit/5.0/libsparam_sh.so ...
+Loading /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/cmi/lib/64bit/5.0/libstmodels_sh.so ...
+Reading file:  /home/redhatacademy26/simulation/pass_pmos/spectre/schematic/netlist/input.scs
+Reading file:  /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/spectre/etc/configs/spectre.cfg
+Reading file:  /home/redhatacademy26/simulation/pass_pmos/spectre/schematic/netlist/ade_e.scs
+Reading file:  /home/redhatacademy26/pass_results/saves_pass.scs
+Reading file:  /mnt/cadence_tools/gpdk045_v_6_0/models/spectre/gpdk045.scs
+Reading file:  /mnt/cadence_tools/gpdk045_v_6_0/models/spectre/gpdk045_mos.scs
+Reading file:  /mnt/cadence_tools/gpdk045_v_6_0/models/spectre/gpdk045_diode.scs
+Reading file:  /mnt/cadence_tools/gpdk045_v_6_0/models/spectre/gpdk045_bipolar.scs
+Reading file:  /mnt/cadence_tools/gpdk045_v_6_0/models/spectre/gpdk045_mimcap.scs
+Reading file:  /mnt/cadence_tools/gpdk045_v_6_0/models/spectre/gpdk045_moscap.scs
+Reading file:  /mnt/cadence_tools/gpdk045_v_6_0/models/spectre/gpdk045_resistor.scs
+Reading file:  /mnt/cadence_tools/gpdk045_v_6_0/models/spectre/gpdk045_inductor.scs
+Reading file:  /mnt/cadence_tools/gpdk045_v_6_0/models/spectre/gpdk045_soa.scs
+Time for NDB Parsing: CPU = 219.025 ms, elapsed = 566.493 ms.
+Time accumulated: CPU = 288.514 ms, elapsed = 566.494 ms.
+Peak resident memory used = 170 Mbytes.
+
+Reading link:  /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/spectre/etc/ahdl/discipline.h
+Reading file:  /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/spectre/etc/ahdl/disciplines.vams
+Reading link:  /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/spectre/etc/ahdl/constants.h
+Reading file:  /mnt/cadence_tools/DDI23.1/INNOVUS231/tools.lnx86/spectre/etc/ahdl/constants.vams
+Existing shared object for module bsource_2b273e is up to date.
+Installed compiled interface for bsource_2b273e.
+Time for Elaboration: CPU = 9.727 ms, elapsed = 10.7911 ms.
+Time accumulated: CPU = 298.281 ms, elapsed = 577.324 ms.
+Peak resident memory used = 183 Mbytes.
+
+
+Notice from spectre during hierarchy flattening.
+    The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
+
+ Start ADE Session ID: 43aVHBTuVMDgRjyz
+
+Time for EDB Visiting: CPU = 312 us, elapsed = 317.097 us.
+Time accumulated: CPU = 298.632 ms, elapsed = 577.68 ms.
+Peak resident memory used = 185 Mbytes.
+
+
+Notice from spectre during initial setup.
+    Multithreading is disabled due to the size of the design being too small.
+
+
+Global user options:
+         psfversion = 1.4.0
+            vabstol = 1e-06
+            iabstol = 1e-12
+               temp = 27
+               gmin = 1e-12
+             rforce = 1
+           maxnotes = 5
+           maxwarns = 5
+             digits = 5
+               cols = 80
+             pivrel = 0.001
+           sensfile = ../../../../../pass_results/sim_pass/psf/sens.output
+     checklimitdest = psf
+               save = allpub
+             reltol = 0.001
+               tnom = 27
+             scalem = 1
+              scale = 1
+
+Scoped user options:
+
+Circuit inventory:
+              nodes 4
+              bsim4 1     
+     bsource_2b273e 1     
+            vsource 3     
+
+Analysis and control statement inventory:
+                 dc 1     
+               info 6     
+
+Output statements:
+             .probe 0     
+           .measure 0     
+               save 1     
+
+Design checks inventory:
+          paramtest 1     
+
+
+Notice from spectre during initial setup.
+    Protected devices exist and are not included in the circuit inventory.
+    APS enabled.
+
+Time for parsing: CPU = 1.273 ms, elapsed = 3.10111 ms.
+Time accumulated: CPU = 299.937 ms, elapsed = 580.813 ms.
+Peak resident memory used = 188 Mbytes.
+
+~~~~~~~~~~~~~~~~~~~~~~
+Pre-Simulation Summary
+~~~~~~~~~~~~~~~~~~~~~~
+   -   (APS) Multi-threading. The recommended number of threads is 1, consider adding +mt=1 on command line.
+~~~~~~~~~~~~~~~~~~~~~~
+Entering remote command mode using MPSC service (spectre, ipi, v0.0, spectre0_10368_2, redhatacademy26).
+
+****************************************
+DC Analysis `dc': VDROP = (0 -> 400e-03)
+****************************************
+
+Opening the PSF file ../../../../../pass_results/sim_pass/psf/dc.dc ...
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+    rabsshort = 1 mOhm
+    dc: VDROP = 10e-03       (2.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 15e-03      (3.75 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 20e-03         (5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 25e-03      (6.25 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 30e-03       (7.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 35e-03      (8.75 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 40e-03        (10 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 45e-03      (11.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 50e-03      (12.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 55e-03      (13.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 60e-03        (15 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 65e-03      (16.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 70e-03      (17.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 75e-03      (18.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 80e-03        (20 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 85e-03      (21.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 90e-03      (22.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 95e-03      (23.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 100e-03       (25 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 105e-03     (26.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 110e-03     (27.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 115e-03     (28.7 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 120e-03       (30 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 125e-03     (31.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 130e-03     (32.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 135e-03     (33.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 140e-03       (35 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 145e-03     (36.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 150e-03     (37.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 155e-03     (38.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 160e-03       (40 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 165e-03     (41.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 170e-03     (42.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 175e-03     (43.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 180e-03       (45 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 185e-03     (46.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 190e-03     (47.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 195e-03     (48.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 200e-03       (50 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 205e-03     (51.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 210e-03     (52.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 215e-03     (53.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 220e-03       (55 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 225e-03     (56.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 230e-03     (57.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 235e-03     (58.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 240e-03       (60 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 245e-03     (61.3 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 250e-03     (62.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 255e-03     (63.7 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 260e-03       (65 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 265e-03     (66.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 270e-03     (67.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 275e-03     (68.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 280e-03       (70 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 285e-03     (71.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 290e-03     (72.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 295e-03     (73.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 300e-03       (75 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 305e-03     (76.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 310e-03     (77.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 315e-03     (78.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 320e-03       (80 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 325e-03     (81.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 330e-03     (82.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 335e-03     (83.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 340e-03       (85 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 345e-03     (86.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 350e-03     (87.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 355e-03     (88.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 360e-03       (90 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 365e-03     (91.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 370e-03     (92.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 375e-03     (93.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 380e-03       (95 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 385e-03     (96.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 390e-03     (97.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 395e-03     (98.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 400e-03      (100 %), step = 5e-03        (1.25 %)
+
+Maximum value achieved for any signal of each quantity: 
+V: V(net1) = 1 V
+I: I(VS:p) = 28.04 mA
+DC simulation time: CPU = 3.387 ms, elapsed = 4.08006 ms.
+
+Notice from spectre at VDROP = 400e-03 during DC analysis `dc'.
+    The value of parameter 'VDROP' has been reset to the original value 0.15.
+
+Total time required for dc analysis `dc': CPU = 3.409 ms, elapsed = 4.10008 ms, util. = 83.1%.
+Time accumulated: CPU = 306.176 ms, elapsed = 993.481 ms.
+Peak resident memory used = 190 Mbytes.
+
+modelParameter: writing model parameter values to rawfile.
+
+Opening the PSF file ../../../../../pass_results/sim_pass/psf/modelParameter.info ...
+element: writing instance parameter values to rawfile.
+
+Opening the PSF file ../../../../../pass_results/sim_pass/psf/element.info ...
+outputParameter: writing output parameter values to rawfile.
+
+Opening the PSF file ../../../../../pass_results/sim_pass/psf/outputParameter.info ...
+designParamVals: writing netlist parameters to rawfile.
+
+Opening the PSFASCII file ../../../../../pass_results/sim_pass/psf/designParamVals.info ...
+primitives: writing primitives to rawfile.
+
+Opening the PSFASCII file ../../../../../pass_results/sim_pass/psf/primitives.info.primitives ...
+subckts: writing subcircuits to rawfile.
+
+Opening the PSFASCII file ../../../../../pass_results/sim_pass/psf/subckts.info.subckts ...
+ Start ADE Session ID: 43aVHBTuVMDgRjyz
+
+Notice from spectre.
+    The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
+
+
+****************************************
+DC Analysis `dc': VDROP = (0 -> 400e-03)
+****************************************
+
+Opening the PSF file ../../../../../pass_results/sim_pass/psf/dc.dc ...
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+    rabsshort = 1 mOhm
+    dc: VDROP = 10e-03       (2.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 15e-03      (3.75 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 20e-03         (5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 25e-03      (6.25 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 30e-03       (7.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 35e-03      (8.75 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 40e-03        (10 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 45e-03      (11.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 50e-03      (12.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 55e-03      (13.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 60e-03        (15 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 65e-03      (16.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 70e-03      (17.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 75e-03      (18.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 80e-03        (20 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 85e-03      (21.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 90e-03      (22.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 95e-03      (23.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 100e-03       (25 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 105e-03     (26.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 110e-03     (27.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 115e-03     (28.7 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 120e-03       (30 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 125e-03     (31.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 130e-03     (32.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 135e-03     (33.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 140e-03       (35 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 145e-03     (36.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 150e-03     (37.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 155e-03     (38.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 160e-03       (40 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 165e-03     (41.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 170e-03     (42.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 175e-03     (43.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 180e-03       (45 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 185e-03     (46.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 190e-03     (47.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 195e-03     (48.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 200e-03       (50 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 205e-03     (51.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 210e-03     (52.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 215e-03     (53.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 220e-03       (55 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 225e-03     (56.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 230e-03     (57.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 235e-03     (58.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 240e-03       (60 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 245e-03     (61.3 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 250e-03     (62.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 255e-03     (63.7 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 260e-03       (65 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 265e-03     (66.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 270e-03     (67.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 275e-03     (68.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 280e-03       (70 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 285e-03     (71.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 290e-03     (72.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 295e-03     (73.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 300e-03       (75 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 305e-03     (76.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 310e-03     (77.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 315e-03     (78.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 320e-03       (80 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 325e-03     (81.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 330e-03     (82.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 335e-03     (83.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 340e-03       (85 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 345e-03     (86.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 350e-03     (87.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 355e-03     (88.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 360e-03       (90 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 365e-03     (91.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 370e-03     (92.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 375e-03     (93.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 380e-03       (95 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 385e-03     (96.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 390e-03     (97.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 395e-03     (98.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 400e-03      (100 %), step = 5e-03        (1.25 %)
+
+Maximum value achieved for any signal of each quantity: 
+V: V(net1) = 1 V
+I: I(VS:p) = 2.707 mA
+DC simulation time: CPU = 2.808 ms, elapsed = 3.479 ms.
+
+Notice from spectre at VDROP = 400e-03 during DC analysis `dc'.
+    The value of parameter 'VDROP' has been reset to the original value 0.15.
+
+Total time required for dc analysis `dc': CPU = 2.822 ms, elapsed = 3.49188 ms, util. = 80.8%.
+Time accumulated: CPU = 314.03 ms, elapsed = 2.12788 s.
+Peak resident memory used = 191 Mbytes.
+
+modelParameter: writing model parameter values to rawfile.
+
+Opening the PSF file ../../../../../pass_results/sim_pass/psf/modelParameter.info ...
+element: writing instance parameter values to rawfile.
+
+Opening the PSF file ../../../../../pass_results/sim_pass/psf/element.info ...
+outputParameter: writing output parameter values to rawfile.
+
+Opening the PSF file ../../../../../pass_results/sim_pass/psf/outputParameter.info ...
+designParamVals: writing netlist parameters to rawfile.
+
+Opening the PSFASCII file ../../../../../pass_results/sim_pass/psf/designParamVals.info ...
+primitives: writing primitives to rawfile.
+
+Opening the PSFASCII file ../../../../../pass_results/sim_pass/psf/primitives.info.primitives ...
+subckts: writing subcircuits to rawfile.
+
+Opening the PSFASCII file ../../../../../pass_results/sim_pass/psf/subckts.info.subckts ...
+ Start ADE Session ID: 43aVHBTuVMDgRjyz
+
+Notice from spectre.
+    The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
+
+ Start ADE Session ID: 43aVHBTuVMDgRjyz
+
+Notice from spectre.
+    The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
+
+
+****************************************
+DC Analysis `dc': VDROP = (0 -> 400e-03)
+****************************************
+
+Opening the PSF file ../../../../../pass_results/sim_pass/psf/dc.dc ...
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+    rabsshort = 1 mOhm
+    dc: VDROP = 10e-03       (2.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 15e-03      (3.75 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 20e-03         (5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 25e-03      (6.25 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 30e-03       (7.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 35e-03      (8.75 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 40e-03        (10 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 45e-03      (11.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 50e-03      (12.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 55e-03      (13.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 60e-03        (15 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 65e-03      (16.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 70e-03      (17.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 75e-03      (18.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 80e-03        (20 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 85e-03      (21.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 90e-03      (22.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 95e-03      (23.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 100e-03       (25 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 105e-03     (26.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 110e-03     (27.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 115e-03     (28.7 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 120e-03       (30 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 125e-03     (31.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 130e-03     (32.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 135e-03     (33.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 140e-03       (35 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 145e-03     (36.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 150e-03     (37.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 155e-03     (38.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 160e-03       (40 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 165e-03     (41.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 170e-03     (42.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 175e-03     (43.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 180e-03       (45 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 185e-03     (46.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 190e-03     (47.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 195e-03     (48.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 200e-03       (50 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 205e-03     (51.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 210e-03     (52.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 215e-03     (53.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 220e-03       (55 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 225e-03     (56.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 230e-03     (57.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 235e-03     (58.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 240e-03       (60 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 245e-03     (61.3 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 250e-03     (62.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 255e-03     (63.7 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 260e-03       (65 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 265e-03     (66.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 270e-03     (67.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 275e-03     (68.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 280e-03       (70 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 285e-03     (71.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 290e-03     (72.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 295e-03     (73.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 300e-03       (75 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 305e-03     (76.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 310e-03     (77.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 315e-03     (78.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 320e-03       (80 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 325e-03     (81.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 330e-03     (82.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 335e-03     (83.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 340e-03       (85 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 345e-03     (86.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 350e-03     (87.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 355e-03     (88.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 360e-03       (90 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 365e-03     (91.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 370e-03     (92.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 375e-03     (93.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 380e-03       (95 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 385e-03     (96.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 390e-03     (97.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 395e-03     (98.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 400e-03      (100 %), step = 5e-03        (1.25 %)
+
+Maximum value achieved for any signal of each quantity: 
+V: V(net1) = 1 V
+I: I(VS:p) = 56.08 mA
+DC simulation time: CPU = 3.086 ms, elapsed = 3.73697 ms.
+
+Notice from spectre at VDROP = 400e-03 during DC analysis `dc'.
+    The value of parameter 'VDROP' has been reset to the original value 0.15.
+
+Total time required for dc analysis `dc': CPU = 3.1 ms, elapsed = 3.74913 ms, util. = 82.7%.
+Time accumulated: CPU = 322.356 ms, elapsed = 3.26746 s.
+Peak resident memory used = 191 Mbytes.
+
+modelParameter: writing model parameter values to rawfile.
+
+Opening the PSF file ../../../../../pass_results/sim_pass/psf/modelParameter.info ...
+element: writing instance parameter values to rawfile.
+
+Opening the PSF file ../../../../../pass_results/sim_pass/psf/element.info ...
+outputParameter: writing output parameter values to rawfile.
+
+Opening the PSF file ../../../../../pass_results/sim_pass/psf/outputParameter.info ...
+designParamVals: writing netlist parameters to rawfile.
+
+Opening the PSFASCII file ../../../../../pass_results/sim_pass/psf/designParamVals.info ...
+primitives: writing primitives to rawfile.
+
+Opening the PSFASCII file ../../../../../pass_results/sim_pass/psf/primitives.info.primitives ...
+subckts: writing subcircuits to rawfile.
+
+Opening the PSFASCII file ../../../../../pass_results/sim_pass/psf/subckts.info.subckts ...
+ Start ADE Session ID: 43aVHBTuVMDgRjyz
+
+Notice from spectre.
+    The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
+
+
+****************************************
+DC Analysis `dc': VDROP = (0 -> 400e-03)
+****************************************
+
+Opening the PSF file ../../../../../pass_results/sim_pass/psf/dc.dc ...
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+    rabsshort = 1 mOhm
+    dc: VDROP = 10e-03       (2.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 15e-03      (3.75 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 20e-03         (5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 25e-03      (6.25 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 30e-03       (7.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 35e-03      (8.75 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 40e-03        (10 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 45e-03      (11.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 50e-03      (12.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 55e-03      (13.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 60e-03        (15 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 65e-03      (16.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 70e-03      (17.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 75e-03      (18.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 80e-03        (20 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 85e-03      (21.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 90e-03      (22.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 95e-03      (23.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 100e-03       (25 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 105e-03     (26.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 110e-03     (27.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 115e-03     (28.7 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 120e-03       (30 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 125e-03     (31.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 130e-03     (32.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 135e-03     (33.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 140e-03       (35 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 145e-03     (36.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 150e-03     (37.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 155e-03     (38.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 160e-03       (40 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 165e-03     (41.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 170e-03     (42.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 175e-03     (43.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 180e-03       (45 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 185e-03     (46.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 190e-03     (47.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 195e-03     (48.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 200e-03       (50 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 205e-03     (51.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 210e-03     (52.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 215e-03     (53.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 220e-03       (55 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 225e-03     (56.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 230e-03     (57.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 235e-03     (58.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 240e-03       (60 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 245e-03     (61.3 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 250e-03     (62.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 255e-03     (63.7 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 260e-03       (65 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 265e-03     (66.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 270e-03     (67.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 275e-03     (68.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 280e-03       (70 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 285e-03     (71.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 290e-03     (72.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 295e-03     (73.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 300e-03       (75 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 305e-03     (76.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 310e-03     (77.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 315e-03     (78.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 320e-03       (80 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 325e-03     (81.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 330e-03     (82.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 335e-03     (83.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 340e-03       (85 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 345e-03     (86.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 350e-03     (87.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 355e-03     (88.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 360e-03       (90 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 365e-03     (91.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 370e-03     (92.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 375e-03     (93.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 380e-03       (95 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 385e-03     (96.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 390e-03     (97.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 395e-03     (98.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 400e-03      (100 %), step = 5e-03        (1.25 %)
+
+Maximum value achieved for any signal of each quantity: 
+V: V(net1) = 1 V
+I: I(VS:p) = 5.415 mA
+DC simulation time: CPU = 2.877 ms, elapsed = 3.62921 ms.
+
+Notice from spectre at VDROP = 400e-03 during DC analysis `dc'.
+    The value of parameter 'VDROP' has been reset to the original value 0.15.
+
+Total time required for dc analysis `dc': CPU = 2.892 ms, elapsed = 3.64208 ms, util. = 79.4%.
+Time accumulated: CPU = 330.709 ms, elapsed = 4.40582 s.
+Peak resident memory used = 191 Mbytes.
+
+modelParameter: writing model parameter values to rawfile.
+
+Opening the PSF file ../../../../../pass_results/sim_pass/psf/modelParameter.info ...
+element: writing instance parameter values to rawfile.
+
+Opening the PSF file ../../../../../pass_results/sim_pass/psf/element.info ...
+outputParameter: writing output parameter values to rawfile.
+
+Opening the PSF file ../../../../../pass_results/sim_pass/psf/outputParameter.info ...
+designParamVals: writing netlist parameters to rawfile.
+
+Opening the PSFASCII file ../../../../../pass_results/sim_pass/psf/designParamVals.info ...
+primitives: writing primitives to rawfile.
+
+Opening the PSFASCII file ../../../../../pass_results/sim_pass/psf/primitives.info.primitives ...
+subckts: writing subcircuits to rawfile.
+
+Opening the PSFASCII file ../../../../../pass_results/sim_pass/psf/subckts.info.subckts ...
+ Start ADE Session ID: 43aVHBTuVMDgRjyz
+
+Notice from spectre.
+    The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
+
+ Start ADE Session ID: 43aVHBTuVMDgRjyz
+
+Notice from spectre.
+    The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
+
+
+****************************************
+DC Analysis `dc': VDROP = (0 -> 400e-03)
+****************************************
+
+Opening the PSF file ../../../../../pass_results/sim_pass/psf/dc.dc ...
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+    rabsshort = 1 mOhm
+    dc: VDROP = 10e-03       (2.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 15e-03      (3.75 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 20e-03         (5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 25e-03      (6.25 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 30e-03       (7.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 35e-03      (8.75 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 40e-03        (10 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 45e-03      (11.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 50e-03      (12.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 55e-03      (13.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 60e-03        (15 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 65e-03      (16.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 70e-03      (17.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 75e-03      (18.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 80e-03        (20 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 85e-03      (21.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 90e-03      (22.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 95e-03      (23.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 100e-03       (25 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 105e-03     (26.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 110e-03     (27.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 115e-03     (28.7 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 120e-03       (30 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 125e-03     (31.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 130e-03     (32.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 135e-03     (33.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 140e-03       (35 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 145e-03     (36.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 150e-03     (37.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 155e-03     (38.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 160e-03       (40 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 165e-03     (41.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 170e-03     (42.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 175e-03     (43.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 180e-03       (45 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 185e-03     (46.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 190e-03     (47.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 195e-03     (48.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 200e-03       (50 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 205e-03     (51.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 210e-03     (52.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 215e-03     (53.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 220e-03       (55 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 225e-03     (56.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 230e-03     (57.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 235e-03     (58.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 240e-03       (60 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 245e-03     (61.3 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 250e-03     (62.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 255e-03     (63.7 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 260e-03       (65 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 265e-03     (66.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 270e-03     (67.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 275e-03     (68.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 280e-03       (70 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 285e-03     (71.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 290e-03     (72.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 295e-03     (73.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 300e-03       (75 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 305e-03     (76.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 310e-03     (77.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 315e-03     (78.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 320e-03       (80 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 325e-03     (81.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 330e-03     (82.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 335e-03     (83.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 340e-03       (85 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 345e-03     (86.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 350e-03     (87.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 355e-03     (88.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 360e-03       (90 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 365e-03     (91.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 370e-03     (92.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 375e-03     (93.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 380e-03       (95 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 385e-03     (96.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 390e-03     (97.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 395e-03     (98.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 400e-03      (100 %), step = 5e-03        (1.25 %)
+
+Maximum value achieved for any signal of each quantity: 
+V: V(net1) = 1 V
+I: I(VS:p) = 140.2 mA
+DC simulation time: CPU = 2.917 ms, elapsed = 3.6521 ms.
+
+Notice from spectre at VDROP = 400e-03 during DC analysis `dc'.
+    The value of parameter 'VDROP' has been reset to the original value 0.15.
+
+Total time required for dc analysis `dc': CPU = 2.929 ms, elapsed = 3.66378 ms, util. = 79.9%.
+Time accumulated: CPU = 338.514 ms, elapsed = 5.58312 s.
+Peak resident memory used = 191 Mbytes.
+
+modelParameter: writing model parameter values to rawfile.
+
+Opening the PSF file ../../../../../pass_results/sim_pass/psf/modelParameter.info ...
+element: writing instance parameter values to rawfile.
+
+Opening the PSF file ../../../../../pass_results/sim_pass/psf/element.info ...
+outputParameter: writing output parameter values to rawfile.
+
+Opening the PSF file ../../../../../pass_results/sim_pass/psf/outputParameter.info ...
+designParamVals: writing netlist parameters to rawfile.
+
+Opening the PSFASCII file ../../../../../pass_results/sim_pass/psf/designParamVals.info ...
+primitives: writing primitives to rawfile.
+
+Opening the PSFASCII file ../../../../../pass_results/sim_pass/psf/primitives.info.primitives ...
+subckts: writing subcircuits to rawfile.
+
+Opening the PSFASCII file ../../../../../pass_results/sim_pass/psf/subckts.info.subckts ...
+ Start ADE Session ID: 43aVHBTuVMDgRjyz
+
+Notice from spectre.
+    The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
+
+
+****************************************
+DC Analysis `dc': VDROP = (0 -> 400e-03)
+****************************************
+
+Opening the PSF file ../../../../../pass_results/sim_pass/psf/dc.dc ...
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+    rabsshort = 1 mOhm
+    dc: VDROP = 10e-03       (2.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 15e-03      (3.75 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 20e-03         (5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 25e-03      (6.25 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 30e-03       (7.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 35e-03      (8.75 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 40e-03        (10 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 45e-03      (11.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 50e-03      (12.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 55e-03      (13.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 60e-03        (15 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 65e-03      (16.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 70e-03      (17.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 75e-03      (18.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 80e-03        (20 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 85e-03      (21.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 90e-03      (22.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 95e-03      (23.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 100e-03       (25 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 105e-03     (26.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 110e-03     (27.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 115e-03     (28.7 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 120e-03       (30 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 125e-03     (31.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 130e-03     (32.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 135e-03     (33.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 140e-03       (35 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 145e-03     (36.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 150e-03     (37.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 155e-03     (38.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 160e-03       (40 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 165e-03     (41.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 170e-03     (42.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 175e-03     (43.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 180e-03       (45 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 185e-03     (46.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 190e-03     (47.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 195e-03     (48.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 200e-03       (50 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 205e-03     (51.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 210e-03     (52.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 215e-03     (53.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 220e-03       (55 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 225e-03     (56.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 230e-03     (57.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 235e-03     (58.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 240e-03       (60 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 245e-03     (61.3 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 250e-03     (62.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 255e-03     (63.7 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 260e-03       (65 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 265e-03     (66.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 270e-03     (67.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 275e-03     (68.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 280e-03       (70 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 285e-03     (71.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 290e-03     (72.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 295e-03     (73.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 300e-03       (75 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 305e-03     (76.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 310e-03     (77.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 315e-03     (78.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 320e-03       (80 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 325e-03     (81.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 330e-03     (82.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 335e-03     (83.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 340e-03       (85 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 345e-03     (86.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 350e-03     (87.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 355e-03     (88.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 360e-03       (90 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 365e-03     (91.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 370e-03     (92.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 375e-03     (93.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 380e-03       (95 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 385e-03     (96.2 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 390e-03     (97.5 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 395e-03     (98.8 %), step = 5e-03        (1.25 %)
+    dc: VDROP = 400e-03      (100 %), step = 5e-03        (1.25 %)
+
+Maximum value achieved for any signal of each quantity: 
+V: V(net1) = 1 V
+I: I(VS:p) = 13.54 mA
+DC simulation time: CPU = 2.889 ms, elapsed = 3.62301 ms.
+
+Notice from spectre at VDROP = 400e-03 during DC analysis `dc'.
+    The value of parameter 'VDROP' has been reset to the original value 0.15.
+
+Total time required for dc analysis `dc': CPU = 2.903 ms, elapsed = 3.63493 ms, util. = 79.9%.
+Time accumulated: CPU = 346.25 ms, elapsed = 6.71531 s.
+Peak resident memory used = 191 Mbytes.
+
+modelParameter: writing model parameter values to rawfile.
+
+Opening the PSF file ../../../../../pass_results/sim_pass/psf/modelParameter.info ...
+element: writing instance parameter values to rawfile.
+
+Opening the PSF file ../../../../../pass_results/sim_pass/psf/element.info ...
+outputParameter: writing output parameter values to rawfile.
+
+Opening the PSF file ../../../../../pass_results/sim_pass/psf/outputParameter.info ...
+designParamVals: writing netlist parameters to rawfile.
+
+Opening the PSFASCII file ../../../../../pass_results/sim_pass/psf/designParamVals.info ...
+primitives: writing primitives to rawfile.
+
+Opening the PSFASCII file ../../../../../pass_results/sim_pass/psf/primitives.info.primitives ...
+subckts: writing subcircuits to rawfile.
+
+Opening the PSFASCII file ../../../../../pass_results/sim_pass/psf/subckts.info.subckts ...
+
+Spectre received SIGTERM sent from PID: 15533 with UID: 1000.
+Process hierarchy of PID 15533 :
+    PID        COMMAND
+    15533      /mnt/cadence_tools/IC23.1/IC/tools/bin/64bit/cdsServIpc -c 37079 -n 13 -r 0 -x cd /home/redhatacademy26/simulation/pass_pmos/spectre/schematic/netlist ; ./runSimulation 
+    2780       /usr/lib/systemd/systemd --user 
+About to end simulation, please wait for a moment...
+Licensing Information:
+Lic Summary:
+[12:03:31.455922] Cdslmd servers:5280@172.16.201.225
+[12:03:31.455944] Feature usage summary:
+[12:03:31.455944] Virtuoso_Multi_mode_Simulation
+
+
+Error found by spectre.
+    ERROR (SPECTRE-25): 
+        2ˆ
+
+
+Aggregate audit (12:03:31 PM, Tue Nov 24, 2026):
+Time used: CPU = 662 ms, elapsed = 11.2 ks (3h 7m 17s), util. = 5.89e-03%.
+Time spent in licensing: elapsed = 612 ms.
+Peak memory used = 198 Mbytes.
+Simulation started at: 8:56:14 AM, Tue Nov 24, 2026, ended at: 12:03:31 PM, Tue Nov 24, 2026, with elapsed time (wall clock): 11.2 ks (3h 7m 17s).
+spectre completes with 1 error, 0 warnings, and 18 notices.
+spectre terminated prematurely due to fatal error.

@@ -1,0 +1,9 @@
+save VSUP:p
+save XEA.MB:region XEA.MB:id XEA.MB:vgs XEA.MB:vds XEA.MB:vdsat XEA.MB:gm XEA.MB:gds
+save XEA.M1:region XEA.M1:id XEA.M1:vgs XEA.M1:vds XEA.M1:vdsat XEA.M1:gm XEA.M1:gds
+save XEA.M2:region XEA.M2:id XEA.M2:vgs XEA.M2:vds XEA.M2:vdsat XEA.M2:gm XEA.M2:gds
+save XEA.M3:region XEA.M3:id XEA.M3:vgs XEA.M3:vds XEA.M3:vdsat XEA.M3:gm XEA.M3:gds
+save XEA.M4:region XEA.M4:id XEA.M4:vgs XEA.M4:vds XEA.M4:vdsat XEA.M4:gm XEA.M4:gds
+save XEA.M5:region XEA.M5:id XEA.M5:vgs XEA.M5:vds XEA.M5:vdsat XEA.M5:gm XEA.M5:gds
+save XEA.M6:region XEA.M6:id XEA.M6:vgs XEA.M6:vds XEA.M6:vdsat XEA.M6:gm XEA.M6:gds
+save XEA.M7:region XEA.M7:id XEA.M7:vgs XEA.M7:vds XEA.M7:vdsat XEA.M7:gm XEA.M7:gds
