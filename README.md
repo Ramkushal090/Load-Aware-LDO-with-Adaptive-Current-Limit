@@ -4,7 +4,6 @@ A 0.8 V low-dropout regulator (LDO) in Cadence's generic 45 nm process (gpdk045)
 
 With a 100 µA load, the adaptive limit cuts pass-transistor power during an output short by **65%** compared with a fixed 30 mA limit (8.2 mW instead of 23.2 mW).
 
-![Architecture](figures/arch_module.png)
 
 ## Contents
 
